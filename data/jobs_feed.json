@@ -1,5 +1,34 @@
 [
   {
+    "id": "2127170062860103624",
+    "ciphertext": "~022127170062860103624",
+    "title": "Basic Website Design for 3-5 Pages",
+    "description": "I need a freelancer to design a simple website with 3 to 5 pages. The project should include a clean, user-friendly layout and a polished visual style. Please share examples of similar small websites you have designed. I’m looking for someone who can create a clear structure, present information effectively, and deliver a professional final product. If you have experience with small business or personal websites, I’d love to hear how you approach this type of project.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United Kingdom",
+      "totalFeedback": 4.62,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 27,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-design",
+      "web-programming",
+      "html",
+      "graphic-design"
+    ],
+    "score": 92,
+    "coverLetter": "Hi! \n\nI can help you build your clean, 3-5 page website with a professional, user-friendly layout. I specialize in custom website development and design structures that present information effectively and keep visitors engaged. \n\nFor projects like this, I focus on creating a clear visual hierarchy, intuitive navigation, and a polished final product tailored to small businesses or personal brands. Depending on your preferences, I can build this efficiently using WordPress or Webflow so you have an easy-to-manage backend moving forward. \n\nYou can view a recent example of my clean, structured site design work here: https://www.thelifeyoucansave.org/\n\nWhen do you ideally want to launch this website, and do you already have a preferred platform in mind?",
+    "publishedDateTime": "2026-11-29T22:37:21+0000",
+    "addedAt": "2026-11-29T22:40:18.630Z",
+    "url": "https://www.upwork.com/jobs/~022127170062860103624",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127170062860103624/apply/"
+  },
+  {
     "id": "2127164842684904016",
     "ciphertext": "~022127164842684904016",
     "title": "Mailchimp Expert for WooCommerce Integration",

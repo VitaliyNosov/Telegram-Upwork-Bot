@@ -1,10 +1,11 @@
 {
   "date": "2026-11-30",
   "lastDigestSentDate": "2026-11-29",
-  "totalScanned": 3,
-  "matchedFilters": 1,
+  "totalScanned": 4,
+  "matchedFilters": 2,
   "byKeyword": {
-    "woocommerce": 1
+    "woocommerce": 1,
+    "wordpress developer": 1
   },
   "topJobs": [
     {
@@ -13,6 +14,13 @@
       "score": 3646,
       "url": "https://www.upwork.com/jobs/~022127164842684904016",
       "addedAt": "2026-11-29T22:20:22.204Z"
+    },
+    {
+      "title": "Basic Website Design for 3-5 Pages",
+      "budget": "Fixed-price",
+      "score": 92,
+      "url": "https://www.upwork.com/jobs/~022127170062860103624",
+      "addedAt": "2026-11-29T22:40:17.609Z"
     }
   ]
 }
