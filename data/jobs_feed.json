@@ -1,5 +1,34 @@
 [
   {
+    "id": "2127164842684904016",
+    "ciphertext": "~022127164842684904016",
+    "title": "Mailchimp Expert for WooCommerce Integration",
+    "description": "We need a Mailchimp expert to help improve our email marketing performance for an online store. The work includes setting up and optimizing WooCommerce integration, improving list growth, and running multiple A/B tests across different shopping cart flows. You should be able to recommend and implement changes that increase conversions, improve customer retention, and support long-term email marketing growth. Experience working with online stores and testing different cart experiences is important for this role.",
+    "isHourly": true,
+    "hourlyBudgetMin": 12,
+    "hourlyBudgetMax": 35,
+    "budgetDisplay": "$12 - $35/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.79,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 58,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "mailchimp",
+      "wordpress",
+      "woocommerce",
+      "infusionsoft-marketing"
+    ],
+    "score": 3646,
+    "coverLetter": "Hi! \n\nI can help you optimize your Mailchimp and WooCommerce integration to drive higher conversions and better customer retention across your shopping cart flows. \n\nAs a WordPress and WooCommerce specialist, I frequently handle complex e-commerce integrations, payment workflows, and tracking setups to ensure seamless data synchronization between platforms. I can quickly audit your current setup, implement strategic list-growth tactics, and configure structured A/B tests for your cart and checkout flows. \n\nYou can check out my WooCommerce and WordPress development work on live client sites like https://www.seeintl.org/. \n\nWhat specific email flows (abandoned cart, post-purchase, etc.) are you currently focusing on, and which are underperforming the most?\n\nBest regards,\nWordPress & WooCommerce Developer",
+    "publishedDateTime": "2026-11-29T22:16:36+0000",
+    "addedAt": "2026-11-29T22:20:23.379Z",
+    "url": "https://www.upwork.com/jobs/~022127164842684904016",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127164842684904016/apply/"
+  },
+  {
     "id": "2126877593342844058",
     "ciphertext": "~022126877593342844058",
     "title": "Redesign a 12-page law firm WordPress site from a finished mockup",
