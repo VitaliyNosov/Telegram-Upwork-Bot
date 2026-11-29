@@ -1,8 +1,18 @@
 {
   "date": "2026-11-29",
   "lastDigestSentDate": "2026-11-28",
-  "totalScanned": 1,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 2,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Redesign a 12-page law firm WordPress site from a finished mockup",
+      "budget": "Fixed-price",
+      "score": 0,
+      "url": "https://www.upwork.com/jobs/~022126877593342844058",
+      "addedAt": "2026-11-29T03:18:21.833Z"
+    }
+  ]
 }

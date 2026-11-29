@@ -1,5 +1,34 @@
 [
   {
+    "id": "2126877593342844058",
+    "ciphertext": "~022126877593342844058",
+    "title": "Redesign a 12-page law firm WordPress site from a finished mockup",
+    "description": "We're a New York law firm redesigning an existing 12-page WordPress site. The design (a mockup of every page) and all the copy are done. You'd build the new theme on WordPress and keep every current URL or set 301 redirects, with no loss of SEO. We work with an SEO agency who will sign off on the technical side.\n\nWe're collecting quotes now and may hire. We haven't set a budget, so please bid what you'd actually charge.\n\nPlease include:\n1. A fixed price\n2. Your timeline\n3. Two or three WordPress sites you built for law firms or other professional firms",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 4,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "seo",
+      "wordpress",
+      "web-design",
+      "web-programming"
+    ],
+    "score": 0,
+    "coverLetter": "Hi! Here is my proposal for redesigning your 12-page law firm website:\n\n1. Fixed price: $1,800\n2. Timeline: 2 weeks from receiving the final mockups and copy\n3. Relevant professional and corporate sites I’ve built: \n- https://about.offerup.com/\n- https://www.cchpca.org/\n\nI specialize in custom WordPress development and have extensive experience building clean, high-performing sites from finished designs while meticulously preserving SEO. I am very comfortable working alongside SEO agencies to ensure all 12 pages maintain their current URL structures, or that precise 301 redirects are implemented so you experience zero traffic loss. \n\nWould you like to share the mockups so I can review the layouts and confirm the scope?",
+    "publishedDateTime": "2026-11-29T03:15:38+0000",
+    "addedAt": "2026-11-29T03:18:22.926Z",
+    "url": "https://www.upwork.com/jobs/~022126877593342844058",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022126877593342844058/apply/"
+  },
+  {
     "id": "2126700623829146778",
     "ciphertext": "~022126700623829146778",
     "title": "WordPress Blog Template Design",
