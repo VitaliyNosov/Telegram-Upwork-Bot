@@ -1,5 +1,33 @@
 [
   {
+    "id": "2127482779836665237",
+    "ciphertext": "~022127482779836665237",
+    "title": "Experienced Kadence Wordpress developer needed to set up new site",
+    "description": "Kadence developer for a new community health center website.\n\nFor a nonprofit community health center with two locations. We're replacing three old Divi sites with one simpler, faster WordPress site built on the free Kadence theme and Kadence Blocks. This is a fresh build, not a conversion: you won't need to touch the Divi sites or move any content from them.\n\nWe need an experienced Kadence developer to:\n\nSet up global colors, fonts and button styles from our brand guide\nBuild the header, top bar and footer\nCreate reusable templates for landing pages, content pages and news\nBuild out the home page and two location pages to match our mock-ups, using final text and photos we provide\nAdd a switchable \"Accepting new patients\" notice\nSet up TranslatePress for English and Spanish (DeepL)\nStyle the cookie banner (Complianz)\nBuild to WCAG 2.1 AA, responsive on all devices\n\nOur content lead will add the rest of the content. Once you're hired, we'll provide desktop and phone mock-ups, design notes, a brand guide and admin access to a new WordPress install.\n\nTo apply, please share: two or three Kadence sites you've built, how you meet WCAG 2.1 AA, a fixed-price quote split by milestone, and when you can start.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.97,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 28,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "accessibility",
+      "responsive-design"
+    ],
+    "score": 149,
+    "coverLetter": "Hi! Here are two recent WordPress projects I've built utilizing the Kadence theme and Kadence Blocks:\n- https://www.cchpca.org/\n- https://www.snopud.com/\n\nTo meet WCAG 2.1 AA accessibility standards, I build using semantic HTML landmarks, ensure all interactive elements and custom modals are fully keyboard-navigable, maintain strict color contrast ratios based on your brand guide, and use proper ARIA attributes alongside screen-reader-tested layouts. \n\n**Milestone Fixed-Price Quote:**\n1. Global styles, header/footer, templates, Complianz cookie banner, and TranslatePress (English/Spanish with DeepL): $[Insert Amount]\n2. Homepage, two location pages, and responsive QA/accessibility testing: $[Insert Amount]\n\nI can start immediately. When would you like to review the brand guide and kick this off?",
+    "publishedDateTime": "2026-11-30T19:20:46+0000",
+    "addedAt": "2026-11-30T19:24:18.883Z",
+    "url": "https://www.upwork.com/jobs/~022127482779836665237",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127482779836665237/apply/"
+  },
+  {
     "id": "2127475240532191110",
     "ciphertext": "~022127475240532191110",
     "title": "WordPress Website Designer & Developer — Avada Expert",
