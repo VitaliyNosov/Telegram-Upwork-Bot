@@ -1,5 +1,34 @@
 [
   {
+    "id": "2127434835031961544",
+    "ciphertext": "~022127434835031961544",
+    "title": "Web Developer for Website Text Update",
+    "description": "# WordPress Developer – Accounting Website Redesign & SEO-Friendly Implementation\n\nWe are looking for an experienced WordPress developer with an excellent eye for modern website design to help refresh and improve our small UK accountancy website.\n\nWe will provide a new homepage design, updated branding, colour guidelines and revised written content for each page.\n\nYour role will be to implement the new homepage design in WordPress and extend the same design style across the remaining website pages, ensuring a consistent, professional and user-friendly experience.\n\n### Scope of work\n\n- Implement our supplied homepage design in WordPress.\n- Redesign the remaining website pages in keeping with the new homepage styling.\n- Replace existing text with the updated, SEO-focused content we provide.\n- Introduce appropriate graphics, icons and visual elements where required.\n- Maintain a consistent colour scheme, typography, spacing and branding throughout.\n- Ensure the website is fully responsive across desktop, tablet and mobile devices.\n- Correctly implement H1, H2 and H3 headings, internal links and supplied SEO metadata.\n- Preserve existing URLs and SEO value wherever possible.\n- Optimise website performance, image sizes and loading speed.\n- Test all navigation, forms, buttons and customer journeys before launch.\n\n### Requirements\n\n- Strong experience developing and redesigning WordPress websites.\n- Excellent understanding of modern, clean, conversion-focused design.\n- Good knowledge of on-page SEO and responsive development.\n- Ability to work independently and maintain consistent design standards across multiple pages.\n- Strong attention to detail and quality assurance.\n\nWe are not looking for someone to rewrite the website content or develop a completely new brand. The design direction and written content will be supplied. We need someone who can translate these into a polished, high-quality website.\n\nAll changes should initially be completed in a staging environment for our review and approval before going live.\n\n### When applying, please provide:\n\n1. Examples of WordPress websites you have recently redesigned.\n2. Your experience working from supplied designs and branding guidelines.\n3. Your estimated turnaround time.\n4. Your proposed pricing structure.\n5. Details of any further information you require to provide an accurate quotation.\n\nWe value quality, attention to detail and clear communication, with the potential for further website development projects for our other businesses.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United Kingdom",
+      "totalFeedback": 4.87,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 204,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "html",
+      "wordpress",
+      "web-programming",
+      "data-entry"
+    ],
+    "score": 147,
+    "coverLetter": "Hi! \n\nTo answer your questions upfront: my estimated turnaround time for this scope is typically 2 weeks, and I work on a fixed-price basis of [Insert Amount] for the complete redesign and staging implementation. \n\nI specialize in translating supplied Figma designs and brand guidelines into polished, high-performing WordPress websites. For your accountancy site, I will implement your new homepage, extend the modern styling across the remaining pages, and integrate your SEO-focused content while strictly preserving your existing URLs and metadata. \n\nYou can review a recent WordPress website redesign I completed here: https://www.thelifeyoucansave.org/. I always build out changes in a staging environment for your review and ensure full mobile responsiveness, clean typography, and fast loading speeds before launch.\n\nCould you share the new homepage design and branding guidelines so I can review them and confirm the final quote?",
+    "publishedDateTime": "2026-11-30T16:09:28+0000",
+    "addedAt": "2026-11-30T16:12:21.425Z",
+    "url": "https://www.upwork.com/jobs/~022127434835031961544",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127434835031961544/apply/"
+  },
+  {
     "id": "2127425219636178888",
     "ciphertext": "~022127425219636178888",
     "title": "WordPress Developer Needed to Rebuild  Website in Elementor",
