@@ -1,5 +1,32 @@
 [
   {
+    "id": "2127225002006551776",
+    "ciphertext": "~022127225002006551776",
+    "title": "Word press php mcp",
+    "description": "Hello\nI have a project that which is dealing with an MCP server\n\nthe task is to create a level 1 MCP server for a specific website",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 35,
+    "budgetDisplay": "$15 - $35/hr",
+    "client": {
+      "country": "Australia",
+      "totalFeedback": 4.95,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 45,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php"
+    ],
+    "score": 3599,
+    "coverLetter": "Hi! \n\nI can help you build the Level 1 MCP (Model Context Protocol) server for your WordPress site. \n\nWith deep expertise in WordPress, PHP, and custom REST API integrations, I am well-equipped to connect your WordPress backend to an MCP server, allowing LLMs to interact with your site data smoothly and securely. I regularly work with custom PHP and WordPress endpoints to bridge external applications with CMS environments. \n\nFor a recent example of my WordPress development work, you can check out https://www.thelifeyoucansave.org/. \n\nCould you share a bit more detail about what specific data or actions the MCP server needs to expose for your website? Let's chat about how to get this set up quickly.",
+    "publishedDateTime": "2026-11-30T02:15:39+0000",
+    "addedAt": "2026-11-30T02:18:21.323Z",
+    "url": "https://www.upwork.com/jobs/~022127225002006551776",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127225002006551776/apply/"
+  },
+  {
     "id": "2127200745272777952",
     "ciphertext": "~022127200745272777952",
     "title": "Designer/Developer for a Custom WordPress Website (Video Production Company + Creative Studio)",

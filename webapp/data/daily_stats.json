@@ -1,11 +1,11 @@
 {
   "date": "2026-11-30",
   "lastDigestSentDate": "2026-11-29",
-  "totalScanned": 8,
-  "matchedFilters": 3,
+  "totalScanned": 9,
+  "matchedFilters": 4,
   "byKeyword": {
     "woocommerce": 1,
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
     {
@@ -14,6 +14,13 @@
       "score": 3646,
       "url": "https://www.upwork.com/jobs/~022127164842684904016",
       "addedAt": "2026-11-29T22:20:22.204Z"
+    },
+    {
+      "title": "Word press php mcp",
+      "budget": "$15-$35/hr",
+      "score": 3599,
+      "url": "https://www.upwork.com/jobs/~022127225002006551776",
+      "addedAt": "2026-11-30T02:18:20.082Z"
     },
     {
       "title": "Designer/Developer for a Custom WordPress Website (Video Production Company + Creative Studio)",
