@@ -1,5 +1,33 @@
 [
   {
+    "id": "2127334976850424400",
+    "ciphertext": "~022127334976850424400",
+    "title": "Elementor dental clinic site is slow and mobile menu broken",
+    "description": "Hello, we have website for our dental clinic made with WordPress and Elementor. Some years ago a freelancer made it and now we cannot reach him. Two big problems, and they hurt us because many patients find us from phone.\n \n\n Problem 1. The site is very slow. When I test in PageSpeed it says around 8 seconds to load on mobile and the score is red. The home page has many big images, a slider and few plugins that I think we dont need (around 30 plugins in total). We use some caching plugin but I am not sure if it is configured correct.\n \n\n Problem 2. The mobile menu does not work. On the phone you press the hamburger icon and nothing happen, or sometimes the menu open and cannot close. On desktop everything is fine. Maybe it is a conflict after the last Elementor update, we dont know.\n \n\n What we would like:\n - Find the reason of both problems and fix them\n - Make the site load much faster (target under 3 seconds on mobile if possible)\n - Check images, plugins, fonts, caching and database, remove what is not needed\n - Not break the design, the look must stay the same\n - Make a backup before you start\n \n\n The site has about 12 pages and online booking form (we want to keep it working). Also there is a Google Maps block and a gallery with before and after photos of our patients, and these are heavy too, I think. Hosting is a shared plan, maybe it is part of problem, you can advise us. I can give you admin access to WordPress and hosting. Please explain us in simple words what was wrong, because we are not technical people.\n \n\n If you did similar optimisation before, please tell about it.\n \n\n To confirm you've read the description, please start your proposal with the word \"chestnut\".",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United Kingdom",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 3,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "elementor",
+      "website-optimization"
+    ],
+    "score": 0,
+    "coverLetter": "Chestnut! Hi! I can quickly fix your mobile menu and speed up your dental clinic website. \n\nAs a WordPress and Elementor performance specialist, I regularly handle issues exactly like yours. The 8-second mobile load time is almost certainly caused by unoptimized heavy images, a bloated plugin stack (30+ plugins), and a misconfigured cache—all of which I can clean up while keeping your exact design intact. For the mobile menu, broken hamburger toggles after Elementor updates are usually caused by JavaScript conflicts or caching issues, which I will isolate and repair immediately. \n\nFor a similar project, I optimized high-traffic sites like https://www.thelifeyoucansave.org/ for fast mobile performance. \n\nBefore touching anything, I will create a full backup. Shall we get started? Send over your admin and hosting access, and I'll take a look right away.",
+    "publishedDateTime": "2026-11-30T09:32:40+0000",
+    "addedAt": "2026-11-30T09:36:17.806Z",
+    "url": "https://www.upwork.com/jobs/~022127334976850424400",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127334976850424400/apply/"
+  },
+  {
     "id": "2127291258906746080",
     "ciphertext": "~022127291258906746080",
     "title": "Setup Form for Digital Content Delivery",
