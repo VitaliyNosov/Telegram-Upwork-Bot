@@ -1,5 +1,34 @@
 [
   {
+    "id": "2127247843429121453",
+    "ciphertext": "~022127247843429121453",
+    "title": "Website Developer Needed to Add SMS Consent Forms to Two Existing Websites",
+    "description": "I need a website developer to make a few updates to two existing websites:\n\n- suntrustremodeling.com\n- universalhvaclosangeles.com\n\nThe changes are needed so customers can choose whether to receive text messages from each business. I will provide the wording and a PDF with step-by-step instructions.\n\nThe work includes:\n\n1. Add or update the Privacy Policy and Terms & Conditions pages on both websites.\n2. Add two separate, optional, unchecked SMS consent boxes to the forms that collect phone numbers: one for customer-service texts and one for promotional texts.\n3. Make sure each form records which box was checked, the phone number, the date and time, and the form where consent was given.\n4. Add links to the Privacy Policy and Terms & Conditions near the checkboxes and in the website footer.\n5. Test the forms and links on desktop and mobile.\n\nIn your proposal, please tell me:\n\n- Whether you can work with the platform and forms used on both websites.\n- How you would save and access the consent records.\n- Your total fixed price and estimated completion time.\n- What access you would need to get started.\n\nThis is a one-time website update. I do not need a website redesign or help with ServiceTitan setup.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 4,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming",
+      "html",
+      "javascript"
+    ],
+    "score": 0,
+    "coverLetter": "Hi! I can easily handle these updates for both suntrustremodeling.com and universalhvaclosangeles.com. I work extensively with WordPress, PHP, JavaScript, and various form plugins, so integrating your exact SMS consent requirements, tracking metadata (timestamp, form source, consent status), and updating your legal pages will be straightforward.\n\nTo save and access the consent records, I typically configure the form builder (such as Contact Form 7, WPForms, or Gravity Forms) to store entries directly in the WordPress database and send the detailed consent data via email notifications or integrate it into your CRM/database depending on how your current forms are built. \n\nTotal fixed price: $[Insert Price]\nEstimated completion time: [Insert Timeframe, e.g., 2 days]\nAccess needed: Admin access to both WordPress dashboards and your hosting/FTP (just in case footer edits require theme file access).\n\nLet's get this knocked out—when would you like to start?",
+    "publishedDateTime": "2026-11-30T03:46:27+0000",
+    "addedAt": "2026-11-30T03:48:20.413Z",
+    "url": "https://www.upwork.com/jobs/~022127247843429121453",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127247843429121453/apply/"
+  },
+  {
     "id": "2127238780949557840",
     "ciphertext": "~022127238780949557840",
     "title": "AI Developer for WordPress",
