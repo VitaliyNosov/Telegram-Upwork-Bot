@@ -1,5 +1,34 @@
 [
   {
+    "id": "2127475240532191110",
+    "ciphertext": "~022127475240532191110",
+    "title": "WordPress Website Designer & Developer — Avada Expert",
+    "description": "NoonPi.com is seeking an experienced website designer and developer to create a polished, 19-page manufacturer-focused section of our existing WordPress website using Avada. NoonPi helps industrial manufacturers reach the engineers who specify their products through educational webinars and professional development (PDH) programs.\n\nWe will provide detailed web page mockups, written content, branding assets and access to stock imagery. The mockups establish the general layout, colors and style, but we welcome design refinements that improve visual appeal, usability and consistency. This is a design and implementation assignment, not a mockup-only project.\n\nScope of work\n•\tBuild 11 distinct pages and eight article pages using one reusable article layout.\n•\tCreate a blue-themed manufacturer section with its own header, dropdown navigation and footer, without affecting the existing green-themed website.\n•\tRecreate mockup content using editable Avada components, including service cards, comparison tables, testimonials, graphics and calls to action.\n•\tImplement two functional inquiry forms and a resource center with article links and downloadable guides.\n•\tOptimize for desktop, tablet and mobile, basic on-page SEO, accessibility and performance.\n•\tBuild and test in staging; complete final revisions, deployment or handoff, and brief maintenance instructions.\n\nRequired qualifications\n•\tAt least five years of professional website design experience, including three years of hands-on Avada experience.\n•\tStrong visual design skills and demonstrated ability to translate mockups into polished, responsive WordPress websites.\n•\tExperience with reusable Avada layouts, section-specific navigation and scoped styling. B2B or professional-services experience is preferred.\n•\tPortfolio of live production websites personally designed or built by you. Demo sites and sites based on commercially available design templates are not sufficient.\n\nHow to apply\nPlease review the attached Scope of Work and web page mockups before submitting your proposal. Include your years of website design and Avada experience, links to at least three relevant live Avada websites and your role in each, your proposed approach, estimated schedule, fixed-price quote or milestone breakdown, and any assumptions or additional costs.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 102,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "avada-theme-customization",
+      "wordpress",
+      "web-design",
+      "css"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! With over 5 years of professional WordPress design and deep hands-on Avada expertise, I am ready to build out your 19-page manufacturer section for NoonPi.com. \n\nI frequently handle complex multi-page implementations from mockups, including building scoped custom headers, navigation, and footers that coexist cleanly with an existing theme's styling (like your transition from the green main site to the new blue-themed manufacturer section). I will ensure all 11 distinct pages and the reusable article layout are fully editable using Avada components, responsive, optimized, and built out safely in a staging environment. \n\nYou can view examples of my production work here: https://www.thelifeyoucansave.org/. \n\nTo give you an accurate fixed-price quote and timeline, I'd love to review the mockups and scope details. When would be a good time to connect in chat?",
+    "publishedDateTime": "2026-11-30T18:50:03+0000",
+    "addedAt": "2026-11-30T18:52:17.045Z",
+    "url": "https://www.upwork.com/jobs/~022127475240532191110",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127475240532191110/apply/"
+  },
+  {
     "id": "2127443187791046534",
     "ciphertext": "~022127443187791046534",
     "title": "Simple Website Redesign",
