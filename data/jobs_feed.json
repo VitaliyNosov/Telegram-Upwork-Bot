@@ -1,5 +1,34 @@
 [
   {
+    "id": "2127536289383193754",
+    "ciphertext": "~022127536289383193754",
+    "title": "Website Development Specialist",
+    "description": "We need an experienced WordPress developer to build a clean, mobile-responsive 8-page website on our IONOS hosting. All content, layouts, and page details are provided. You will install licensed plugins, ensure the site is phone-friendly, and provide a walkthrough at handover. Please include links to 2–3 similar WordPress business sites you’ve built and a fixed-price estimate.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 4.84,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 10,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "web-programming",
+      "web-design"
+    ],
+    "score": 147,
+    "coverLetter": "Hi! \n\nI can help you build your 8-page WordPress website on IONOS hosting. With full content and layouts ready to go, I will efficiently handle the setup, install your licensed plugins, and ensure the design is fully responsive and optimized for mobile devices. \n\nMy approach focuses on clean code and reliable performance, ensuring a smooth handover complete with a walkthrough. For instance, you can review a similar clean business build of mine here: https://www.seeintl.org/\n\nMy fixed-price estimate for this 8-page build is $[Insert Amount], and I can complete it within [Insert Number] days. \n\nWould you like to share the layout details so we can get started?",
+    "publishedDateTime": "2026-11-30T22:52:39+0000",
+    "addedAt": "2026-11-30T22:56:19.030Z",
+    "url": "https://www.upwork.com/jobs/~022127536289383193754",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127536289383193754/apply/"
+  },
+  {
     "id": "2127526085614509280",
     "ciphertext": "~022127526085614509280",
     "title": "WordPress Image Cleanup - Up to 100 Pages",

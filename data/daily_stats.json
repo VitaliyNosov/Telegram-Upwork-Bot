@@ -1,12 +1,19 @@
 {
   "date": "2026-12-01",
   "lastDigestSentDate": "2026-11-30",
-  "totalScanned": 4,
-  "matchedFilters": 1,
+  "totalScanned": 5,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
+    {
+      "title": "Website Development Specialist",
+      "budget": "Fixed-price",
+      "score": 147,
+      "url": "https://www.upwork.com/jobs/~022127536289383193754",
+      "addedAt": "2026-11-30T22:56:18.102Z"
+    },
     {
       "title": "WordPress Image Cleanup - Up to 100 Pages",
       "budget": "Fixed-price",
