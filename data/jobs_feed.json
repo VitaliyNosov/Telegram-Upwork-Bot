@@ -1,5 +1,34 @@
 [
   {
+    "id": "2127265238925233557",
+    "ciphertext": "~022127265238925233557",
+    "title": "Website Backup and Migration",
+    "description": "I need help backing up my current websites onto a different domain that I already own. The websites are currently hosted by a company, but they are not providing the support I need. I’m looking for someone who can handle the backup process, transfer the sites to the new domain, and ensure everything works correctly after the move. Experience with website migration and hosting issues is important. Please share relevant examples of similar work and your approach to making the transition smooth.",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$15 - $30/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.97,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 4,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "mysql",
+      "web-hosting"
+    ],
+    "score": 3099,
+    "coverLetter": "Hi! I can help you seamlessly back up and migrate your WordPress websites to your new domain, ensuring zero downtime and that everything functions perfectly post-transfer. \n\nWebsite migration and resolving hosting compatibility issues are a core part of my daily work. My approach ensures a smooth transition by taking comprehensive full-site backups (database and files), securely transferring them to your new hosting environment, updating all URLs/database pointers, and rigorously testing the live site to catch any broken links or configuration issues before they affect your users. You can see examples of full site deployments I've handled on complex builds like https://www.seeintl.org/.\n\nHow many websites are we looking to migrate, and are the new hosting and domain already fully set up? Let’s get this sorted out for you.",
+    "publishedDateTime": "2026-11-30T04:55:33+0000",
+    "addedAt": "2026-11-30T04:58:20.713Z",
+    "url": "https://www.upwork.com/jobs/~022127265238925233557",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127265238925233557/apply/"
+  },
+  {
     "id": "2127247843429121453",
     "ciphertext": "~022127247843429121453",
     "title": "Website Developer Needed to Add SMS Consent Forms to Two Existing Websites",
