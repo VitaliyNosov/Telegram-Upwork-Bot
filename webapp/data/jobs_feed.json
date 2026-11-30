@@ -1,5 +1,37 @@
 [
   {
+    "id": "2127200745272777952",
+    "ciphertext": "~022127200745272777952",
+    "title": "Designer/Developer for a Custom WordPress Website (Video Production Company + Creative Studio)",
+    "description": "I run Millennium Media Label (MML), a video production company in Memphis. We've been around since 2017 and shoot commercials, music videos, and narrative film for clients like Essence, Ford, and Turner Construction. I'm also opening Studio MML, an 18,000 sq ft creative studio in Memphis. I need one website that covers both, designed and built from scratch.\n\nThe look:\nI want something unique, cinematic, and modern. I like the kind of design and motion you see on Webflow sites: bold layouts, smooth scrolling, nice transitions. But it has to be built in WordPress, since I'm staying on my current DreamHost hosting. I don't want a template. I don't have set brand colors, so I'm open to your ideas.\n\nSplit landing page:\nThe homepage is split in two: Production (MML) on one side, Studio MML on the other. Visitors pick a side and go to that part of the site. I can show you examples of the style landing page I am interested in. I'm open to how you pull it off, including how it works on mobile.\n\nPages:\n- Production: showreel, featured work, services, contact/inquiry form\n- Work: portfolio filtered by commercials, music videos, and narrative\n- Studio MML: the spaces, photos and video, and a rental inquiry form\n- #HERmemphis: a page for my annual video series celebrating Memphis women entrepreneurs. It has its own colors (purple #6B2FA0, magenta #C0197A, teal #00B5B8) and should feel a bit different from the rest of the site while still fitting in.\n- About and Contact\n\nVideo:\nAll videos are hosted on Bunny Stream, not on the website itself. The site needs to load fast even with a lot of video on it.\n\nEasy for me to manage:\nI need to be able to update the site myself without calling a developer. That means:\n\n- Adding a new portfolio video by filling in a simple form in the WordPress dashboard (title, category, Bunny video link, thumbnail, description), with no code\n- Editing text, images, and contact info on any page\n- Updating the #HERmemphis page each year with new videos and profiles\n- Adding or changing Studio MML photos, spaces, and rental info\n- Changing the showreel on the homepage\n\nI don't want anything where an edit breaks the animations or layout.\n\nSEO:\nI want this built for search, mainly local Memphis searches. That means proper headings, titles and meta descriptions, schema markup, a video sitemap, fast load times, and clean URLs. The landing page needs real visible text and real links to both sides, with no hidden text. I also need redirects set up from my current site so I don't lose rankings.\n\nWhat I'd like to see:\n\n1) A couple of live WordPress sites you built with strong design and motion\n2) Your design work (Figma or similar)\n3) A quick note on how you'd approach the split landing page\n4) Your price, timeline, and how you'd break up the project\n5) Whether you'd be doing both the design and the build\n6) A quick explanation of how I'd update content on the site, and what I'd still need you for\n\nHappy to talk through details",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 3,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "website-customization",
+      "landing-pages",
+      "wordpress",
+      "web-design",
+      "web-programming",
+      "css",
+      "html5"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! I love the vision for Millennium Media Label and Studio Mml—combining a cinematic, Webflow-style motion experience with the control of WordPress on DreamHost is entirely doable. I handle both the custom design (Figma) and the clean WordPress build myself.\n\nTo answer your specific questions:\n1. **Live WordPress sites with motion:** Check out https://www.thelifeyoucansave.org/ and https://about.offerup.com/ for my work on custom layouts and performance.\n2. **Split landing page approach:** I’d build a lightweight, full-screen split layout using custom CSS/JS with hardware-accelerated transitions that gracefully stack vertically on mobile.\n3. **Content management:** I’ll set up Advanced Custom Fields (ACF) and Custom Post Types so you can easily drop in Bunny Stream links, update portfolio items, and manage #HERmemphis without touching code or risking layout breakage. \n4. **Price, timeline & phases:** I typically scope projects like this across Design, Development, and Content/SEO integration. Let's chat about your exact timeline so I can provide a precise estimate.\n\nWould love to see the split landing page examples you have in mind!",
+    "publishedDateTime": "2026-11-30T00:39:21+0000",
+    "addedAt": "2026-11-30T00:44:21.217Z",
+    "url": "https://www.upwork.com/jobs/~022127200745272777952",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127200745272777952/apply/"
+  },
+  {
     "id": "2127170062860103624",
     "ciphertext": "~022127170062860103624",
     "title": "Basic Website Design for 3-5 Pages",

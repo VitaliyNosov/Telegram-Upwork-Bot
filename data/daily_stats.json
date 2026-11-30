@@ -1,11 +1,11 @@
 {
   "date": "2026-11-30",
   "lastDigestSentDate": "2026-11-29",
-  "totalScanned": 5,
-  "matchedFilters": 2,
+  "totalScanned": 6,
+  "matchedFilters": 3,
   "byKeyword": {
     "woocommerce": 1,
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
     {
@@ -14,6 +14,13 @@
       "score": 3646,
       "url": "https://www.upwork.com/jobs/~022127164842684904016",
       "addedAt": "2026-11-29T22:20:22.204Z"
+    },
+    {
+      "title": "Designer/Developer for a Custom WordPress Website (Video Production Company + Creative Studio)",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022127200745272777952",
+      "addedAt": "2026-11-30T00:44:19.379Z"
     },
     {
       "title": "Basic Website Design for 3-5 Pages",
