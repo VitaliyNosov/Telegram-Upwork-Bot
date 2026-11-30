@@ -1,8 +1,18 @@
 {
   "date": "2026-12-01",
   "lastDigestSentDate": "2026-11-30",
-  "totalScanned": 0,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 1,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "WordPress Image Cleanup - Up to 100 Pages",
+      "budget": "Fixed-price",
+      "score": 98,
+      "url": "https://www.upwork.com/jobs/~022127526085614509280",
+      "addedAt": "2026-11-30T22:14:18.376Z"
+    }
+  ]
 }
