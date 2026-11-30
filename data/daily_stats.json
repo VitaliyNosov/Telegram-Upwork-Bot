@@ -1,11 +1,11 @@
 {
   "date": "2026-11-30",
   "lastDigestSentDate": "2026-11-29",
-  "totalScanned": 14,
-  "matchedFilters": 7,
+  "totalScanned": 15,
+  "matchedFilters": 8,
   "byKeyword": {
     "woocommerce": 1,
-    "wordpress developer": 6
+    "wordpress developer": 7
   },
   "topJobs": [
     {
@@ -42,6 +42,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022127200745272777952",
       "addedAt": "2026-11-30T00:44:19.379Z"
+    },
+    {
+      "title": "Setup Form for Digital Content Delivery",
+      "budget": "Fixed-price",
+      "score": 99,
+      "url": "https://www.upwork.com/jobs/~022127291258906746080",
+      "addedAt": "2026-11-30T06:42:19.169Z"
     },
     {
       "title": "Basic Website Design for 3-5 Pages",

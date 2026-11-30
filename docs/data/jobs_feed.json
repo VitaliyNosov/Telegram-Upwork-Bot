@@ -1,5 +1,34 @@
 [
   {
+    "id": "2127291258906746080",
+    "ciphertext": "~022127291258906746080",
+    "title": "Setup Form for Digital Content Delivery",
+    "description": "Need help setting up a simple form to collect name and email information before sending digital content, such as PDFs. The form should be easy to use, capture the required details, and then deliver the requested files securely. Please include a brief explanation of how the process will work and any recommendations for keeping the experience smooth and reliable.\n\nWe can use email from my domain as well as gmail.  I also have an account with Brevo and Hubspot if that would help.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.97,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 50,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming",
+      "web-design",
+      "html"
+    ],
+    "score": 99,
+    "coverLetter": "Hi!\n\nI can help you set up a seamless lead-capture and digital delivery workflow for your PDFs. \n\nSince you already use Brevo and HubSpot, we can easily integrate your capture form with either platform. Here is how the process will work: visitors submit their name and email via a clean, user-friendly WordPress form, their details are automatically added to your CRM (Brevo/HubSpot) using your domain email for high deliverability, and they instantly receive a secure download link for the PDF via an automated confirmation email. This setup keeps the user experience frictionless while ensuring reliable delivery and list-building.\n\nFor a similar setup, you can check out how I structured content access and clean layouts here: https://www.thelifeyoucansave.org/\n\nWould you prefer to use Brevo or HubSpot as the backend for this campaign, or shall we start with a direct WordPress email trigger? Let's chat about the details!",
+    "publishedDateTime": "2026-11-30T06:38:56+0000",
+    "addedAt": "2026-11-30T06:42:20.326Z",
+    "url": "https://www.upwork.com/jobs/~022127291258906746080",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127291258906746080/apply/"
+  },
+  {
     "id": "2127265238925233557",
     "ciphertext": "~022127265238925233557",
     "title": "Website Backup and Migration",
