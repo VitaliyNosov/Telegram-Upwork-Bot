@@ -1,5 +1,35 @@
 [
   {
+    "id": "2127443187791046534",
+    "ciphertext": "~022127443187791046534",
+    "title": "Simple Website Redesign",
+    "description": "We are looking to redesign a Wix website of a small independent film company into the style of something like this - https://www.brendanyoung.work\n\nSimple, sleek, professional, clean. \n\nWe have a Wix site already so ideally this would be done within Wix, if possible. If switching to Wordpress is a better path and stays within our budget, that would be ok too. \n\nIf you're interested, please send samples that are similar in style to the sample site above.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 58,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wix",
+      "web-design",
+      "graphic-design",
+      "html",
+      "web-programming"
+    ],
+    "score": 100,
+    "coverLetter": "Here are a few sleek, portfolio examples that match that minimal, film-industry aesthetic you're looking for, including https://about.offerup.com/ which focuses on clean typography and whitespace. \n\nI can easily redesign your site right within Wix to keep things simple and within budget, but I'm also fully equipped to transition it to WordPress if you need advanced customization or better performance down the road. Both platforms will easily achieve that professional, minimalist look of the reference site.\n\nWould you prefer to stick with Wix for easier future updates, or are you leaning toward a platform change? Let's chat about the best path forward.",
+    "publishedDateTime": "2026-11-30T16:42:59+0000",
+    "addedAt": "2026-11-30T16:44:24.628Z",
+    "url": "https://www.upwork.com/jobs/~022127443187791046534",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127443187791046534/apply/"
+  },
+  {
     "id": "2127434835031961544",
     "ciphertext": "~022127434835031961544",
     "title": "Web Developer for Website Text Update",
