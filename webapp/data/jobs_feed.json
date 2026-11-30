@@ -1,5 +1,33 @@
 [
   {
+    "id": "2127238780949557840",
+    "ciphertext": "~022127238780949557840",
+    "title": "AI Developer for WordPress",
+    "description": "We’re looking for a developer who uses AI tools like Claude to build and maintain WordPress websites created with Oxygen. The role includes updating our website, helping resolve technical issues, and supporting our internal team so they can handle similar tasks independently. You should be comfortable working with WordPress and Oxygen, troubleshooting problems, and providing clear guidance to improve our team’s ability to manage the site on their own.",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$15 - $30/hr",
+    "client": {
+      "country": "Australia",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 30,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "html5"
+    ],
+    "score": 3100,
+    "coverLetter": "Hi! \n\nI’m a senior WordPress developer with deep experience in custom PHP, complex troubleshooting, and modern workflows—including leveraging AI tools like Claude to accelerate development and maintenance. \n\nWhile my primary builder stack includes Gutenberg, ACF, Elementor, and Bricks, I regularly adapt to niche ecosystems like Oxygen and love helping internal teams level up their own WordPress management skills. Whether you need clean updates, tricky bug fixes, or guidance on establishing efficient AI-assisted workflows for your staff, I can jump in right away and provide immediate, reliable support. \n\nYou can check out some of my recent client work here: https://www.cchpca.org/\n\nWhat are the top 1 or 2 technical hurdles your internal team is facing right now with the Oxygen setup? Let’s chat about how we can tackle them.",
+    "publishedDateTime": "2026-11-30T03:10:26+0000",
+    "addedAt": "2026-11-30T03:14:19.659Z",
+    "url": "https://www.upwork.com/jobs/~022127238780949557840",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127238780949557840/apply/"
+  },
+  {
     "id": "2127225002006551776",
     "ciphertext": "~022127225002006551776",
     "title": "Word press php mcp",

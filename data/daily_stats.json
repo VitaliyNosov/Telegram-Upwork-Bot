@@ -1,11 +1,11 @@
 {
   "date": "2026-11-30",
   "lastDigestSentDate": "2026-11-29",
-  "totalScanned": 9,
-  "matchedFilters": 4,
+  "totalScanned": 10,
+  "matchedFilters": 5,
   "byKeyword": {
     "woocommerce": 1,
-    "wordpress developer": 3
+    "wordpress developer": 4
   },
   "topJobs": [
     {
@@ -21,6 +21,13 @@
       "score": 3599,
       "url": "https://www.upwork.com/jobs/~022127225002006551776",
       "addedAt": "2026-11-30T02:18:20.082Z"
+    },
+    {
+      "title": "AI Developer for WordPress",
+      "budget": "$15-$30/hr",
+      "score": 3100,
+      "url": "https://www.upwork.com/jobs/~022127238780949557840",
+      "addedAt": "2026-11-30T03:14:18.530Z"
     },
     {
       "title": "Designer/Developer for a Custom WordPress Website (Video Production Company + Creative Studio)",
