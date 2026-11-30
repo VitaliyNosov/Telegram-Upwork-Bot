@@ -1,5 +1,32 @@
 [
   {
+    "id": "2127547233520139640",
+    "ciphertext": "~022127547233520139640",
+    "title": "Restyle an existing WordPress blog theme from Figma designs",
+    "description": "We're an SEO agency working with a SaaS company whose main site recently moved to a new brand. Its WordPress blog needs to match. The designs are finished in Figma and approved by the client, and we manage the project and review the work.\n\n# Seeing the designs:\nMessage us and we'll share the Figma file of the approved designs, plus the full written instructions, so you can see the real work before you send a proposal or an hours estimate.\n\n# The job:\nUpdate the blog's existing WordPress theme to match our Figma designs. This is styling and template work on a site that already works. The blog stays on the same WordPress install, with the same theme, URLs, content and SEO settings.\n\n# What's included:\n- Header and footer matched to the main site\n- Blog homepage, article (with and without a featured image), category and tag archive, author page, search results and 404, each with its states, at desktop, tablet and mobile\n- Article styles for existing posts, so several hundred old posts take the new look with no edits to the posts\n- Restyling the theme's existing ACF blocks (tip boxes, further reading links and CTA boxes), which about half of the posts use\n- A short contents list built from each post's H2s\n- Eight reusable blocks writers can add to posts: seven new ones, plus the existing tip block restyled\n- A small CTA bar pinned to the bottom of the screen on articles, with a close button\n- A small Yoast breadcrumb setting change, plus a check that titles, schema and indexing are unchanged\n\n# What has to stay the same:\n- The existing theme, updated in place, with no new theme and no page builder\n- Advanced Custom Fields PRO and the theme's existing ACF blocks, which old posts depend on\n- No new plugins without our written approval\n- Work happens on staging, then goes live after written approval\nBeyond these, we want your view on the best way to build it.\n\n# The setup:\nWordPress 6.9 with the block editor, Advanced Custom Fields PRO, Yoast SEO and page caching. The theme is PHP with utility CSS classes and its own ACF blocks, so please be comfortable working in an existing theme, including ACF block templates and any build step it has.\n\n# Timing:\nWe'd like to start in early December and go live by end of December if viable. That said, let us know how long you believe is realistic. \n\n# Working with us and the client:\nYou'll work directly with our team and the client. We'll add you to two Slack channels, one shared with the client and one internal with our team, so you'll need to be comfortable using Slack day to day. Expect to answer questions there and potentially join a few calls with the client or our team when something needs talking through. We may also need some follow-up support after launch, such as small fixes or questions, so please confirm that would work for you.\n\n# Stages:\n1. Technical review and implementation plan\n2. Complete build on staging\n3. Launch and handover, including final files, configuration notes and a short recorded walkthrough\n\n# Pricing:\nWe plan to pay hourly, with a weekly hour limit, and we're also open to a fixed price if you prefer. Either way, please include your estimate of total hours. Any work outside the written instructions needs written approval first.\n\n# What to include in your proposal:\n- Your hourly rate and your estimate of total hours (or a fixed price, if you prefer), and what it covers\n- Your approach, in a few lines\n- Anything you would leave out, and any paid licenses you would need\n- Your availability in December, and whether you can join calls in EST time zone if needed",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 40,
+    "budgetDisplay": "$15 - $40/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.98,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 45,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress-theme",
+      "wordpress-website"
+    ],
+    "score": 4100,
+    "coverLetter": "Hi! \n\nPlease send over the Figma file and instructions—I'd love to review the scope and provide a precise hour estimate before moving forward. \n\nAs a WordPress developer with extensive experience building custom themes from Figma designs using Advanced Custom Fields (ACF), Gutenberg blocks, and clean PHP/CSS, this project fits my core skillset perfectly. I'm very comfortable updating existing theme structures in place—preserving SEO, URLs, and hundreds of legacy posts—without relying on heavy page builders. You can see examples of my custom WordPress development on projects like https://waapple.org/.\n\nFor this project, I'd approach it by reviewing the codebase, setting up the staging environment, building out the templates and new blocks iteratively, and handling a smooth live deployment. I have full availability in December, can accommodate EST calls, and am comfortable collaborating daily via Slack. \n\nMy hourly rate is $XX/hr, and I'm open to discussing an estimated total hour cap once I review the Figma files. \n\nWould you mind sharing the link to the designs so I can take a look?",
+    "publishedDateTime": "2026-11-30T23:36:03+0000",
+    "addedAt": "2026-11-30T23:38:19.601Z",
+    "url": "https://www.upwork.com/jobs/~022127547233520139640",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127547233520139640/apply/"
+  },
+  {
     "id": "2127536289383193754",
     "ciphertext": "~022127536289383193754",
     "title": "Website Development Specialist",
