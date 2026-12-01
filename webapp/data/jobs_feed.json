@@ -1,5 +1,35 @@
 [
   {
+    "id": "2127817228474373751",
+    "ciphertext": "~022127817228474373751",
+    "title": "**Title: Website Developer Needed for Current Wordpress Site Updates and Mobile-Friendly Redesign**",
+    "description": "We’re an established IT consulting and staffing company looking for an experienced web developer with strong reviews and a proven portfolio. We want to start with straightforward improvements to our existing website, followed by a broader redesign.\n\n**Phase 1: Update the current website**\n\n- Make requested changes to content, images, links, and page layouts.\n- Review existing content and recommend improvements to clarity and presentation.\n- Fix mobile display issues, broken links, and any problems with contact forms.\n- Review hosting, website performance, backups, and ongoing maintenance.\n\n**Phase 2: Modernize the website**\n\n- Use our existing content as the foundation for a more attractive, professional design.\n- Improve navigation and the user experience across desktop, tablet, and mobile.\n- Use Claude Code to support development, with careful review and testing of the resulting code.\n- Improve loading speed, accessibility, and basic technical SEO.\n- Make the finished website reliable and easy for our team to update.\n\n**What we’re looking for**\n\n- Strong Upwork reviews and experience improving existing business websites.\n- A portfolio of modern, mobile-friendly websites.\n- Hands-on experience with Claude Code.\n- Ability to support hosting, deployment, and ongoing maintenance.\n- Clear communication and a practical approach to scope and cost.\n\n**Please include in your proposal:**\n\n1. Two or three relevant website examples and your role in each.\n2. Your approach to the initial updates and subsequent redesign.\n3. How you would improve website speed and user experience.\n4. Your experience using Claude Code.\n5. Your estimated timeline and pricing for each phase, plus any ongoing hosting or maintenance costs.\n\nWe would like to begin with a small, clearly defined scope and expand based on the quality of the work.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 37,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "web-programming",
+      "html5",
+      "web-design"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nI’d love to help update and modernize your IT consulting site, starting with Phase 1 fixes and moving smoothly into a mobile-first redesign. \n\nTo answer your specific points:\n1. **Portfolio:** (1) https://www.cchpca.org/ (full custom development, UX/UI, and mobile optimization), and (2) https://www.snopud.com/ (high-traffic performance tuning and responsive layout repair).\n2. **Approach:** We’ll kick off Phase 1 by auditing broken links, mobile layout bugs, contact forms, and server performance. For Phase 2, we’ll restructure the UX and navigation using your existing content as a solid foundation.\n3. **Speed & UX:** I optimize Core Web Vitals via database cleanup, precise image compression, caching configuration, and streamlined code to ensure lightning-fast mobile loads.\n4. **Claude Code:** I actively utilize AI tools like Claude Code for rapid scaffolding and development support, while rigorously reviewing, testing, and refining every line of code myself.\n5. **Timeline/Pricing:** Phase 1 typically takes 3-5 days; Phase 2 depends on final page counts. Let's discuss your exact scope in chat so I can provide a tailored estimate.\n\nWhen works best for a quick chat to review your current site?",
+    "publishedDateTime": "2026-12-01T17:28:58+0000",
+    "addedAt": "2026-12-01T17:32:43.038Z",
+    "url": "https://www.upwork.com/jobs/~022127817228474373751",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127817228474373751/apply/"
+  },
+  {
     "id": "2127791603309280685",
     "ciphertext": "~022127791603309280685",
     "title": "WordPress Developer for UK Education Marketing Agency - Initial Fixed-Price Project + Ongoing Work",
