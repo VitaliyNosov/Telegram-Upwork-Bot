@@ -1,5 +1,40 @@
 [
   {
+    "id": "2127610169626931144",
+    "ciphertext": "~022127610169626931144",
+    "title": "Website Creation and Maintenance",
+    "description": "RFP attached. Please review the attached RFP and respond to it.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 2,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "html5",
+      "wordpress",
+      "web-programming",
+      "web-design",
+      "html",
+      "css",
+      "adobe-photoshop",
+      "graphic-design",
+      "php",
+      "javascript"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nI’ve reviewed the attached RFP for your website creation and maintenance project, and I'm ready to help bring your vision to life with clean, high-performance code. \n\nWith extensive experience in custom WordPress development, PHP, JavaScript, and modern HTML5/CSS3, I build secure, scalable websites that are easy to manage. Beyond initial creation, I specialize in ongoing technical support, speed optimization, and long-term maintenance to ensure your site stays fast and error-free. You can see examples of my recent WordPress work here: https://www.thelifeyoucansave.org/\n\nCould you share a few more details on your timeline or any specific milestones outlined in the RFP? I'd love to jump into chat to discuss how I can support this project.",
+    "publishedDateTime": "2026-12-01T03:46:11+0000",
+    "addedAt": "2026-12-01T03:50:20.014Z",
+    "url": "https://www.upwork.com/jobs/~022127610169626931144",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127610169626931144/apply/"
+  },
+  {
     "id": "2127591822169403984",
     "ciphertext": "~022127591822169403984",
     "title": "MarTech Developer — Technical SEO/AEO/GEO, PHP Backend & Paid Media (Meta / Google Ads)",
