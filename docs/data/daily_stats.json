@@ -1,12 +1,19 @@
 {
   "date": "2026-12-02",
   "lastDigestSentDate": "2026-12-01",
-  "totalScanned": 8,
-  "matchedFilters": 2,
+  "totalScanned": 9,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
+    {
+      "title": "Custom WordPress Website Redesign | Secure Referrals, Online Applications & Recruiting Integration",
+      "budget": "Fixed-price",
+      "score": 150,
+      "url": "https://www.upwork.com/jobs/~022127867604590384759",
+      "addedAt": "2026-12-01T23:52:38.690Z"
+    },
     {
       "title": "WordPress Website Redesign – 40 Pages, 8–10 Templates | Divi or Elementor",
       "budget": "Fixed-price",
