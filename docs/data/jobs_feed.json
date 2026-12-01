@@ -1,5 +1,33 @@
 [
   {
+    "id": "2127791603309280685",
+    "ciphertext": "~022127791603309280685",
+    "title": "WordPress Developer for UK Education Marketing Agency - Initial Fixed-Price Project + Ongoing Work",
+    "description": "We are a specialist education marketing agency in the UK and we're looking for a reliable WordPress developer to support our ongoing work on our own site and on client projects.\n\nProject scope and deliverables: \nThe first project is 8 hours of development work on our own WordPress site for a fixed fee of $200. It covers mobile performance, image optimisation, technical SEO fixes and some layout updates. We'll give you a full spec with all the copy and layout notes.\n\nRequired experience:\n* Strong WordPress experience. Bricks Builder experience is a plus\n* Knowledge of Yoast SEO, schema and site speed\n* Fluent English\n\nHow you'll work with us: \nYou'll work independently from a clear brief. Our team will be on hand for questions and to sign off any design changes.\n\nBeyond the initial project, we are looking for a long-term contractor to help with our various clients in education.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United Kingdom",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 13,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming",
+      "web-design"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! I’d love to help you with the 8-hour initial task on your agency site and establish a long-term partnership for your education sector clients. \n\nWith extensive experience in WordPress development, I regularly handle mobile performance tuning, image optimization, Core Web Vitals, and technical SEO implementations like schema markup. I am also very comfortable working with page builders like Bricks, Elementor, and Gutenberg, and I always follow clear briefs to deliver pixel-perfect results efficiently. \n\nYou can check out my work on sites like https://www.thelifeyoucansave.org, where performance and clean structure were key priorities. \n\nAre you ready to share the spec for the agency site so we can get started right away?",
+    "publishedDateTime": "2026-12-01T15:47:09+0000",
+    "addedAt": "2026-12-01T15:50:43.180Z",
+    "url": "https://www.upwork.com/jobs/~022127791603309280685",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127791603309280685/apply/"
+  },
+  {
     "id": "2127789553685033552",
     "ciphertext": "~022127789553685033552",
     "title": "Senior WordPress & WooCommerce Developer – Long-Term, Individual Freelancer Only",
