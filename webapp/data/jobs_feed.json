@@ -1,5 +1,34 @@
 [
   {
+    "id": "2127747976839642488",
+    "ciphertext": "~022127747976839642488",
+    "title": "WordPress Developer for Revenue-Sharing System",
+    "description": "# WordPress Developer – Organization Revenue-Sharing System (Phase 1)\n\nI need a WordPress developer to implement Phase 1 of an organization referral, affiliate tracking and revenue-sharing system using the existing WordPress setup.\n\n1. Organization & Member Management\n\nReuse the existing organization structure and registration tracking.\n\nUse the existing Brand taxonomy as the organization source.\n\nPopulate the organization selection field in the existing registration form with available organizations.\n\nAutomatically associate each registration with the correct organization using the existing associated_org user meta.\n\nSupport unique organization-specific registration links with the organization preselected.\n\nTrack and display each organization's total referred registrations, including organizations with tens of thousands of registrations.\n\n2. Affiliate Tracking & Platforms\n\nImplement internal affiliate redirect links with organization tracking parameters for:\n\nAwin\n\nImpact\n\nViator\n\nTravelpayouts, including Aviasales\n\nAlso assess Trip.com to determine whether organization-level tracking and commission reporting can be supported.\n\nFor supported platforms:\n\nPass the appropriate organization identifier through affiliate tracking parameters.\n\nTrack affiliate clicks and record the associated organization, affiliate network, timestamp and relevant tracking information.\n\nEnsure tracking information can be used to identify the organization responsible for the activity.\n\nRakuten is excluded from Phase 1 because organization-level tracking could not be verified.\n\nAmazon Associates Canada is excluded from Phase 1 because of restrictions on dynamically assigning tracking identifiers, unless Amazon provides written approval.\n\n3. Commission Management\n\nProvide an admin interface to manually enter and manage commission records.\n\nAllow each commission record to be assigned to the correct organization.\n\nRecord the affiliate network and relevant commission details.\n\nEnsure actual commissions are attributed to the organization that generated them, rather than using estimates or arbitrary allocations.\n\n4. Organization Revenue-Sharing Calculations\n\nAutomatically calculate each organization's revenue share based on its total number of referred registrations:\n\nReferred Registrations\n\nRegistered Members        Revenue Share\n1,000–1,999                            10%\n2,000–4,999                          12%\n5,000–9,999                          14%\n10,000–19,999                       16%\n20,000–49,999                     18%\n50,000–99,999                    20%\n100,000+                                22%\n\nAutomatically apply the correct percentage based on the organization's registration count.\n\nUpdate the applicable percentage when the registration count reaches a new tier.\n\nCalculate the organization's share using its actual recorded commissions multiplied by its applicable percentage.\n\n5. Employer-Facing Dashboard\n\nUpdate the existing employer dashboard to display:\n\nTotal referred registrations\n\nAffiliate click statistics\n\nTotal recorded commissions attributed to the organization\n\nApplicable revenue-sharing percentage\n\nCalculated organization revenue share\n\nUse prominent figures and simple visual elements so organizations can easily understand their results.\n\nEach organization must only be able to access and view its own information.\n\n6. Testing, Staging & Deployment\n\nSet up a staging environment on the current Hostinger hosting.\n\nTest organization registration tracking and affiliate click tracking.\n\nTest manual commission entry and organization assignment.\n\nVerify all revenue-sharing calculations against the agreed tiers.\n\nTest dashboard access and ensure organizations cannot view one another's information.\n\nDeploy the completed work while preserving existing functionality and organization records.\n\nImportant Phase 1 Requirements\n\nAffiliate commission amounts will be entered manually by the administrator.\n\nAutomatic affiliate network API synchronization and automatic commission imports are not included.\n\nCSV commission imports/exports and automatic payouts are not required.\n\nRevenue-share payments will be handled manually on a quarterly basis.\n\nReuse existing WordPress functionality and organization login access wherever possible.\n\nThe employer-facing dashboard updates and all five dashboard metrics are included in the agreed scope, with no additional charge.\n\nAny additional development required to support Trip.com must be discussed before expanding the agreed scope.\n\nAgreed Budget: CAD $250\n\nEstimated Timeline: 1–2 weeks",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Canada",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 43,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "html5",
+      "css"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! I can help you implement Phase 1 of your organization referral, affiliate tracking, and revenue-sharing system cleanly on your existing WordPress setup. \n\nWith deep experience in custom WordPress development, PHP, and database optimization, I regularly build complex logic involving custom taxonomies, user meta relationships, tier-based calculation engines, and restricted dashboard views. I will seamlessly integrate the organization registration tracking, handle the affiliate redirect parameters for Awin, Impact, Viator, and Travelpayouts, and set up the tier-based revenue-sharing calculations and employer-facing dashboard metrics precisely as outlined. \n\nI will work out of a staging environment on Hostinger to ensure rigorous testing before a smooth deployment. You can review some of my past custom WordPress work here: https://www.snopud.com/\n\nShall we discuss setting up the staging environment to get Phase 1 underway?",
+    "publishedDateTime": "2026-12-01T12:56:16+0000",
+    "addedAt": "2026-12-01T12:58:41.567Z",
+    "url": "https://www.upwork.com/jobs/~022127747976839642488",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127747976839642488/apply/"
+  },
+  {
     "id": "2127650140856860024",
     "ciphertext": "~022127650140856860024",
     "title": "Website Migration from HostGator to Vodahost",

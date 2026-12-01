@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
   "lastDigestSentDate": "2026-11-30",
-  "totalScanned": 30,
-  "matchedFilters": 7,
+  "totalScanned": 31,
+  "matchedFilters": 8,
   "byKeyword": {
-    "wordpress developer": 6,
+    "wordpress developer": 7,
     "wordpress plugin": 1
   },
   "topJobs": [
@@ -21,6 +21,13 @@
       "score": 150,
       "url": "https://www.upwork.com/jobs/~022127591822169403984",
       "addedAt": "2026-12-01T02:34:17.794Z"
+    },
+    {
+      "title": "WordPress Developer for Revenue-Sharing System",
+      "budget": "Fixed-price",
+      "score": 150,
+      "url": "https://www.upwork.com/jobs/~022127747976839642488",
+      "addedAt": "2026-12-01T12:58:40.349Z"
     },
     {
       "title": "Website Development Specialist",
