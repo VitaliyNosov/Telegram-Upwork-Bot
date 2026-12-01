@@ -1,5 +1,34 @@
 [
   {
+    "id": "2127650140856860024",
+    "ciphertext": "~022127650140856860024",
+    "title": "Website Migration from HostGator to Vodahost",
+    "description": "Need a freelancer to migrate 2 websites from HostGator to Vodahost. The work includes transferring files, databases, and ensuring both sites function correctly after migration. Please confirm you have experience with similar hosting migrations and can handle the process smoothly. Availability for a quick turnaround is important.\nimportant not . they will not allow backups on vodahost as my allocated space is taken and they wont budge so i can save the website to migrate it so it will be direct server to server or host to host.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Australia",
+      "totalFeedback": 4.82,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 16,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming",
+      "html",
+      "internet-security"
+    ],
+    "score": 96,
+    "coverLetter": "Hi! \n\nI have extensive experience handling website migrations, including tricky host-to-host transfers where server storage limitations prevent standard backup uploads. I can seamlessly manage the direct server-to-server migration of your two WordPress sites from HostGator to Vodahost without relying on bulky archive files, ensuring your databases and files are transferred cleanly and functioning perfectly.\n\nHandling complex migrations without triggering downtime or breaking database connections is standard for me. You can see examples of full-scale site deployments I've managed in my portfolio, such as https://www.snopud.com/. \n\nI am available for an immediate start and can complete this quickly. When would you like to get started?",
+    "publishedDateTime": "2026-12-01T06:25:01+0000",
+    "addedAt": "2026-12-01T06:28:21.271Z",
+    "url": "https://www.upwork.com/jobs/~022127650140856860024",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127650140856860024/apply/"
+  },
+  {
     "id": "2127616834266935240",
     "ciphertext": "~022127616834266935240",
     "title": "Need help putting SSL certificate on website",

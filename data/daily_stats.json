@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
   "lastDigestSentDate": "2026-11-30",
-  "totalScanned": 20,
-  "matchedFilters": 6,
+  "totalScanned": 21,
+  "matchedFilters": 7,
   "byKeyword": {
-    "wordpress developer": 5,
+    "wordpress developer": 6,
     "wordpress plugin": 1
   },
   "topJobs": [
@@ -49,6 +49,13 @@
       "score": 96,
       "url": "https://www.upwork.com/jobs/~022127616834266935240",
       "addedAt": "2026-12-01T04:14:19.337Z"
+    },
+    {
+      "title": "Website Migration from HostGator to Vodahost",
+      "budget": "Fixed-price",
+      "score": 96,
+      "url": "https://www.upwork.com/jobs/~022127650140856860024",
+      "addedAt": "2026-12-01T06:28:20.120Z"
     }
   ]
 }
