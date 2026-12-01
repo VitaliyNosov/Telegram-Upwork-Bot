@@ -1,5 +1,37 @@
 [
   {
+    "id": "2127591822169403984",
+    "ciphertext": "~022127591822169403984",
+    "title": "MarTech Developer — Technical SEO/AEO/GEO, PHP Backend & Paid Media (Meta / Google Ads)",
+    "description": "ABOUT AUSSIEBUM\n\naussieBum is an established Australian men's underwear and swimwear brand with a global customer base.\n\nWe operate our own custom-built PHP eCommerce platform, not Shopify, WooCommerce, WordPress or an off-the-shelf solution.\n\nWe're looking for a hands-on MarTech Developer who combines strong development skills with a genuine understanding of digital marketing, technical SEO, AEO/GEO and paid media.\n\nTHE ROLE\n\nCurrently, even relatively small marketing and SEO changes require involvement from our core developers. This slows down implementation and creates unnecessary back-and-forth.\n\nWe're not looking to rebuild our existing platform. We need someone who can understand the marketing objective, navigate our codebase and implement the necessary improvements directly.\n\nThis isn't a traditional Marketing Coordinator, an SEO consultant who only provides recommendations, or a general PHP developer with no marketing knowledge.\n\nKEY RESPONSIBILITIES\n\nTechnical SEO, AEO & GEO\n\n- Improve product visibility across Google and AI-driven search platforms such as ChatGPT and Perplexity.\n- Optimise our best-selling products first, with a particular focus on unique features and benefits.\n- Develop and implement product-specific FAQs and improved product content.\n- Implement and maintain Schema.org / JSON-LD structured data.\n- Improve metadata, internal linking, crawlability, indexing and page performance.\n- Expand successful improvements across our global product catalogue.\n\nHands-On PHP & Front-End Development\n\n- Work directly within our existing custom PHP codebase.\n- Implement changes using PHP, HTML, CSS and JavaScript.\n- Make SEO, content, layout and front-end improvements independently.\n- Work with APIs, product databases and dynamic page templates where required.\n- Follow established version control, testing and deployment procedures.\n\nMarketing Technology & Paid Media\n\n- Understand and work with Meta Ads and Google Ads.\n- Support campaign setup, tracking, conversion measurement and optimisation.\n- Manage GA4, Google Tag Manager and Google Search Console integrations.\n- Identify and resolve tracking, attribution and data quality issues.\n- Connect advertising performance insights with website and conversion improvements.\n\nContent & Localisation\n\n- Improve product descriptions and selling points across different markets.\n- Support AI-assisted content workflows and multilingual localisation.\n- Maintain consistency and accuracy across language versions.\n- Automate repetitive SEO and content optimisation tasks where practical.\n\nREQUIRED EXPERIENCE\n\n- Strong hands-on PHP development experience with custom-built websites or eCommerce platforms.\n- HTML, CSS and JavaScript proficiency.\n- Practical technical SEO experience, including structured data and implementation directly in code.\n- Understanding of AEO/GEO and AI-driven product discovery.\n- Experience with APIs, databases and third-party integrations.\n- Working knowledge of Meta Ads, Google Ads, GA4, GTM and Google Search Console.\n- Ability to work independently within an established codebase and take ownership of delivery.\n\nExperience with the Yii framework, international eCommerce, Klaviyo and AI/LLM APIs would be advantageous.\n\nWORKING ARRANGEMENTS\n\nFull-time, long-term opportunity.\n\nWorking hours: Monday to Friday, 8:30am–5:00pm Sydney time.\n\nFull alignment with these hours is non-negotiable, regardless of your location.\n\nWe're looking for someone who can work closely with our Digital team, communicate proactively and deliver improvements without requiring constant technical supervision.\n\nTO APPLY\n\nPlease include:\n\n1. Your relevant experience combining PHP development and digital marketing.\n2. Examples of technical SEO improvements you've personally implemented in code.\n3. Your experience with AEO/GEO and structured data for eCommerce.\n4. Your hands-on experience with Meta Ads, Google Ads and conversion tracking.\n5. Your hourly rate and confirmation of full availability during Sydney business hours.\n\nPlease provide actual examples of your work rather than generic proposals.\n\nWe're looking for someone who can both understand what needs to be done and get it done.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Australia",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 45,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "google-analytics",
+      "php",
+      "html",
+      "google-adwords",
+      "javascript",
+      "web-programming",
+      "seo"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! Here is how I match your requirements:\n\n1. I bring strong hands-on PHP, HTML, CSS, and JavaScript development experience paired directly with digital marketing execution, meaning I can independently modify custom codebases without needing core developer hand-holding.\n2. I have personally implemented technical SEO fixes directly in code, including metadata optimization, internal linking, and crawlability improvements. (You can see some of my high-traffic web performance work on sites like https://www.snopud.com/).\n3. I regularly build out Schema.org / JSON-LD structured data and optimize content for modern search engines and AI-driven platforms (AEO/GEO).\n4. I am well-versed in setting up and troubleshooting Meta Ads, Google Ads, GA4, GTM, and GSC tracking and attribution.\n5. My hourly rate is $[Insert Rate], and I can fully commit to Monday to Friday, 8:30am–5:00pm Sydney time.\n\nLet's discuss your custom PHP platform and how I can start streamlining your SEO and marketing implementations.",
+    "publishedDateTime": "2026-12-01T02:33:20+0000",
+    "addedAt": "2026-12-01T02:34:19.012Z",
+    "url": "https://www.upwork.com/jobs/~022127591822169403984",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127591822169403984/apply/"
+  },
+  {
     "id": "2127547233520139640",
     "ciphertext": "~022127547233520139640",
     "title": "Restyle an existing WordPress blog theme from Figma designs",

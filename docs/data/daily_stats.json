@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
   "lastDigestSentDate": "2026-11-30",
-  "totalScanned": 15,
-  "matchedFilters": 3,
+  "totalScanned": 16,
+  "matchedFilters": 4,
   "byKeyword": {
-    "wordpress developer": 2,
+    "wordpress developer": 3,
     "wordpress plugin": 1
   },
   "topJobs": [
@@ -14,6 +14,13 @@
       "score": 4100,
       "url": "https://www.upwork.com/jobs/~022127547233520139640",
       "addedAt": "2026-11-30T23:38:18.362Z"
+    },
+    {
+      "title": "MarTech Developer — Technical SEO/AEO/GEO, PHP Backend & Paid Media (Meta / Google Ads)",
+      "budget": "Fixed-price",
+      "score": 150,
+      "url": "https://www.upwork.com/jobs/~022127591822169403984",
+      "addedAt": "2026-12-01T02:34:17.794Z"
     },
     {
       "title": "Website Development Specialist",
