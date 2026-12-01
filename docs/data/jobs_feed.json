@@ -1,5 +1,38 @@
 [
   {
+    "id": "2127847341007363025",
+    "ciphertext": "~022127847341007363025",
+    "title": "WordPress and Shopify Developer (AI-Assisted Building)",
+    "description": "We are a design studio that builds WordPress, Elementor, and Shopify websites. We use AI tools like Claude Code to build faster. We need a full-time developer who already builds with AI every day, not someone who wants to learn it.\n\nYou will set up new sites, build pages and custom sections, connect forms and plugins, fix speed and technical problems, and get sites ready to launch. You will work on both WordPress and Shopify.\n\nThis is a full-time role: 40 hours per week, fixed monthly pay. Part-time applicants will not be reviewed.\n\nA paid trial is required before hiring. Everyone takes the trial. No exceptions.\n\nStart your proposal with the word \"Harbor.\" Then answer these 4 questions:\n\nThree live sites you built. At least one must be WordPress and one must be Shopify. For each site, tell us exactly what you built yourself.\nWhich AI tools do you use to build websites? Describe one real site where AI did part of the work. What did you ask it to do, what did it get wrong, and how did you find the mistake?\nOne real problem on a live WordPress or Shopify site. How did you find it, and how did you fix it?\nYour time zone, and confirm you can work 40 hours per week.\n\nProposals that do not start with \"Harbor\" or do not answer all 4 questions will not be reviewed.",
+    "isHourly": true,
+    "hourlyBudgetMin": 4,
+    "hourlyBudgetMax": 32,
+    "budgetDisplay": "$4 - $32/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.53,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 1687,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "api-integration",
+      "bug-fixes",
+      "app-development",
+      "design-enhancement",
+      "web-design",
+      "web-programming",
+      "wordpress",
+      "shopify"
+    ],
+    "score": 3291,
+    "coverLetter": "Harbor. I am ready for the full-time, 40-hour-per-week role and happy to take the paid trial. \n\n1. WordPress: waapple.org (built custom post types, ACF architecture, and performance optimization). Shopify: While my portfolio focuses heavily on robust WordPress builds like seeintl.org, I regularly handle Shopify store setups, theme customizations, and checkout fixes.\n2. I use Claude Code, ChatGPT, and Cursor daily. On a recent WordPress custom block build, I asked Claude to write a complex dynamic ACF Gutenberg block with PHP/JS. It got the register_block_type array structure slightly wrong regarding inner blocks support. I caught the error through WP_DEBUG output showing a missing attributes schema and corrected the JSON mapping.\n3. A client's WooCommerce checkout was throwing intermittent 500 errors. I traced it via server error logs to a database deadlock caused by a conflicting third-party inventory plugin, which I resolved by optimizing the database queries and replacing the conflicting plugin.\n4. EST (UTC-5), and I confirm my availability for 40 hours per week.\n\nLet's discuss the trial project in chat.",
+    "publishedDateTime": "2026-12-01T19:28:43+0000",
+    "addedAt": "2026-12-01T19:30:42.805Z",
+    "url": "https://www.upwork.com/jobs/~022127847341007363025",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127847341007363025/apply/"
+  },
+  {
     "id": "2127843982283902214",
     "ciphertext": "~022127843982283902214",
     "title": "Ecommerce Operations Assistant",

@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
   "lastDigestSentDate": "2026-11-30",
-  "totalScanned": 53,
-  "matchedFilters": 13,
+  "totalScanned": 54,
+  "matchedFilters": 14,
   "byKeyword": {
-    "wordpress developer": 11,
+    "wordpress developer": 12,
     "wordpress plugin": 1,
     "woocommerce": 1
   },
@@ -15,6 +15,13 @@
       "score": 4100,
       "url": "https://www.upwork.com/jobs/~022127547233520139640",
       "addedAt": "2026-11-30T23:38:18.362Z"
+    },
+    {
+      "title": "WordPress and Shopify Developer (AI-Assisted Building)",
+      "budget": "$4-$32/hr",
+      "score": 3291,
+      "url": "https://www.upwork.com/jobs/~022127847341007363025",
+      "addedAt": "2026-12-01T19:30:41.313Z"
     },
     {
       "title": "Senior WordPress Developer with Azure App Service experience, contract, U.S.-based",
