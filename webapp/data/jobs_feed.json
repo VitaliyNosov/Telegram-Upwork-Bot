@@ -1,5 +1,36 @@
 [
   {
+    "id": "2127789553685033552",
+    "ciphertext": "~022127789553685033552",
+    "title": "Senior WordPress & WooCommerce Developer – Long-Term, Individual Freelancer Only",
+    "description": "Senior WordPress & WooCommerce Developer – Long-Term, Individual Freelancer Only\nWe are an established US-based e-commerce business looking for a highly experienced Senior WordPress and WooCommerce Developer to take full technical ownership of our existing website.\nWe are looking for a long-term, hands-on technical partner who can independently investigate issues, develop custom solutions, maintain integrations, and improve website performance without requiring constant technical supervision.\nWe are strictly looking for an individual developer. No agencies, subcontractors, or outsourcing teams. \nKey Responsibilities\n* Maintain and improve a complex, established WooCommerce website.\n* Develop and maintain custom WordPress plugins and functionality.\n* Work with existing custom PHP code, themes, hooks, filters and database structures.\n* Develop advanced promotional systems, dynamic pricing, discount rules, coupons and inventory-based functionality.\n* Troubleshoot cart, checkout, payment gateway and order-processing issues.\n* Maintain third-party checkout and payment integrations.\n* Manage conversion tracking across GA4, GTM, Meta Pixel, Meta CAPI, Google Ads and Microsoft Ads.\n* Diagnose missing events, duplicate conversions and tracking discrepancies.\n* Maintain API integrations with third-party platforms, shipping providers, CRM and marketing tools.\n* Optimize website speed, caching, Core Web Vitals and server performance.\n* Manage staging and production environments, deployments, backups and rollbacks.\n* Maintain technical SEO, redirects and website URL structures.\n* Troubleshoot plugin conflicts, database issues, server errors and security vulnerabilities.\n* Support landing page development and conversion rate optimization.\n* Document custom implementations and technical changes.\n* Assist with Shopify integrations and migration-related technical requirements when necessary. \nRequired Technical Skills\n* Advanced WordPress and WooCommerce development\n* Strong PHP and MySQL expertise\n* JavaScript, AJAX, HTML and CSS\n* Custom plugin and theme development\n* WordPress hooks, filters and REST APIs\n* WooCommerce cart, checkout and order architecture\n* Third-party API and webhook integrations\n* GA4, GTM and server-side conversion tracking\n* Git and version control\n* Managed WordPress hosting, preferably Kinsta\n* Website performance optimization and caching\n* WordPress security and database management\n* Experience debugging complex production environments \nPreferred Experience\n* High-revenue, high-traffic e-commerce websites\n* Bolt or similar third-party checkout platforms\n* PixelYourSite and Meta Conversions API\n* Klaviyo and Mailgun integrations\n* AfterShip and shipping integrations\n* Shopify and Liquid development\n* Advanced promotional and pricing systems\n* Technical SEO and e-commerce migrations \nWho We Are Looking For\n* Someone who can take ownership rather than simply execute instructions.\n* Someone who investigates the root cause of issues instead of applying temporary fixes.\n* Someone capable of understanding and maintaining an existing custom codebase.\n* Someone who prioritizes website stability, security and revenue-critical functionality.\n* Someone who tests thoroughly before deploying changes to production.\n* Someone who communicates clearly, provides regular updates and meets deadlines.\n* Someone available during overlapping US business hours and for critical production issues. \nEngagement\n* Long-term engagement\n* Ongoing development and maintenance\n* Consistent workload\n* Competitive compensation based on experience and technical ability\n* Direct communication with our internal operations and marketing teams \nApplication Requirements\nPlease include the following in your application:\n1. Your years of hands-on WordPress and WooCommerce development experience.\n2. Examples of complex WooCommerce websites you have personally maintained.\n3. Examples of custom plugins or advanced functionality you have personally developed.\n4. Your experience with conversion tracking, server-side tracking and third-party checkout systems.\n5. An example of a critical production issue you investigated and resolved.\n6. Your experience with APIs, webhooks and external platform integrations.\n7. Your availability, timezone and expected monthly compensation for a long-term engagement.\n8. Confirmation that you are an individual freelancer and will personally complete all assigned work.\nShortlisted candidates will participate in a technical interview and a practical technical assessment.\nPlease begin your application with “WooCommerce Technical Owner” so we know you have read the complete job description.\nGeneric applications and agency proposals will not be considered.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 123,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "woocommerce",
+      "php",
+      "web-programming",
+      "wordpress-plugin",
+      "html"
+    ],
+    "score": 200,
+    "coverLetter": "WooCommerce Technical Owner - Hi! I am an individual, senior WordPress and WooCommerce developer with over 8 years of hands-on experience taking full technical ownership of high-traffic, revenue-critical e-commerce stores. You will work directly with me—no agencies, outsourcing, or subcontractors.\n\nI specialize in custom plugin development, deep PHP/MySQL architecture, complex checkout workflows, advanced dynamic pricing, and API/webhook integrations. I also routinely manage server-side tracking (GTM, GA4, Meta CAPI) and performance optimization for core web vitals. For example, I built and maintained complex scaling requirements for sites like [https://www.snopud.com/](https://www.snopud.com/) and custom WordPress/WooCommerce solutions requiring rigorous backend logic. \n\nRegarding your application requirements, I am fully available during US-overlapping hours to handle deployments, staging environments, and critical production issues proactively. \n\nLet’s connect in chat to discuss your current setup, my availability, and how I can help maintain and scale your store reliably.",
+    "publishedDateTime": "2026-12-01T15:39:00+0000",
+    "addedAt": "2026-12-01T15:40:42.059Z",
+    "url": "https://www.upwork.com/jobs/~022127789553685033552",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127789553685033552/apply/"
+  },
+  {
     "id": "2127768661437324512",
     "ciphertext": "~022127768661437324512",
     "title": "Senior WordPress Developer with Azure App Service experience, contract, U.S.-based",
