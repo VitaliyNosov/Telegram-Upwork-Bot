@@ -1,5 +1,32 @@
 [
   {
+    "id": "2127893163661122513",
+    "ciphertext": "~022127893163661122513",
+    "title": "Web Developer",
+    "description": "We are looking for a full time web developer for our Creative agency. We are specializign in the Real Esate and Hospitlaity industrys. We would need someone experienced in building a site start to finish with a creative and fresh look.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.99,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 22,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-programming",
+      "wordpress"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nI’d love to help your creative agency build fresh, high-end websites from scratch for your real estate and hospitality clients. \n\nWith deep expertise in custom WordPress development, I specialize in turning creative designs—whether from Figma or custom layouts built with Gutenberg, ACF, or top page builders—into fast, responsive, and visually stunning sites. I focus on clean code and unique styling that helps real estate and hospitality brands stand out online. You can check out a recent custom WordPress build of mine here: https://www.thelifeyoucansave.org/\n\nAs a full-time developer, I’m comfortable managing end-to-end builds while matching the exact aesthetic standards a creative agency demands. \n\nAre you currently using Figma for your design handoffs, and what is your typical project volume? Let's chat about how we can work together.",
+    "publishedDateTime": "2026-12-01T22:30:43+0000",
+    "addedAt": "2026-12-01T22:32:42.155Z",
+    "url": "https://www.upwork.com/jobs/~022127893163661122513",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127893163661122513/apply/"
+  },
+  {
     "id": "2127886912077398674",
     "ciphertext": "~022127886912077398674",
     "title": "WordPress Website Redesign – 40 Pages, 8–10 Templates | Divi or Elementor",
