@@ -1,14 +1,21 @@
 {
   "date": "2026-12-01",
   "lastDigestSentDate": "2026-12-01",
-  "totalScanned": 58,
-  "matchedFilters": 15,
+  "totalScanned": 59,
+  "matchedFilters": 16,
   "byKeyword": {
-    "wordpress developer": 13,
+    "wordpress developer": 14,
     "wordpress plugin": 1,
     "woocommerce": 1
   },
   "topJobs": [
+    {
+      "title": "WordPress Web Designer & Developer for Design-Led Home and Renovation Brand",
+      "budget": "$25-$50/hr",
+      "score": 5000,
+      "url": "https://www.upwork.com/jobs/~022127828083537052306",
+      "addedAt": "2026-12-01T21:14:39.429Z"
+    },
     {
       "title": "Restyle an existing WordPress blog theme from Figma designs",
       "budget": "$15-$40/hr",
