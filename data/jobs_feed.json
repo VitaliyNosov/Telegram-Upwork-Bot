@@ -1,5 +1,29 @@
 [
   {
+    "id": "2127616834266935240",
+    "ciphertext": "~022127616834266935240",
+    "title": "Need help putting SSL certificate on website",
+    "description": "I have a WordPress site and need an SSL certificate put on it, pretty straightforward. Looking for someone who will be available within the next 12 hours as we are about to launch.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.82,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 354,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [],
+    "score": 96,
+    "coverLetter": "Hi! I am available right now to install and configure your SSL certificate within the next few hours so your site is fully secure and ready for launch. \n\nIn addition to handling SSL setups and HTTPS migrations, I specialize in WordPress server configurations, security hardening, and troubleshooting launch-day issues to ensure everything runs smoothly from minute one. You can see examples of live WordPress sites I've worked on, such as https://waapple.org/.\n\nLet's get this done quickly so you can launch on time. Are you using cPanel, a custom VPS, or a specific managed host?",
+    "publishedDateTime": "2026-12-01T04:12:40+0000",
+    "addedAt": "2026-12-01T04:14:20.145Z",
+    "url": "https://www.upwork.com/jobs/~022127616834266935240",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127616834266935240/apply/"
+  },
+  {
     "id": "2127610169626931144",
     "ciphertext": "~022127610169626931144",
     "title": "Website Creation and Maintenance",
