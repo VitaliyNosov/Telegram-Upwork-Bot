@@ -1,5 +1,35 @@
 [
   {
+    "id": "2127843982283902214",
+    "ciphertext": "~022127843982283902214",
+    "title": "Ecommerce Operations Assistant",
+    "description": "We are an established menswear brand with more than 30 years in business, serving clients across the US, Europe and Asia. We are about to launch a new ecommerce website and need a very organised ecommerce operations assistant to help keep the project, and then the live site, running smoothly.\nYou will report directly to our Director and work with our developer, QA specialist, content freelancers and our backend team.\n\nWhat you'll do:\n\n• Website project coordination\n    ◦ Track our website freelancers' deadlines and deliverables, chase late work, and keep everything filed and catalogued\n    ◦ Coordinate the pre-launch work between our Director , the developer and the QA specialist: keep the task list current, run short check-ins, flag blockers early.\n\n• Catalogue and product data\n    ◦ Own the master sheet mapping supplier fabric codes to our internal codes: the single source of truth for the site, the image bank and our production team\n    ◦ Maintain the fabric and product catalogue on the website, following our product naming and catalogue structure rules\n    ◦ Manage our image bank: rename incoming vendor fabric and product renders to our internal codes, organise them in Google Drive, and upload them to the site with the correct pricing and fabric details\n    ◦ Retire discontinued or out-of-stock fabrics and add new seasonal ones\n    ◦ Keep the product customiser options accurate, with correct option names and matching images\n    ◦ Check every listing against our copy rules.\n\n• Content and SEO\n    ◦ Write and refine website microcopy (buttons, forms, product notes, emails) using Claude/AI tools, following our style guide\n    ◦ After launch, keep the site fresh with new content and imagery on a regular schedule\n    ◦ Upload journal posts with SEO basics: meta titles, descriptions, alt text, internal links and structured product data\n    ◦ Pass approved new imagery to our marketing assistant for social media.\n\n• Trunk shows and client onboarding\n    ◦ Keep trunk show city pages updated with the latest dates and working booking links\n    ◦ After each trunk show, make sure every measured client has a website account with their measurement profile, chasing our stylists for anything missing.\n\n• Site health and reporting (post-launch)\n    ◦ Run a weekly check of forms, checkout (test order), broken links and page speed; log bugs and route them to our developer\n    ◦ Keep a log of WordPress and plugin updates and remind our developer when they are due\n    ◦ Fill in a monthly report template with traffic, enquiries, account sign-ups and online orders.\n\n• Admin\n    ◦ Keep an access and logins register, and remove access when freelancers leave\n    ◦ Write and maintain short how-to guides for repeat tasks (uploading a fabric, adding a trunk show city).\n\nWhat we're looking for:\n\n• Proven experience running or supporting an ecommerce website on WordPress, including product and catalogue management.\n\n• Extremely detail-oriented: one wrong code or price is a real problem for us.\n\n• Comfortable chasing other freelancers politely but firmly.\n\n• Strong written English, and comfortable using AI tools such as Claude or ChatGPT for copy.\n\n• Organised with Google Drive, spreadsheets and a project tool (Clickup, Trello, Asana, Notion or similar).\n\n• Nice to have: fashion, menswear or luxury retail experience; basic image editing; WordPress SEO plugins (e.g. Yoast or Rank Math) and Google Analytics 4.",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 25,
+    "budgetDisplay": "$15 - $25/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.97,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 71,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "project-management-capability",
+      "product-listings",
+      "web-content-management",
+      "data-entry",
+      "woocommerce"
+    ],
+    "score": 2599,
+    "coverLetter": "Hi! \n\nWith 30 years of brand heritage going into your new ecommerce launch, you need someone who understands WordPress and WooCommerce inside and out while keeping operations, product data, and timelines airtight. \n\nMy background as a WordPress developer and CMS expert gives me a deep technical understanding of WooCommerce stores, product customizers, checkout testing, and site maintenance—making me uniquely positioned to coordinate between your Director, developers, and QA specialists without missing a beat. I am extremely detail-oriented, comfortable managing complex master sheets and product catalogues, and experienced in tracking deliverables and keeping digital assets organized in Google Drive. \n\nFor a look at the quality of WordPress projects I support, you can check out https://www.thelifeyoucansave.org/. \n\nAre you looking to kick off onboarding for this role next week? Let's chat about how I can help keep your launch running smoothly.",
+    "publishedDateTime": "2026-12-01T19:15:21+0000",
+    "addedAt": "2026-12-01T19:18:43.208Z",
+    "url": "https://www.upwork.com/jobs/~022127843982283902214",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127843982283902214/apply/"
+  },
+  {
     "id": "2127817228474373751",
     "ciphertext": "~022127817228474373751",
     "title": "**Title: Website Developer Needed for Current Wordpress Site Updates and Mobile-Friendly Redesign**",

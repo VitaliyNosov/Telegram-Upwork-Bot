@@ -1,11 +1,12 @@
 {
   "date": "2026-12-01",
   "lastDigestSentDate": "2026-11-30",
-  "totalScanned": 52,
-  "matchedFilters": 12,
+  "totalScanned": 53,
+  "matchedFilters": 13,
   "byKeyword": {
     "wordpress developer": 11,
-    "wordpress plugin": 1
+    "wordpress plugin": 1,
+    "woocommerce": 1
   },
   "topJobs": [
     {
@@ -21,6 +22,13 @@
       "score": 3000,
       "url": "https://www.upwork.com/jobs/~022127768661437324512",
       "addedAt": "2026-12-01T14:18:41.248Z"
+    },
+    {
+      "title": "Ecommerce Operations Assistant",
+      "budget": "$15-$25/hr",
+      "score": 2599,
+      "url": "https://www.upwork.com/jobs/~022127843982283902214",
+      "addedAt": "2026-12-01T19:18:41.893Z"
     },
     {
       "title": "Senior WordPress & WooCommerce Developer – Long-Term, Individual Freelancer Only",
