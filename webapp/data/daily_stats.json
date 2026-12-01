@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
   "lastDigestSentDate": "2026-11-30",
-  "totalScanned": 33,
-  "matchedFilters": 8,
+  "totalScanned": 34,
+  "matchedFilters": 9,
   "byKeyword": {
-    "wordpress developer": 7,
+    "wordpress developer": 8,
     "wordpress plugin": 1
   },
   "topJobs": [
@@ -14,6 +14,13 @@
       "score": 4100,
       "url": "https://www.upwork.com/jobs/~022127547233520139640",
       "addedAt": "2026-11-30T23:38:18.362Z"
+    },
+    {
+      "title": "Senior WordPress Developer with Azure App Service experience, contract, U.S.-based",
+      "budget": "$16-$28/hr",
+      "score": 3000,
+      "url": "https://www.upwork.com/jobs/~022127768661437324512",
+      "addedAt": "2026-12-01T14:18:41.248Z"
     },
     {
       "title": "MarTech Developer — Technical SEO/AEO/GEO, PHP Backend & Paid Media (Meta / Google Ads)",

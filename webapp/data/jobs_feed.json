@@ -1,5 +1,37 @@
 [
   {
+    "id": "2127768661437324512",
+    "ciphertext": "~022127768661437324512",
+    "title": "Senior WordPress Developer with Azure App Service experience, contract, U.S.-based",
+    "description": "The work\n\nOwn a production WordPress site (Elementor) hosted on Azure App Service for a federal health benefit plan, across dev, staging, and production.\nRun releases end to end: code freeze, backups, staging refresh, deployment-slot swap to production, rollback, and a post-deploy verification checklist.\nManage the Azure side: App Service environment variables, Key Vault for secrets, identity-based database authentication, Front Door redirects (301s, www and HTTPS), WAF rules, and resource cleanup.\nBuild and maintain front-end work in WordPress: new and updated pages from Figma designs, a custom site search widget, annual \"Open Season\" content and PDF updates, and responsive fixes on mobile and tablet.\nMaintain custom WordPress plugins, including the admin side of a content-archiving feature and the installation and versioning of an AI chatbot plugin.\nHandle help-desk tickets, plugin and theme hygiene, licence renewals, and WordPress user access.\nRun accessibility and quality checks (WCAG 2.x A/AA, Section 508, Lighthouse, broken-link crawls) and fix what they find.\nPeer-review other developers' work and keep deployment and environment documentation current.\n\nMust have\n\n5+ years of WordPress development: PHP, JavaScript, HTML/CSS, custom plugins and widgets, Elementor.\nProduction experience running WordPress on Azure App Service, including deployment slots, app settings, and log streaming.\nWorking knowledge of Azure Key Vault, Front Door / WAF, Entra ID access control, and Azure-hosted MySQL.\nWordPress migrations between environments (the team uses a WordPress migration plugin and GitHub).\nAccessibility remediation to WCAG 2.x AA.\nU.S.-based and able to work under PII/PHI access restrictions on a federal health plan contract.\nComfortable in two-week sprints with daily stand-ups, a ticketing board, and time logging.\n\nNice to have\n\nTechnical SEO in WordPress (redirects, schema, meta tags, Search Console).\nPython and experience with AI chatbot or retrieval systems (the chatbot uses Vertex AI / Gemini).\nSAML SSO on WordPress, and HubSpot CMS development.\nHIPAA-regulated project experience.",
+    "isHourly": true,
+    "hourlyBudgetMin": 16,
+    "hourlyBudgetMax": 28,
+    "budgetDisplay": "$16 - $28/hr",
+    "client": {
+      "country": "Canada",
+      "totalFeedback": 4.98,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 21,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming",
+      "elementor",
+      "html",
+      "css",
+      "php",
+      "windows-azure"
+    ],
+    "score": 3000,
+    "coverLetter": "Hi! \n\nI’m a senior WordPress developer with deep production experience running WordPress and Elementor on Azure App Service—including deployment slots, Key Vault, Azure-hosted MySQL, and Front Door WAF configurations. \n\nOn the development side, I specialize in translating Figma designs into pixel-perfect Elementor pages, building custom plugins and widgets, and ensuring strict compliance with WCAG 2.x AA and Section 508 accessibility standards. I’m also fully comfortable managing end-to-end releases, environment migrations via GitHub, and handling help-desk tickets within a structured 2-week sprint environment.\n\nYou can see examples of my production work on major enterprise builds like https://www.snopud.com/. \n\nAre you available for a quick chat this week to discuss the federal health plan requirements and your current sprint setup?",
+    "publishedDateTime": "2026-12-01T14:16:12+0000",
+    "addedAt": "2026-12-01T14:18:42.443Z",
+    "url": "https://www.upwork.com/jobs/~022127768661437324512",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127768661437324512/apply/"
+  },
+  {
     "id": "2127747976839642488",
     "ciphertext": "~022127747976839642488",
     "title": "WordPress Developer for Revenue-Sharing System",
