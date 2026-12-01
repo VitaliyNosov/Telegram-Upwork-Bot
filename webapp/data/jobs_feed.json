@@ -1,5 +1,38 @@
 [
   {
+    "id": "2127870890841214214",
+    "ciphertext": "~022127870890841214214",
+    "title": "Website Development for Sports Intelligence Solution",
+    "description": "We’re looking for an experienced web designer/developer to redesign the Sports Intel website. We offer recruiting tools, team management, performance testing, and a marketplace for athletes, coaches, and organizations.\n\nOur current website is built on Squarespace, but we’re open to another platform that better supports our vision and functionality.\n\nCurrent website: https://sportsintel.ai/\n\nWe have a detailed, page-by-page project brief outlining our content, navigation, calls to action, and visual references. We’ll share it with interested applicants to help define the scope and estimate the work.\n\nThe project includes:\n- Responsive design with clear navigation for multiple audiences.\n- Video content and dedicated product/service pages.\n- Typeform, HubSpot, and analytics integrations.\n- A facility locator and event leaderboards connected to our combine app.\n- Easy content updates for our internal team.\n\nWe’re open to your recommended design and development process and would like opportunities to review progress and provide feedback throughout the project.\n\nPlease include relevant portfolio examples, your recommended platform, availability, and pricing approach. We can finalize the timeline and estimate after you review the detailed brief.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 4.74,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 2,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "google-analytics",
+      "web-programming",
+      "javascript",
+      "web-design",
+      "php",
+      "wordpress",
+      "typeform",
+      "hubspot"
+    ],
+    "score": 95,
+    "coverLetter": "Hi! \n\nI’d love to help you redesign the Sports Intel platform. Based on your need for easy internal content updates, advanced integrations, and multi-audience navigation, I recommend building this on WordPress or HubSpot CMS—both of which I have deep, hands-on experience developing custom themes for. \n\nMy tech stack includes PHP, JavaScript, and custom CMS development, allowing me to seamlessly integrate your Typeform, HubSpot forms, analytics, and custom features like event leaderboards and facility locators. I am also very comfortable working with detailed project briefs to ensure pixel-perfect execution of your vision.\n\nFor a similar project structure and clean, professional design, you can check out my work on https://about.offerup.com/. \n\nCould you share the page-by-page brief so I can review the scope and provide a tailored pricing approach?\n\nBest,\nWordPress & CMS Expert",
+    "publishedDateTime": "2026-12-01T21:02:13+0000",
+    "addedAt": "2026-12-01T21:10:38.860Z",
+    "url": "https://www.upwork.com/jobs/~022127870890841214214",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127870890841214214/apply/"
+  },
+  {
     "id": "2127847341007363025",
     "ciphertext": "~022127847341007363025",
     "title": "WordPress and Shopify Developer (AI-Assisted Building)",

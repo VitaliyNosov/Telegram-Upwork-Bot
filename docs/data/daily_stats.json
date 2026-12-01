@@ -1,10 +1,10 @@
 {
   "date": "2026-12-01",
   "lastDigestSentDate": "2026-12-01",
-  "totalScanned": 57,
-  "matchedFilters": 14,
+  "totalScanned": 58,
+  "matchedFilters": 15,
   "byKeyword": {
-    "wordpress developer": 12,
+    "wordpress developer": 13,
     "wordpress plugin": 1,
     "woocommerce": 1
   },
@@ -106,6 +106,13 @@
       "score": 96,
       "url": "https://www.upwork.com/jobs/~022127650140856860024",
       "addedAt": "2026-12-01T06:28:20.120Z"
+    },
+    {
+      "title": "Website Development for Sports Intelligence Solution",
+      "budget": "Fixed-price",
+      "score": 95,
+      "url": "https://www.upwork.com/jobs/~022127870890841214214",
+      "addedAt": "2026-12-01T21:10:37.684Z"
     }
   ]
 }
