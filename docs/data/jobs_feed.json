@@ -1,5 +1,39 @@
 [
   {
+    "id": "2127921007692743872",
+    "ciphertext": "~022127921007692743872",
+    "title": "WordPress Developer: Elementor Expert + Divi, Avada. X, and BeTheme Support",
+    "description": "Maven Collective is a B Corp certified B2B marketing agency. We work only with Microsoft Partners. We build and run websites for some of the most respected names in the Microsoft ecosystem, and we need a WordPress developer who can take on that work for the long term.\n\nWHAT YOU'LL DO:\n\n*WordPress Elementor (most of the work):\n**Build new pages, landing pages and templates from our designs and sitemaps.\n**Rebuild and improve existing pages so they're faster, cleaner and fully responsive.\n** Set up theme builder templates, global widgets, dynamic content and display conditions in Elementor Pro.\n\n* Maintenance across other themes/builders:\n**Maintenance and updates on client sites built on Divi, Avada, BeTheme, X and other themes.\n**Update WordPress core, themes and plugins safely, with backups before any change.\n**Fix layout breaks, plugin conflicts and caching issues.\n**Make content updates, add pages and sort out small design fixes on short turnaround.\n**Work on managed hosting, mainly WP Engine.\n\n*Security (non-negotiable):\n**Monitor client sites for vulnerabilities and patch them quickly when a plugin, theme or core flaw is disclosed.\n**Harden WordPress installs: least-privilege user roles, two-factor authentication, file permissions, security headers and login protection.\n**Remove abandoned or risky plugins before they become a problem.\n**Run regular malware scans and uptime monitoring, and keep tested backups.\n**Respond fast if a site is compromised: contain it, clean it, restore it and report what happened.\n\n*Integrations and automation:\n**Connect WordPress to CRMs, marketing automation, forms and other business systems through APIs, webhooks, Zapier or custom code.\n**Look after forms and integrations, including Gravity Forms and CRM connections.\n**Write Python scripts for data migration, bulk content updates, site audits and reporting (desired).\n**Use Claude Code to speed up development, debugging and repetitive maintenance work (desired).\n\n*Webflow (nice to have):\n**Build and maintain client sites in Webflow, including CMS collections, components and interactions.\n**Help with migrations between WordPress and Webflow when clients change platforms.\n\nWHO YOU ARE:\n*You have 3+ years of professional WordPress work, with Elementor Pro as your main builder.\n*You treat website security as critical, not optional. You track vulnerability disclosures, patch quickly, and have cleaned up and secured a compromised site before.\n*You've worked hands-on in Divi and Avada and can move between builders without slowing down.\n*You have hands-on Webflow experience: CMS collections, components, interactions and hosting setup.\n*You're comfortable in Python and can write scripts that work with the WordPress REST API, WP-CLI or other platforms' APIs.\n*You've built integrations between WordPress and other systems, such as Dynamics 365, HubSpot, Salesforce, Active Campaign or custom APIs.\n*You use Claude Code in your daily development work and can show it: scripts, plugins, integrations or fixes you built or sped up with it, and how you checked what it produced.\n*You can diagnose problems yourself. When something breaks, you check caching, plugin conflicts and the console before you ask for help.\n*You understand that SEO and site speed are part of the job: clean heading structure, image optimization, Core Web Vitals and proper redirects.\n* You write clear updates in English and reply within one business day.\n* Bonus: experience with B2B or tech company sites, or schema markup.\n\n\nHOW WE WORK\n* The work is ongoing. Expect regular maintenance plus builds, at about 5-15 hours a month to start, with room to grow.\n* Tasks come through ClickUp with clear briefs.\n* Work in ET/CT/MT/PT across North America.\n\nTO APPLY, show us your work:\n* 2 or 3 live Elementor sites you built, and what you did on each one.\n* 1 site you've maintained in Divi or Avada.\n* 1 live Webflow site you built or maintained, and your role on it.\n* 1 integration or Python script you built: what it connected and what problem it solved.\n* 1 specific example of using Claude Code: the task, how you prompted it, and what you changed or fixed in its output. A GitHub link, screenshot or short Loom video counts.\n* 1 security issue you found or fixed: what the vulnerability was, how you found it, and what you did to stop it happening again.\n\nProposals that start with \"Dear Hiring Manager\" and a skills list will be skipped. If you read this far, start your proposal with \"Hey Maven Collective.\"",
+    "isHourly": true,
+    "hourlyBudgetMin": 25,
+    "hourlyBudgetMax": 75,
+    "budgetDisplay": "$25 - $75/hr",
+    "client": {
+      "country": "Canada",
+      "totalFeedback": 4.98,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 9,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "css",
+      "web-programming",
+      "php",
+      "html",
+      "elementor",
+      "responsive-design",
+      "website-optimization",
+      "website-security"
+    ],
+    "score": 7650,
+    "coverLetter": "Hey Maven Collective. \n\nAs a professional WordPress developer with deep expertise in Elementor Pro, Divi, and Avada, I regularly handle everything from complex custom builds to rigorous security hardening and WP Engine performance optimization. I treat security as non-negotiable—having successfully remediated malware, managed least-privilege roles, and patched vulnerabilities on numerous high-traffic sites. \n\nBeyond page builders, I build custom integrations, work extensively with REST APIs, and bring hands-on Webflow experience for clients transitioning or expanding platforms. For instance, you can review my Elementor and custom build execution on projects like https://www.thelifeyoucansave.org/. \n\nI'm ready for 5-15 hours a week of ongoing, structured support via ClickUp and can easily accommodate North American time zones. Let’s connect in chat to discuss how I can support your Microsoft Partner roster.",
+    "publishedDateTime": "2026-12-02T00:21:27+0000",
+    "addedAt": "2026-12-02T00:24:44.780Z",
+    "url": "https://www.upwork.com/jobs/~022127921007692743872",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022127921007692743872/apply/"
+  },
+  {
     "id": "2127869979365966482",
     "ciphertext": "~022127869979365966482",
     "title": "WordPress Developer for Multi-Provider Psychiatry Website with Directory and Booking",

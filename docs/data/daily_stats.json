@@ -1,12 +1,19 @@
 {
   "date": "2026-12-02",
   "lastDigestSentDate": "2026-12-01",
-  "totalScanned": 10,
-  "matchedFilters": 4,
+  "totalScanned": 11,
+  "matchedFilters": 5,
   "byKeyword": {
-    "wordpress developer": 4
+    "wordpress developer": 5
   },
   "topJobs": [
+    {
+      "title": "WordPress Developer: Elementor Expert + Divi, Avada. X, and BeTheme Support",
+      "budget": "$25-$75/hr",
+      "score": 7650,
+      "url": "https://www.upwork.com/jobs/~022127921007692743872",
+      "addedAt": "2026-12-02T00:24:43.523Z"
+    },
     {
       "title": "Custom WordPress Website Redesign | Secure Referrals, Online Applications & Recruiting Integration",
       "budget": "Fixed-price",
