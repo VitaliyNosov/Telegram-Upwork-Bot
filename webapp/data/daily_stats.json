@@ -1,10 +1,10 @@
 {
   "date": "2026-12-02",
   "lastDigestSentDate": "2026-12-01",
-  "totalScanned": 17,
-  "matchedFilters": 5,
+  "totalScanned": 18,
+  "matchedFilters": 6,
   "byKeyword": {
-    "wordpress developer": 5
+    "wordpress developer": 6
   },
   "topJobs": [
     {
@@ -27,6 +27,13 @@
       "score": 150,
       "url": "https://www.upwork.com/jobs/~022127869979365966482",
       "addedAt": "2026-12-02T00:02:38.365Z"
+    },
+    {
+      "title": "launch our finished 150-page site on Total/WPBakery (CRM, redirects)",
+      "budget": "Fixed-price",
+      "score": 150,
+      "url": "https://www.upwork.com/jobs/~022127973384438921970",
+      "addedAt": "2026-12-02T03:52:37.328Z"
     },
     {
       "title": "WordPress Website Redesign – 40 Pages, 8–10 Templates | Divi or Elementor",
