@@ -1,10 +1,10 @@
 {
   "date": "2026-12-02",
   "lastDigestSentDate": "2026-12-01",
-  "totalScanned": 25,
-  "matchedFilters": 6,
+  "totalScanned": 26,
+  "matchedFilters": 7,
   "byKeyword": {
-    "wordpress developer": 6
+    "wordpress developer": 7
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 7650,
       "url": "https://www.upwork.com/jobs/~022127921007692743872",
       "addedAt": "2026-12-02T00:24:43.523Z"
+    },
+    {
+      "title": "WordPress Developer – Travel Affiliate Website with Search Engine & API Integrations",
+      "budget": "Fixed-price",
+      "score": 200,
+      "url": "https://www.upwork.com/jobs/~022128052423288271124",
+      "addedAt": "2026-12-02T09:06:38.433Z"
     },
     {
       "title": "Custom WordPress Website Redesign | Secure Referrals, Online Applications & Recruiting Integration",
