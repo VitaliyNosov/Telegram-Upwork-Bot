@@ -1,5 +1,35 @@
 [
   {
+    "id": "2128215567579012049",
+    "ciphertext": "~022128215567579012049",
+    "title": "Monthly Woocomerce plugin/PHP and AWS server maintenence",
+    "description": "DO NOT CONTACT US OUTSIDE OF UPWORKS. IF YOU DO YOU WILL BE REMOVED FROM CONSIDERATION. \n\nOur website build on woocommerce needs maintenence to make sure everything is updated and there are no attacks, downtime or anything else. \nYou will be responsible to fix this at any time if there are any issues. \nMaintenence includes, website, PHP and server. \n\nSite is build on woocommerce and has various of costum plugins. It is not a standard woocommerce shop. We use cloudflare and server is AWS.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Denmark",
+      "totalFeedback": 4.75,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 54,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "cloudflare",
+      "php",
+      "wordpress",
+      "woocommerce",
+      "amazon-web-services"
+    ],
+    "score": 145,
+    "coverLetter": "Hi! I completely understand the importance of keeping a complex, customized WooCommerce setup running smoothly on AWS with Cloudflare, especially when custom plugins are involved. \n\nWith deep expertise in WooCommerce, PHP troubleshooting, database optimization, and WordPress security hardening, I specialize in proactive maintenance and rapid emergency response. I handle core updates, plugin conflicts, PHP error resolution, and server-level performance to ensure zero downtime and robust protection against attacks. \n\nYou can review my work on complex WordPress platforms like https://www.snopud.com/. \n\nAre there any specific AWS services (like EC2 or RDS) you're currently utilizing, and what is your current backup and staging protocol? I'd love to help you keep your site secure and fully optimized.",
+    "publishedDateTime": "2026-12-02T19:51:50+0000",
+    "addedAt": "2026-12-02T19:54:44.503Z",
+    "url": "https://www.upwork.com/jobs/~022128215567579012049",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128215567579012049/apply/"
+  },
+  {
     "id": "2128198116587041367",
     "ciphertext": "~022128198116587041367",
     "title": "WordPress Website Redesign for Acupuncture Clinic",
