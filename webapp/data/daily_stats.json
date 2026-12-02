@@ -1,10 +1,10 @@
 {
   "date": "2026-12-02",
   "lastDigestSentDate": "2026-12-01",
-  "totalScanned": 44,
-  "matchedFilters": 8,
+  "totalScanned": 45,
+  "matchedFilters": 9,
   "byKeyword": {
-    "wordpress developer": 8
+    "wordpress developer": 9
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 7650,
       "url": "https://www.upwork.com/jobs/~022127921007692743872",
       "addedAt": "2026-12-02T00:24:43.523Z"
+    },
+    {
+      "title": "WordPress Website Redesign for Acupuncture Clinic",
+      "budget": "$12-$25/hr",
+      "score": 2600,
+      "url": "https://www.upwork.com/jobs/~022128198116587041367",
+      "addedAt": "2026-12-02T18:46:39.975Z"
     },
     {
       "title": "WordPress Developer – Travel Affiliate Website with Search Engine & API Integrations",
