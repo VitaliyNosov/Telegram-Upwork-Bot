@@ -1,10 +1,10 @@
 {
   "date": "2026-12-02",
   "lastDigestSentDate": "2026-12-02",
-  "totalScanned": 54,
-  "matchedFilters": 11,
+  "totalScanned": 55,
+  "matchedFilters": 12,
   "byKeyword": {
-    "wordpress developer": 11
+    "wordpress developer": 12
   },
   "topJobs": [
     {
@@ -83,6 +83,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022128234619189312242",
       "addedAt": "2026-12-02T21:10:41.367Z"
+    },
+    {
+      "title": "PHP Website Update and Optimization",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022128244339037667986",
+      "addedAt": "2026-12-02T21:48:40.904Z"
     }
   ]
 }

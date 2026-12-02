@@ -1,5 +1,34 @@
 [
   {
+    "id": "2128244339037667986",
+    "ciphertext": "~022128244339037667986",
+    "title": "PHP Website Update and Optimization",
+    "description": "I need a developer to update the PHP version on my website and improve the overall performance of key pages. The work includes identifying outdated components, making necessary updates, and streamlining page structure for better efficiency. I’m looking for someone who can assess the current setup, implement changes carefully, and help ensure the site runs smoothly after the update. Please share relevant experience with similar website improvements and your approach to handling PHP upgrades.\nI'm looking to archive some pages, streamline others.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 2,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "php",
+      "mysql",
+      "web-programming",
+      "wordpress"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! I can help you safely upgrade your PHP version, streamline your page structure, and optimize your overall site performance without breaking functionality. \n\nMy approach to PHP upgrades starts with a thorough audit of your current codebase, plugins, and theme files to identify deprecated functions and outdated components before making any changes. Once the environment is updated, I focus on database optimization, streamlining your page structure, and archiving unnecessary pages to ensure your key pages load fast and run smoothly. You can see examples of my performance-focused work on complex sites like https://www.snopud.com/.\n\nCould you share which PHP version you are currently running and what target version you need to move to?",
+    "publishedDateTime": "2026-12-02T21:46:09+0000",
+    "addedAt": "2026-12-02T21:48:42.021Z",
+    "url": "https://www.upwork.com/jobs/~022128244339037667986",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128244339037667986/apply/"
+  },
+  {
     "id": "2128234619189312242",
     "ciphertext": "~022128234619189312242",
     "title": "WordPress Membership Developer: Bilingual Non-Profit (PMPro, Stripe)",
