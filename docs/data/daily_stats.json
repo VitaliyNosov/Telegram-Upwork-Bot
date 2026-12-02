@@ -1,10 +1,10 @@
 {
   "date": "2026-12-02",
   "lastDigestSentDate": "2026-12-01",
-  "totalScanned": 33,
-  "matchedFilters": 7,
+  "totalScanned": 34,
+  "matchedFilters": 8,
   "byKeyword": {
-    "wordpress developer": 7
+    "wordpress developer": 8
   },
   "topJobs": [
     {
@@ -55,6 +55,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022127893163661122513",
       "addedAt": "2026-12-01T22:32:40.967Z"
+    },
+    {
+      "title": "Looking to Partner With Website Design & Development Agencies",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022128142943166859318",
+      "addedAt": "2026-12-02T15:06:39.557Z"
     }
   ]
 }

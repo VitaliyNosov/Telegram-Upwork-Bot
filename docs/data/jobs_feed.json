@@ -1,5 +1,35 @@
 [
   {
+    "id": "2128142943166859318",
+    "ciphertext": "~022128142943166859318",
+    "title": "Looking to Partner With Website Design & Development Agencies",
+    "description": "Hey everyone,\n\nI own an AI automation agency and I'm looking to partner with other agency owners who specialize in website design and development for service based businesses.\n\nWe're looking for referral partners who can introduce us to businesses within their existing client network, with compensation for successful referrals.\n\nGive me a shout.\n\nCheers!",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Canada",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 3,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-design",
+      "web-programming",
+      "wordpress",
+      "landing-pages",
+      "website-redesign"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nI run a WordPress development practice and love the idea of a mutual partnership between agencies. \n\nAs a developer who frequently builds and redesigns sites for service-based businesses (like https://www.seeintl.org/), I often work with clients who are looking to scale operations, implement AI lead-generation, and automate their workflows. Teaming up means I can confidently introduce your AI automation agency to my client network when they need those systems, while you have a reliable technical partner for custom web builds, landing pages, and ongoing site maintenance.\n\nLet's chat about how we can seamlessly cross-refer clients and add mutual value to our businesses. Are you available for a quick chat this week?",
+    "publishedDateTime": "2026-12-02T15:03:11+0000",
+    "addedAt": "2026-12-02T15:06:40.624Z",
+    "url": "https://www.upwork.com/jobs/~022128142943166859318",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128142943166859318/apply/"
+  },
+  {
     "id": "2128052423288271124",
     "ciphertext": "~022128052423288271124",
     "title": "WordPress Developer – Travel Affiliate Website with Search Engine & API Integrations",
