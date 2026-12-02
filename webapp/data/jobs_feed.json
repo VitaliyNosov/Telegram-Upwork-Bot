@@ -1,5 +1,46 @@
 [
   {
+    "id": "2128234619189312242",
+    "ciphertext": "~022128234619189312242",
+    "title": "WordPress Membership Developer: Bilingual Non-Profit (PMPro, Stripe)",
+    "description": "I'm hiring, on behalf of a national not-for-profit professional association in Canada, a WordPress specialist to build its new bilingual (English/French) membership website. It replaces an outdated custom (non-WordPress) site, so the work includes member migration and redirects from the old site.\n\nThis is Phase 1 of a three-phase program to overhaul the association's website: sleek, modern and engaging, with more traffic, more members and easier renewals. Phase 1 builds the foundation. Later phases build on it, so we'd love to continue with the right partner.\n\nWHAT'S ALREADY DONE\nA clickable prototype of every page and a complete documentation set, built with Claude (AI) and reviewed and maintained by an experienced QA manager: over 170 requirements with acceptance tests, sitemap, wireframes, design system, content model, integration spec, payment settings, EN/FR interface text and a URL inventory of the old site. Full list attached. The prototype shows behaviour; it is not code to reuse.\n\nWHAT YOU'LL DO\n\nVisual design: 3 home page concepts, then style guide and mockups, from the design system and wireframes\nBuild about 47 page templates in two languages (GeneratePress child theme, GenerateBlocks)\nMembership and payments: one paid level, Stripe renewals, 14-day grace period, member area, members-only content, event registration with member pricing\nBilingual setup with Polylang, French formats, emails in each member's language\nInsights tracker: a \"Development\" content type, a tracker page with filters, ranking and a monthly timeline, topic and series archives, long-form reports with table of contents and PDF, and status-change email alerts\nFluentCRM automations, Amazon SES, CASL consent; Complianz and Matomo\nLight custom PHP/JS in a small site plugin (grace period, email confirmation, French membership emails)\nMigrate [about X] members and contacts; load the 301 redirects (map provided)\nWCAG 2.2 AA, security baseline, performance targets; support the independent security review\nDNS cutover (SPF, DKIM, DMARC), launch checklist, configuration guide, deployment runbook, editor training, 30-day warranty\n\nContent and French translation are provided by the association.\n\nSTACK\nKinsta (Canada) with Cloudflare and Turnstile · WordPress, GeneratePress, GP Premium, GenerateBlocks Pro · Polylang Pro · Paid Memberships Pro, Stripe · FluentCRM Pro, FluentSMTP, Amazon SES (Canada) · Fluent Forms Pro · Rank Math · Complianz Premium, Matomo · Looker Studio · Wordfence, WP Activity Log Premium · GitHub · AWS S3 (Canada) backups · Bitwarden · Google Workspace. Every plugin is justified in a register.\n\nWHO I'M LOOKING FOR\n\nProven WordPress membership or registration sites, ideally for associations (links please)\nHands-on Paid Memberships Pro (or similar) with Stripe subscriptions and webhooks\nTechnical depth: configuration, custom functions, integrations, migrations\nBilingual WordPress (Polylang or WPML) a strong plus; French a bonus\nAccessibility knowledge and a habit of testing your own work\nSome overlap with Eastern Time; weekly demos\n\nHOW WE'LL WORK\n\nStarts with a short paid review of the documents: you confirm the stack and give a fixed-price estimate\nFixed price per milestone: design; membership and payments; email and reporting; launch readiness; launch and warranty\nEach milestone is paid when it is demoed and its acceptance criteria with no open critical or high defects\nBuild starts early January 2027; Board testing early March; launch late March 2027\nThe association buys all licences in its name; you use your own design tool\nOwnership: all code, themes, plugins, designs, configurations, content, documentation and test results belong to the association, with all rights assigned in the contract. Code lives in its GitHub and is handed over in full. Third-party and AI-assisted code must be free to assign and use.\nYour own logins with two-factor authentication, removed at handover\nDevelopment uses test data. Real member data is handled only for the migration, on the association's systems, under a confidentiality agreement, and never in AI tools\n\nABOUT ME\nI'm the product owner and architect. I'm a QA/test specialist and QA manager with 26 years of experience and have helped build many websites. You'll get clear requirements, fast answers and acceptance tests before you start. I'm looking for a partner who's excited by this project and takes pride in the details.\n\nStart your proposal with the word \"Bilingual\" so I know you've read this.\n\n\"Project documents (summary)\nDocumentation provided to the selected developer (Markdown, CSV and PDF),\n\nWhat is being built, the stack, the rules, and which file wins when two disagree\nClickable website prototype: every page and member state, English and French (behaviour reference only)\nRequirements and acceptance tests (CSV): over 170 active functional requirements, the non-functional requirements, acceptance tests\n02 Current Site and Website Plan\n03 Architecture and Plugins\n04 Privacy, Security and Legal\n05 Users and Information Architecture (personas, journeys, bilingual sitemap)\n06 Design (brand basics, components, English/French formats) and design-tokens.json\n07 Analytics, KPIs and Dashboard\n12 Wireframes, desktop and mobile (PDF), plus the Wireframes delta\n15 Content Model\n16 Development Standards and Definition of Done\n19 Insights Editorial Standard\n21 Integration and API Specification (membership states, Stripe webhooks)\n22 Current Site Crawl and URL Inventory (with proposed redirects)\n23 Legal and Compliance Requirements Assessment\nBuild data (CSV): EN/FR interface text, plugin register, CRM fields, tags, segments, emails and automations, accessibility checklist, SEO plan, redirects\nPayments and tax setup (CSV): every Paid Memberships Pro and Stripe setting\n\nSCREENING QUESTIONS\n\nShare links to 2 or 3 membership or registration sites you built, and what you did on each.\nWhich membership plugin and payment setup would you use for automatic renewals with a 14-day grace period, and why?\nDescribe how you've handled Stripe webhooks for failed renewals.\nWhat's your experience with bilingual WordPress (Polylang or WPML) and with migrating member data from a non-WordPress system?\nDescribe your Git workflow and how you deploy from staging to live.\nHow do you test accessibility, and with which tools?\nDo you use AI coding tools? \nWhat's your level of spoken and written French? (A bonus, not required.)\nWhat's your availability from January to March 2027, and how many hours overlap with Eastern Time?",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Canada",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 8,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "css",
+      "cms-development",
+      "bug-fixes",
+      "akismet",
+      "all-in-one-seo-pack",
+      "analytics-plugin",
+      "payment",
+      "customer-support-plugin",
+      "wordpress-plugin",
+      "wordpress-seo-plugins",
+      "web-programming",
+      "web-design",
+      "api",
+      "stripe"
+    ],
+    "score": 100,
+    "coverLetter": "Bilingual membership website requirements are well within my core expertise, and I am ready for this project. \n\nAs a WordPress developer with extensive experience building membership sites, handling complex migrations, and configuring multilingual setups using Polylang, I love working with structured requirements like the 170+ acceptance tests and documentation you've prepared with your QA background. For a project requiring automatic renewals, Stripe webhooks, and a 14-day grace period, I rely on Paid Memberships Pro paired with Stripe, as it offers granular control over billing states, webhook handling for failed payments, and seamless custom PHP extensions when needed. \n\nMy tech stack matches your exact requirements (GeneratePress, GenerateBlocks, PMPro, Stripe, FluentCRM, Polylang), and my work on non-profit sites like https://www.seeintl.org and https://www.daysforgirls.org demonstrates my focus on clean code and performance. I work comfortably with Git, stage updates via Kinsta/Cloudflare, test rigorously for WCAG 2.2 AA accessibility, and have full availability for the January–March 2027 timeline with strong Eastern Time overlap.\n\nShall we start with the short paid review of your documents so I can provide a fixed-price estimate?",
+    "publishedDateTime": "2026-12-02T21:07:38+0000",
+    "addedAt": "2026-12-02T21:10:42.970Z",
+    "url": "https://www.upwork.com/jobs/~022128234619189312242",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128234619189312242/apply/"
+  },
+  {
     "id": "2128215567579012049",
     "ciphertext": "~022128215567579012049",
     "title": "Monthly Woocomerce plugin/PHP and AWS server maintenence",
