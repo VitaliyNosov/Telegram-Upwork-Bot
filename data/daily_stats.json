@@ -1,8 +1,18 @@
 {
   "date": "2026-12-03",
   "lastDigestSentDate": "2026-12-02",
-  "totalScanned": 1,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 2,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Wordpress to Clio Integration Help",
+      "budget": "$14-$50/hr",
+      "score": 5100,
+      "url": "https://www.upwork.com/jobs/~022128256824468626385",
+      "addedAt": "2026-12-02T22:38:41.373Z"
+    }
+  ]
 }

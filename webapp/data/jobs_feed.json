@@ -1,5 +1,31 @@
 [
   {
+    "id": "2128256824468626385",
+    "ciphertext": "~022128256824468626385",
+    "title": "Wordpress to Clio Integration Help",
+    "description": "Hello, I need to set up an integration from WordPress Gravity Forms to Clio Grow. I have the plugin purchased and installed, and need to figure out how to get the Client ID, Client Secret, and Clio Grow API Token to complete the Clio configuration. \n\nI am logged into Clio grow and have access to the website. We will need to get on a video call for you to walk me through it because I can't give you access to Clio Grow. \n\nhttps://www.weconnectcode.com/plugin/clio-grow-for-gravity-forms",
+    "isHourly": true,
+    "hourlyBudgetMin": 14,
+    "hourlyBudgetMax": 50,
+    "budgetDisplay": "$14 - $50/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.99,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 40,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress"
+    ],
+    "score": 5100,
+    "coverLetter": "Hi! \n\nI can hop on a quick video call with you right now or whenever you're ready to help you generate those Clio Grow API credentials (Client ID, Client Secret, and API Token) and get your Gravity Forms integration fully connected and working. \n\nI work extensively with WordPress, API integrations, and form plugins like Gravity Forms, so I know exactly where to guide you inside the Clio developer settings without needing direct access to your account. \n\nAre you available for a quick screen-share call sometime today to knock this out?",
+    "publishedDateTime": "2026-12-02T22:35:46+0000",
+    "addedAt": "2026-12-02T22:38:42.415Z",
+    "url": "https://www.upwork.com/jobs/~022128256824468626385",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128256824468626385/apply/"
+  },
+  {
     "id": "2128244339037667986",
     "ciphertext": "~022128244339037667986",
     "title": "PHP Website Update and Optimization",
