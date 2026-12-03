@@ -1,5 +1,31 @@
 [
   {
+    "id": "2128317701915112023",
+    "ciphertext": "~022128317701915112023",
+    "title": "WordPress Developer for Multi-Provider Psychiatry Website with Directory and Booking",
+    "description": "**IMPORTANT: ALL APPLICATIONS AND COMMUNICATION MUST REMAIN ON UPWORK. Please do not contact me or my practice directly via email, phone, text message, social media, or through our website. Only proposals submitted through Upwork will be reviewed. Applicants who contact the practice outside of Upwork will not be considered.**\n\n### Project Overview\n\nI am looking for an experienced WordPress developer to design and develop a professional, modern, and scalable website for Waypoint Psychiatry, a growing multi-provider telehealth psychiatric practice serving multiple states.\n\nThe website should be clean, welcoming, easy to navigate, and designed to accommodate additional providers, states, and insurance plans as the practice expands.\n\n### Project Requirements\n\n- Professional, modern design consistent with our existing logo and brand colors.\n- Mobile-friendly and responsive across all devices.\n- Searchable provider directory with filters for state, insurance, specialty, age group, and availability.\n- Individual provider profiles featuring professional photos, biographies, credentials, specialties, accepted insurance, and booking options.\n- Smart appointment routing to the appropriate Headway or SimplePractice scheduling page based on the patient's selections.\n- State-specific service and insurance information.\n- Homepage, About Us, Services, Meet Our Providers, Insurance, FAQs, Contact, and applicable privacy and policy pages.\n- User-friendly WordPress backend that allows administrative staff to independently add, remove, and update providers, insurance plans, states, and booking links without requiring a developer.\n- Basic SEO optimization, fast loading speeds, accessibility, and website security.\n- Privacy-focused design without Meta Pixel, Google Analytics, or other unnecessary patient-tracking technologies.\n- No collection of sensitive patient health information through unsecured website forms.\n- Full administrative access and ownership of the completed website.\n- Basic training or written instructions for managing and updating the website.\n\n### Ideal Candidate\n\n- Experience developing healthcare, mental health, or professional service websites.\n- Strong WordPress development and design skills.\n- Experience creating searchable directories and conditional appointment routing.\n- Understanding of healthcare privacy and security considerations.\n- Ability to communicate effectively and meet agreed-upon deadlines.\n- Ability to create a professional, customized website rather than a generic template-based design.\n\n### Budget\n\n**$450 fixed price.**\n\nPlease confirm that you can complete the project within the stated budget before applying. Any additional plugin, licensing, or recurring costs must be disclosed upfront.\n\n### Application Requirements\n\nPlease include the following in your Upwork proposal:\n\n- Examples of relevant websites you have developed.\n- Your proposed approach to building the website.\n- Experience with searchable provider directories and appointment routing.\n- Estimated project completion timeline.\n- Confirmation that you can complete the project within the $450 budget.\n- Details regarding any additional or recurring costs.\n\nI am looking for someone who can build a professional website that supports the practice's current needs while allowing for future expansion without requiring a complete redesign.\n\n**REMINDER: Please submit your proposal and communicate exclusively through Upwork. Do not call, text, email, or otherwise contact the practice directly regarding this job posting.**",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 7,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress-website"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! I confirm that I can complete this project within your $450 fixed-price budget, with no hidden costs or recurring fees beyond standard hosting/domain. \n\nTo build Waypoint Psychiatry's multi-provider platform, I will set up a custom WordPress architecture using Advanced Custom Fields (ACF) to create a fully searchable, filterable provider directory. This will allow your admin staff to easily manage providers, states, and insurance plans without touching code. I'll also implement conditional logic for smart routing to Headway/SimplePractice scheduling links, while ensuring strict privacy compliance (no unnecessary trackers or unsecured health forms). \n\nFor relevant work, you can review https://www.cchpca.org/—a professional, structured directory site I developed. \n\nI can complete this within [Insert Timeline, e.g., 2 weeks] and will provide full ownership and training. Do you already have your preferred hosting and domain set up, or should we factor that into the initial steps?",
+    "publishedDateTime": "2026-12-03T05:37:45+0000",
+    "addedAt": "2026-12-03T05:39:03.829Z",
+    "url": "https://www.upwork.com/jobs/~022128317701915112023",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128317701915112023/apply/"
+  },
+  {
     "id": "2128332087382563793",
     "ciphertext": "~022128332087382563793",
     "title": "Fix and Migrate Websites",

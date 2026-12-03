@@ -1,10 +1,10 @@
 {
   "date": "2026-12-03",
   "lastDigestSentDate": "2026-12-02",
-  "totalScanned": 12,
-  "matchedFilters": 3,
+  "totalScanned": 13,
+  "matchedFilters": 4,
   "byKeyword": {
-    "wordpress developer": 3
+    "wordpress developer": 4
   },
   "topJobs": [
     {
@@ -20,6 +20,13 @@
       "score": 3099,
       "url": "https://www.upwork.com/jobs/~022128332087382563793",
       "addedAt": "2026-12-03T03:37:02.028Z"
+    },
+    {
+      "title": "WordPress Developer for Multi-Provider Psychiatry Website with Directory and Booking",
+      "budget": "Fixed-price",
+      "score": 150,
+      "url": "https://www.upwork.com/jobs/~022128317701915112023",
+      "addedAt": "2026-12-03T05:39:02.674Z"
     },
     {
       "title": "Website Developer Needed",
