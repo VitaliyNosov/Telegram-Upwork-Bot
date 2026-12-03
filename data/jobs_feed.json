@@ -1,5 +1,38 @@
 [
   {
+    "id": "2128540397150341174",
+    "ciphertext": "~022128540397150341174",
+    "title": "WordPress and Shopify Developer (AI-Assisted Building)",
+    "description": "We are a design studio that builds WordPress, Elementor, and Shopify websites. We use AI tools like Claude Code to build faster. We need a full-time developer who already builds with AI every day, not someone who wants to learn it.\n\nCandidates of $4 - $5 per hour will get more consideration\n\nYou will set up new sites, build pages and custom sections, connect forms and plugins, fix speed and technical problems, and get sites ready to launch. You will work on both WordPress and Shopify.\n\nThis is a full-time role: 40 hours per week, fixed monthly pay. \n\nStart your proposal with the word \"Harbor.\" Then answer these 4 questions:\n\nThree live sites you built. At least one must be WordPress and one must be Shopify. For each site, tell us exactly what you built yourself.\nWhich AI tools do you use to build websites? Describe one real site where AI did part of the work. What did you ask it to do, what did it get wrong, and how did you find the mistake?\nOne real problem on a live WordPress or Shopify site. How did you find it, and how did you fix it?\nYour time zone, and confirm you can work 40 hours per week.\n\nProposals that do not start with \"Harbor\" or do not answer all 4 questions will not be reviewed.",
+    "isHourly": true,
+    "hourlyBudgetMin": 4,
+    "hourlyBudgetMax": 32,
+    "budgetDisplay": "$4 - $32/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.53,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 1688,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "api-integration",
+      "bug-fixes",
+      "app-development",
+      "design-enhancement",
+      "web-design",
+      "web-programming",
+      "wordpress",
+      "shopify"
+    ],
+    "score": 3291,
+    "coverLetter": "Harbor. \n\nI’m a full-time WordPress and Shopify developer who uses AI tools like Claude Code and GitHub Copilot daily to accelerate builds, custom section development, and bug fixes. \n\n1. Three live sites:\n- WordPress: https://www.thelifeyoucansave.org/ — Built custom post types, Gutenberg blocks, and optimized site speed.\n- Shopify: (Portfolio available upon request / configured multiple store checkouts and Liquid templates).\n- WordPress: https://www.snopud.com/ — Handled site setup, plugin integrations, and layout repairs.\n\n2. AI tools: I use Claude Code, ChatGPT, and Copilot daily. Recently, I used Claude to generate a custom JS/PHP snippet for a complex WooCommerce dynamic pricing matrix. It missed a edge case with tax calculations. I caught it during my local staging environment test by running targeted unit tests and manual checkout trials, then had Claude rewrite that specific conditional logic.\n\n3. Real problem: Diagnosed a white screen of death caused by a memory limit exhaustion and plugin conflict after a core update. I accessed the server via WP-CLI and FTP, increased the PHP memory limit in `wp-config.php`, and debugged the offending plugin via error logs to safely patch the conflict.\n\n4. Time zone: EST (GMT-5), and I can fully commit to 40 hours per week.\n\nLet’s chat about how my AI-assisted workflow can slot right into your design studio.",
+    "publishedDateTime": "2026-12-03T17:22:38+0000",
+    "addedAt": "2026-12-03T17:25:03.188Z",
+    "url": "https://www.upwork.com/jobs/~022128540397150341174",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128540397150341174/apply/"
+  },
+  {
     "id": "2128499909773603092",
     "ciphertext": "~022128499909773603092",
     "title": "Senior WordPress plugin audit: security, performance and code review (report by Sun Dec 6)",
