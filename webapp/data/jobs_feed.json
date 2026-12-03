@@ -1,5 +1,35 @@
 [
   {
+    "id": "2128557118116575986",
+    "ciphertext": "~022128557118116575986",
+    "title": "WordPress PageSpeed Optimization: Improve FCP, LCP & Speed Index",
+    "description": "We are looking for an experienced WordPress performance optimization specialist to further improve our website's loading speed.\n\nCurrent situation\n\nOur WordPress website already has good Google PageSpeed Insights scores. We have completed several optimization steps, including:\n\n- Configuring Autoptimize and WP Super Cache plugins.\n- Optimizing website images.\n- Implementing various other performance improvements.\n\nWhat we need\n\nOur main goal is to improve the following metrics in Google PageSpeed Insights for all pages:\n\n- First Contentful Paint (FCP) – bring into the green zone.\n- Largest Contentful Paint (LCP) – bring into the green zone.\n- Speed Index (SI) – improve the current result.\n\nThe overall PageSpeed scores are already good, so we are looking for targeted improvements rather than general optimization.\n\nPlease see the attached Lighthouse report showing the current performance issues.\n\nWe are looking for someone with proven experience in WordPress performance optimization who can identify and fix the remaining bottlenecks without affecting the website's design or functionality.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 6,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "page-speed-optimization",
+      "wordpress",
+      "css",
+      "php",
+      "javascript"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nI specialize in targeted WordPress performance optimization and can help you push your FCP, LCP, and Speed Index securely into the green zone without breaking your design. \n\nSince you already have foundational caching and image optimization in place (such as WP Super Cache and Autoptimize), I focus on the advanced bottlenecks that standard plugins miss. This includes eliminating render-blocking resources, optimizing critical CSS paths, deferring non-essential JavaScript, and streamlining database queries or heavy third-party scripts impacting your main-thread work. \n\nYou can review my performance work on complex builds like https://www.snopud.com/, where high traffic and speed are critical. \n\nCould you share the Lighthouse report or your URL so I can quickly audit the exact LCP element and main-thread blockers holding your scores back?\n\nBest regards,\nWordPress Performance Specialist",
+    "publishedDateTime": "2026-12-03T18:29:01+0000",
+    "addedAt": "2026-12-03T18:31:08.535Z",
+    "url": "https://www.upwork.com/jobs/~022128557118116575986",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128557118116575986/apply/"
+  },
+  {
     "id": "2128503581756731668",
     "ciphertext": "~022128503581756731668",
     "title": "# WordPress / WooCommerce Developer With Strong Web Design Skills",

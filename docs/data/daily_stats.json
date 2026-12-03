@@ -1,10 +1,10 @@
 {
   "date": "2026-12-03",
   "lastDigestSentDate": "2026-12-02",
-  "totalScanned": 40,
-  "matchedFilters": 11,
+  "totalScanned": 41,
+  "matchedFilters": 12,
   "byKeyword": {
-    "wordpress developer": 11
+    "wordpress developer": 12
   },
   "topJobs": [
     {
@@ -62,6 +62,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022128319047654048960",
       "addedAt": "2026-12-03T02:46:59.841Z"
+    },
+    {
+      "title": "WordPress PageSpeed Optimization: Improve FCP, LCP & Speed Index",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022128557118116575986",
+      "addedAt": "2026-12-03T18:31:02.332Z"
     },
     {
       "title": "Experienced web designer needed to apply a new brand to an existing WordPress website",
