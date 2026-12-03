@@ -1,5 +1,34 @@
 [
   {
+    "id": "2128626143464751762",
+    "ciphertext": "~022128626143464751762",
+    "title": "Website and email issues",
+    "description": "I am getting this message when I send some emails and need help fixing it.   This is the PPE Hosted Dispatch mail system.\n\nPPE Hosted tried to deliver your email message, but was unable to do so for reasons outside our control.\n\nWe recommend contacting the person or service responsible for looking after the recipient domain's email server directly.\n\nThe last error message we have available from the recipient's server is included right below, along with an extract of your\nemail:\n\n\n\n    550-5.7.26 Your email has been blocked because the sender is\n    unauthenticated. 550-5.7.26 Gmail requires all senders to authenticate with\n    either SPF or DKIM. 550-5.7.26  550-5.7.26  Authentication results:\n    550-5.7.26  DKIM = did not pass 550-5.7.26  SPF  with ip:\n    [205.220.189.80] = did not pass 550-5.7.26  550-5.7.26  For instructions on\n    setting up authentication, go to 550 5.7.26\n    \n    6a1803df08f44-921e271ad66si1043196d6.404 - gsmtp (in reply to end of DATA\n    command)",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 35,
+    "budgetDisplay": "$15 - $35/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.74,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 186,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "html",
+      "wordpress",
+      "web-programming",
+      "godaddy"
+    ],
+    "score": 3595,
+    "coverLetter": "Hi! \n\nI can help you fix this email delivery and authentication issue right away. \n\nThe error message clearly shows that your emails to Gmail are failing because your SPF and DKIM records are not properly configured on your GoDaddy-managed domain/hosting, causing Gmail to block them as unauthenticated. \n\nI regularly resolve WordPress and domain-level email delivery issues, including setting up proper DNS authentication (SPF, DKIM, DMARC) to ensure your emails reliably reach inboxes without bouncing. \n\nLet's get this sorted out quickly. Could you share your domain registrar access or let me know if your DNS is managed directly through GoDaddy? \n\nBest regards,\nWordPress & CMS Expert",
+    "publishedDateTime": "2026-12-03T23:03:17+0000",
+    "addedAt": "2026-12-03T23:05:04.035Z",
+    "url": "https://www.upwork.com/jobs/~022128626143464751762",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128626143464751762/apply/"
+  },
+  {
     "id": "2128625561046026294",
     "ciphertext": "~022128625561046026294",
     "title": "WordPress Website Redesign, Technical SEO, Speed Optimization & Security",
