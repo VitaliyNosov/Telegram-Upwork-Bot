@@ -1,10 +1,10 @@
 {
   "date": "2026-12-03",
   "lastDigestSentDate": "2026-12-02",
-  "totalScanned": 38,
-  "matchedFilters": 10,
+  "totalScanned": 39,
+  "matchedFilters": 11,
   "byKeyword": {
-    "wordpress developer": 10
+    "wordpress developer": 11
   },
   "topJobs": [
     {
@@ -20,6 +20,13 @@
       "score": 5100,
       "url": "https://www.upwork.com/jobs/~022128256824468626385",
       "addedAt": "2026-12-02T22:38:41.373Z"
+    },
+    {
+      "title": "# WordPress / WooCommerce Developer With Strong Web Design Skills",
+      "budget": "$14-$32/hr",
+      "score": 3350,
+      "url": "https://www.upwork.com/jobs/~022128503581756731668",
+      "addedAt": "2026-12-03T17:59:02.841Z"
     },
     {
       "title": "WordPress and Shopify Developer (AI-Assisted Building)",
