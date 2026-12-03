@@ -1,5 +1,34 @@
 [
   {
+    "id": "2128615390852142711",
+    "ciphertext": "~022128615390852142711",
+    "title": "Website Revamp with Speaker Experience",
+    "description": "We need a freelancer to revamp our website and improve the overall speaker experience. The project includes updating the site structure, refining the user journey, and creating a more engaging and professional presentation. You should be able to assess the current site, recommend improvements, and implement changes that enhance usability and visual appeal. Experience with similar website refresh projects is important, and we’re looking for someone who can deliver a polished, user-friendly result.",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$15 - $30/hr",
+    "client": {
+      "country": "Australia",
+      "totalFeedback": 4.92,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 507,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-design",
+      "web-programming",
+      "content-writing"
+    ],
+    "score": 3098,
+    "coverLetter": "Hi! \n\nRevamping a website to improve both its structure and the specific user journey—especially for a unique use case like a speaker experience—requires a sharp balance of clean design and seamless functionality. \n\nI specialize in WordPress redesigns, UX improvements, and custom development, turning outdated sites into polished, professional platforms. Whether it's restructuring content flows, refining the visual hierarchy using modern builders or custom Gutenberg/ACF setups, or optimizing overall usability, I focus on delivering a high-performing result that engages your audience from the moment they land on the page. \n\nYou can view an example of my recent WordPress work here: https://about.offerup.com/\n\nAre you looking to keep the current theme and structure as a base, or are you envisioning a complete rebuild from the ground up? Let's discuss your vision.",
+    "publishedDateTime": "2026-12-03T22:20:34+0000",
+    "addedAt": "2026-12-03T22:23:05.852Z",
+    "url": "https://www.upwork.com/jobs/~022128615390852142711",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128615390852142711/apply/"
+  },
+  {
     "id": "2128544870255784535",
     "ciphertext": "~022128544870255784535",
     "title": "Ongoing WordPress Agency for a News Website: Maintenance, Support, Development and Redesign",

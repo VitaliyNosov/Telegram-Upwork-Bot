@@ -1,8 +1,18 @@
 {
   "date": "2026-12-04",
   "lastDigestSentDate": "2026-12-03",
-  "totalScanned": 3,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 4,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Website Revamp with Speaker Experience",
+      "budget": "$15-$30/hr",
+      "score": 3098,
+      "url": "https://www.upwork.com/jobs/~022128615390852142711",
+      "addedAt": "2026-12-03T22:23:01.162Z"
+    }
+  ]
 }
