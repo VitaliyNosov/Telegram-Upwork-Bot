@@ -1,12 +1,19 @@
 {
   "date": "2026-12-04",
   "lastDigestSentDate": "2026-12-03",
-  "totalScanned": 5,
-  "matchedFilters": 2,
+  "totalScanned": 6,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
+    {
+      "title": "WordPress Website Redesign, Technical SEO, Speed Optimization & Security",
+      "budget": "$35-$35/hr",
+      "score": 3600,
+      "url": "https://www.upwork.com/jobs/~022128625561046026294",
+      "addedAt": "2026-12-03T23:03:00.910Z"
+    },
     {
       "title": "Website Revamp with Speaker Experience",
       "budget": "$15-$30/hr",

@@ -1,5 +1,37 @@
 [
   {
+    "id": "2128625561046026294",
+    "ciphertext": "~022128625561046026294",
+    "title": "WordPress Website Redesign, Technical SEO, Speed Optimization & Security",
+    "description": "We are looking to redesign our existing WordPress website and improve its search visibility, performance, and security.\nScope of Work:\n- WordPress Website Redesign & Development: Build a modern, responsive, and user-friendly design on a staging environment before going live.\n- Technical & On-Page SEO: Optimize site architecture, URL structure, metadata, schema markup, internal linking, and search engine indexing.\n- Page Speed & Performance Optimization: Improve Core Web Vitals, caching, image/asset optimization, and database performance.\n- WordPress Security & Maintenance: Implement security hardening, firewall/backup configurations, core/theme/plugin updates, and ongoing stability checks.\n- Launch & Post-Launch Support: Smooth migration from staging to live with zero downtime and post-launch verification.",
+    "isHourly": true,
+    "hourlyBudgetMin": 35,
+    "hourlyBudgetMax": 35,
+    "budgetDisplay": "$35 - $35/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.99,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 15,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-design",
+      "wordpress-website",
+      "website-redesign",
+      "seo",
+      "page-speed-optimization",
+      "web-programming"
+    ],
+    "score": 3600,
+    "coverLetter": "Hi! \n\nI can help you completely overhaul your WordPress site—handling the redesign, technical SEO, performance tuning, and security hardening all in one go. \n\nI specialize in custom WordPress development, Core Web Vitals optimization, and robust security implementation. I always build and test everything on a secure staging environment first to ensure a seamless zero-downtime migration when we go live. You can check out a similar full-site WordPress build I recently completed here: https://www.thelifeyoucansave.org/.\n\nAre you currently working with an existing design/branding guide for the redesign, or will we be developing the new layout from scratch? Let's chat about your timeline!",
+    "publishedDateTime": "2026-12-03T23:00:59+0000",
+    "addedAt": "2026-12-03T23:03:03.699Z",
+    "url": "https://www.upwork.com/jobs/~022128625561046026294",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128625561046026294/apply/"
+  },
+  {
     "id": "2128624647931823296",
     "ciphertext": "~022128624647931823296",
     "title": "Experienced web designer needed to apply a new brand to an existing WordPress website",
