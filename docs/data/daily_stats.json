@@ -1,10 +1,10 @@
 {
   "date": "2026-12-03",
   "lastDigestSentDate": "2026-12-02",
-  "totalScanned": 13,
-  "matchedFilters": 4,
+  "totalScanned": 14,
+  "matchedFilters": 5,
   "byKeyword": {
-    "wordpress developer": 4
+    "wordpress developer": 5
   },
   "topJobs": [
     {
@@ -34,6 +34,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022128319047654048960",
       "addedAt": "2026-12-03T02:46:59.841Z"
+    },
+    {
+      "title": "Website and/or Landing Page Designer for a Solo Tutoring Business",
+      "budget": "Fixed-price",
+      "score": 0,
+      "url": "https://www.upwork.com/jobs/~022128365419946181824",
+      "addedAt": "2026-12-03T05:51:00.676Z"
     }
   ]
 }
