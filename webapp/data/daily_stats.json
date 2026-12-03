@@ -1,12 +1,19 @@
 {
   "date": "2026-12-03",
   "lastDigestSentDate": "2026-12-02",
-  "totalScanned": 41,
-  "matchedFilters": 12,
+  "totalScanned": 42,
+  "matchedFilters": 13,
   "byKeyword": {
-    "wordpress developer": 12
+    "wordpress developer": 13
   },
   "topJobs": [
+    {
+      "title": "WooCommerce Developer for Ongoing Support of Custom WordPress Multisite",
+      "budget": "$40-$75/hr",
+      "score": 7650,
+      "url": "https://www.upwork.com/jobs/~022128569115873489172",
+      "addedAt": "2026-12-03T19:20:58.481Z"
+    },
     {
       "title": "React Native and WordPress Developer Needed",
       "budget": "$25-$50/hr",

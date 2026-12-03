@@ -1,5 +1,38 @@
 [
   {
+    "id": "2128569115873489172",
+    "ciphertext": "~022128569115873489172",
+    "title": "WooCommerce Developer for Ongoing Support of Custom WordPress Multisite",
+    "description": "We’re looking for an experienced WooCommerce developer to provide ongoing maintenance and technical support for a custom WordPress multisite.\n\nThis is an established, revenue-generating e-commerce platform with separate consumer and veterinary clinic experiences. It uses custom themes and code alongside WooCommerce, WooCommerce Subscriptions, payment processing, tax, fulfillment, and partner integrations. The site has production, staging, and development environments.\n\nWe have WordPress support in place, but need a technical partner with deeper, hands-on WooCommerce expertise—especially with subscriptions, payment gateways, and troubleshooting how custom code and plugins work together.\n\nWhat you’ll help with\n- Diagnose and resolve WooCommerce checkout, order, account, and subscription issues.\n- Troubleshoot subscription renewals, saved payment methods, and payment tokens.\n- Maintain compatibility among WooCommerce, extensions, the payment gateway, and custom code.\n- Plan and apply updates through staging, then verify key purchase and renewal flows before production deployment.\n- Support custom clinic and customer purchasing rules, including different user roles and purchase experiences.\n- Investigate integration issues involving tax, fulfillment, and partner order processing.\n- Review logs and reproduce issues systematically; explain likely causes and confirm fixes with clear evidence.\n- Provide routine maintenance, security updates, and practical recommendations to reduce recurring issues.\n- Document significant changes, environment-specific settings, and any operational steps we’ll need later.\nInitial priorities\n\nThe first engagement will include reviewing the current setup and open WooCommerce issues. This may include checking subscription payment-method changes, subscription upgrade or migration status, and the end-to-end checkout and renewal paths. We’ll agree on priorities after an initial review.\n\nRequired experience\n- Strong production experience with WooCommerce—not only general WordPress site building.\n- Demonstrated experience with WooCommerce Subscriptions and recurring payments.\n- Experience debugging payment gateway behavior and saved payment methods or tokens.\n- Strong PHP and WordPress development skills, including hooks, filters, custom themes, and plugin interactions.\n- Experience working with staging and production environments, backups, logs, and safe deployment practices.\n- Ability to communicate technical findings clearly to a non-developer and document work as you go.\nExperience with PayPal Commerce Platform or similar WooCommerce gateways, WordPress multisite, WP Engine, and custom e-commerce integrations is a strong plus.\n\nHow we expect to work\n\nThis is an ongoing hourly engagement, beginning with a focused review and continuing with maintenance and issue-based support. Please describe your availability, typical response time, hourly rate, and how you handle urgent production issues.\n\nChanges should be tested in the appropriate non-production environment where practical. Before deploying, we expect a clear summary of the change, the risks or dependencies, and the checks performed. Production changes should be coordinated with us.\n\nWhen applying, please include\n1. A brief example of a difficult WooCommerce or subscription issue you diagnosed and resolved.\n2. Your specific experience with WooCommerce Subscriptions and payment gateway tokenization.\n3. How you would approach a reported issue that appears fixed in the admin but still fails for the customer.\n4. Your hourly rate, availability, and usual response time.\n5. Any questions you would want answered before beginning an initial site review.",
+    "isHourly": true,
+    "hourlyBudgetMin": 40,
+    "hourlyBudgetMax": 75,
+    "budgetDisplay": "$40 - $75/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 4,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "bug-fixes",
+      "e-commerce-website",
+      "payment-gateway-integration",
+      "paypal",
+      "woocommerce",
+      "wordpress",
+      "php",
+      "mysql"
+    ],
+    "score": 7650,
+    "coverLetter": "Hi! To answer your questions directly:\n\n1. **Complex issue solved:** I recently debugged a race condition in WooCommerce Subscriptions where webhook failures during automated renewal attempts left subscriber accounts in an active state without processing payment tokens, requiring custom logging and hook overrides to resolve safely.\n2. **Subscriptions & Tokenization:** I have extensive hands-on experience managing WooCommerce Subscriptions, handling failed renewal flows, and debugging gateway tokenization issues.\n3. **Admin vs. frontend failure:** When an issue works in admin but fails for customers, I investigate AJAX/REST endpoint errors, caching layers, and user-role permission mismatches using browser developer tools and server error logs.\n4. **Availability & Rate:** I am available for ongoing hourly support, with typical response times within a few hours for urgent production issues. \n5. **Initial questions:** Before starting, I’d like to know which specific payment gateway you are using and if there are any current bottlenecks in your staging-to-production deployment pipeline.\n\nWith strong PHP, multisite, and custom e-commerce troubleshooting skills—as demonstrated in projects like https://waapple.org/—I can step in immediately to stabilize your checkout and subscription flows. Let's chat about your current open issues!",
+    "publishedDateTime": "2026-12-03T19:16:41+0000",
+    "addedAt": "2026-12-03T19:21:03.758Z",
+    "url": "https://www.upwork.com/jobs/~022128569115873489172",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128569115873489172/apply/"
+  },
+  {
     "id": "2128557118116575986",
     "ciphertext": "~022128557118116575986",
     "title": "WordPress PageSpeed Optimization: Improve FCP, LCP & Speed Index",
