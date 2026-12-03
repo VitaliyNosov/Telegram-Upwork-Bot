@@ -1,10 +1,10 @@
 {
   "date": "2026-12-03",
   "lastDigestSentDate": "2026-12-03",
-  "totalScanned": 46,
-  "matchedFilters": 14,
+  "totalScanned": 47,
+  "matchedFilters": 15,
   "byKeyword": {
-    "wordpress developer": 14
+    "wordpress developer": 15
   },
   "topJobs": [
     {
@@ -69,6 +69,13 @@
       "score": 150,
       "url": "https://www.upwork.com/jobs/~022128499909773603092",
       "addedAt": "2026-12-03T14:45:01.770Z"
+    },
+    {
+      "title": "Ongoing WordPress Agency for a News Website: Maintenance, Support, Development and Redesign",
+      "budget": "Fixed-price",
+      "score": 148,
+      "url": "https://www.upwork.com/jobs/~022128544870255784535",
+      "addedAt": "2026-12-03T20:42:59.490Z"
     },
     {
       "title": "Website Developer Needed",

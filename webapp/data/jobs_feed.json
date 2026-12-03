@@ -1,5 +1,38 @@
 [
   {
+    "id": "2128544870255784535",
+    "ciphertext": "~022128544870255784535",
+    "title": "Ongoing WordPress Agency for a News Website: Maintenance, Support, Development and Redesign",
+    "description": "We run a news website on WordPress, and we're looking for an agency or established dev team to handle all of our technical needs on an ongoing basis. We don't want a single freelancer for one task. We want a team that owns the platform end to end: they keep it fast, secure and online, fix problems quickly, build new features and redesign the site when it's time.\n\nNews sites have specific needs. We publish every day, traffic spikes when stories break, and downtime costs us readers and ad revenue. We need people who treat our site as if it were their own.\n\nWhat you'll be responsible for\n\n1. Support and troubleshooting\n\n\t•\tFast response to outages, errors and broken features, with a defined emergency SLA\n\t•\tSupport for our editorial team when they hit problems in the CMS\n\t•\tFixing bugs and conflicts after updates\n\n2. WordPress management and maintenance\n\n\t•\tCore, theme and plugin updates, tested safely (staging first)\n\t•\tDaily backups with a tested restore process\n\t•\tSecurity: hardening, malware scanning, firewall and login protection\n\t•\tUptime monitoring and alerts\n\t•\tHosting and server management, including scaling for traffic spikes\n\n3. Performance and SEO technical health\n\n\t•\tPage speed and Core Web Vitals optimization\n\t•\tCaching and CDN setup and tuning (e.g. Cloudflare)\n\t•\tTechnical SEO for news: Google News, News sitemaps, structured data (NewsArticle schema), AMP if needed\n\t•\tDatabase cleanup and optimization\n\n4. Development and new features\n\n\t•\tCustom features for the newsroom: live blogs, breaking news banners, newsletter signup, paywall or membership, author pages, and so on\n\t•\tAd setup and optimization (Google Ad Manager / AdSense / header bidding) without hurting performance\n\t•\tIntegrations with third-party tools (analytics, newsletters, social, push notifications)\n\n5. Redesign (when needed)\n\n\t•\tUX/UI redesign of the site or individual sections\n\t•\tMobile-first design focused on readability and engagement\n\t•\tSmooth migrations without losing SEO rankings or content\n\nWhat we're looking for\n\n\t•\tAn agency or team (not a solo freelancer), with clear roles: developer(s), designer, project manager or account lead\n\t•\tProven experience with news, media or high-traffic WordPress sites. Please share examples.\n\t•\tStrong knowledge of PHP, WordPress architecture, custom themes and plugins, and hosting/server management\n\t•\tClear, proactive communication. You tell us about problems before we notice them.\n\t•\tAvailability that covers our publishing hours, with an emergency plan for nights and weekends\n\t•\tA clear process: ticketing system, staging environment, version control (Git) and documentation\n\nNice to have\n\n\t•\tExperience with WordPress VIP, headless WordPress, or newsroom plugins (e.g. Newspack)\n\t•\tExperience with paywalls/subscriptions (Memberful, Piano, WooCommerce Memberships, etc.)\n\t\nEngagement\n\n\t•\tLong-term, ongoing partnership\n\t•\tWe're open to a monthly retainer (support and maintenance hours), with larger projects such as redesigns quoted separately\n\t\n\nTo apply, please include:\n\n\t1. \tA short intro to your agency: team size, roles and time zones\n\t2. \t2–3 news, media or high-traffic WordPress sites you've built or maintain (links)\n\t3. \tHow you handle emergencies: response times and availability\n\t4. \tYour proposed monthly retainer structure: what's included, hours and pricing\n\t5. \tYour process for updates and deployments (staging, testing, backups)\n\nPlease start your proposal with the word \"NEWSROOM\" so we know you read the full post.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.9,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 551,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming",
+      "web-design",
+      "php",
+      "css",
+      "html",
+      "html5",
+      "javascript"
+    ],
+    "score": 148,
+    "coverLetter": "NEWSROOM! Hi! We understand that for a daily-publishing news site, uptime, speed during traffic spikes, and immediate emergency response are non-negotiable. \n\nWith deep expertise in WordPress architecture, high-traffic performance optimization, database tuning, and rigorous staging-to-production workflows (using Git and WP-CLI), we specialize in end-to-end technical ownership. We handle everything from daily maintenance, security hardening, and Core Web Vitals to custom feature development like breaking news banners, memberships, and ad integrations. For example, we maintain high-traffic platforms like https://www.snopud.com/ and https://waapple.org/.\n\nWe operate with strict SLAs for emergencies, structured monthly retainers covering proactive monitoring and updates, and full staging/backup protocols to ensure zero downtime. \n\nWhen are you available for a quick chat to discuss your traffic patterns and retainer needs?",
+    "publishedDateTime": "2026-12-03T20:40:21+0000",
+    "addedAt": "2026-12-03T20:43:00.542Z",
+    "url": "https://www.upwork.com/jobs/~022128544870255784535",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128544870255784535/apply/"
+  },
+  {
     "id": "2128581873762764854",
     "ciphertext": "~022128581873762764854",
     "title": "Website Designer & Developer for Visual Artists – Ongoing Partnership",
