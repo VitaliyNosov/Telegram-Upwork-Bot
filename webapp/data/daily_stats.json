@@ -1,10 +1,10 @@
 {
   "date": "2026-12-03",
   "lastDigestSentDate": "2026-12-03",
-  "totalScanned": 44,
-  "matchedFilters": 13,
+  "totalScanned": 45,
+  "matchedFilters": 14,
   "byKeyword": {
-    "wordpress developer": 13
+    "wordpress developer": 14
   },
   "topJobs": [
     {
@@ -27,6 +27,13 @@
       "score": 5100,
       "url": "https://www.upwork.com/jobs/~022128256824468626385",
       "addedAt": "2026-12-02T22:38:41.373Z"
+    },
+    {
+      "title": "Website Designer & Developer for Visual Artists – Ongoing Partnership",
+      "budget": "$25-$40/hr",
+      "score": 4100,
+      "url": "https://www.upwork.com/jobs/~022128581873762764854",
+      "addedAt": "2026-12-03T20:11:03.027Z"
     },
     {
       "title": "# WordPress / WooCommerce Developer With Strong Web Design Skills",
