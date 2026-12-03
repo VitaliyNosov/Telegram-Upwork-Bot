@@ -1,5 +1,33 @@
 [
   {
+    "id": "2128477160142500439",
+    "ciphertext": "~022128477160142500439",
+    "title": "React Native and WordPress Developer Needed",
+    "description": "Looking for a developer to support ongoing bug fixes and maintenance for a sports training platform. The platform uses WordPress for the front end, Angular for the backend, and React Native for the iOS app. We also rely on S2Member for membership management and Stripe for payments. The right freelancer should be comfortable troubleshooting issues, improving stability, and helping keep the platform running smoothly over the long term.\n\nI’ve included a Password Word in the first line in the requirements, so please make sure to include it in your proposal. This will help me confirm that you fully understand the project and have read all the requirements carefully, Otherwise I'll ignore your proposal.",
+    "isHourly": true,
+    "hourlyBudgetMin": 25,
+    "hourlyBudgetMax": 50,
+    "budgetDisplay": "$25 - $50/hr",
+    "client": {
+      "country": "United Kingdom",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 10,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "javascript",
+      "wordpress",
+      "web-programming"
+    ],
+    "score": 5150,
+    "coverLetter": "[Insert Password Word Here] — Hi! \n\nI’d love to help you maintain and stabilize your sports training platform. With extensive experience in WordPress development, complex membership systems like s2Member, and Stripe payment integrations, I'm well-equipped to handle the ongoing bug fixes and backend stability your stack requires. \n\nBeyond core WordPress architecture, I specialize in resolving plugin conflicts, optimizing database performance, and ensuring seamless user experiences—similar to the robust functionality I built for platforms like https://www.thelifeyoucansave.org/. \n\nCould you share a few examples of the current bugs or stability issues you're looking to tackle first? Let's get your platform running smoothly.",
+    "publishedDateTime": "2026-12-03T13:11:17+0000",
+    "addedAt": "2026-12-03T13:15:07.053Z",
+    "url": "https://www.upwork.com/jobs/~022128477160142500439",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128477160142500439/apply/"
+  },
+  {
     "id": "2128463310814937746",
     "ciphertext": "~022128463310814937746",
     "title": "Experienced web designer needed to apply a new brand to an existing WordPress website",

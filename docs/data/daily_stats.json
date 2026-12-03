@@ -1,12 +1,19 @@
 {
   "date": "2026-12-03",
   "lastDigestSentDate": "2026-12-02",
-  "totalScanned": 25,
-  "matchedFilters": 7,
+  "totalScanned": 26,
+  "matchedFilters": 8,
   "byKeyword": {
-    "wordpress developer": 7
+    "wordpress developer": 8
   },
   "topJobs": [
+    {
+      "title": "React Native and WordPress Developer Needed",
+      "budget": "$25-$50/hr",
+      "score": 5150,
+      "url": "https://www.upwork.com/jobs/~022128477160142500439",
+      "addedAt": "2026-12-03T13:15:05.218Z"
+    },
     {
       "title": "Wordpress to Clio Integration Help",
       "budget": "$14-$50/hr",
