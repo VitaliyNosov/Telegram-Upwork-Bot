@@ -1,5 +1,34 @@
 [
   {
+    "id": "2128332087382563793",
+    "ciphertext": "~022128332087382563793",
+    "title": "Fix and Migrate Websites",
+    "description": "We need a freelancer to fix an existing Lovable website and migrate another Lovable website to Google Cloud Platform. The work includes troubleshooting issues, improving performance, and ensuring both sites run smoothly after migration. You should be comfortable handling website updates, cloud setup, and post-migration testing. Please share relevant experience with similar projects and your approach to delivering reliable results.",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$15 - $30/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.96,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 112,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-programming",
+      "html",
+      "javascript",
+      "css"
+    ],
+    "score": 3099,
+    "coverLetter": "Hi! \n\nI can help you troubleshoot and fix your existing Lovable website, as well as handle the seamless migration of your second site to Google Cloud Platform. \n\nWhile my core expertise is in WordPress and advanced CMS development, I regularly handle full-stack web programming, custom debugging, and complex server migrations. I am fully comfortable setting up cloud environments, optimizing performance, configuring DNS, and running thorough post-migration testing to ensure everything runs smoothly without downtime. \n\nFor a quick reference of my recent production-level web builds and performance work, you can take a look at https://www.thelifeyoucansave.org/. \n\nCould you share a bit more about the specific bugs on the first site and your current GCP setup for the migration? Let's get this sorted out.",
+    "publishedDateTime": "2026-12-03T03:34:49+0000",
+    "addedAt": "2026-12-03T03:37:03.109Z",
+    "url": "https://www.upwork.com/jobs/~022128332087382563793",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128332087382563793/apply/"
+  },
+  {
     "id": "2128319047654048960",
     "ciphertext": "~022128319047654048960",
     "title": "Website Developer Needed",
