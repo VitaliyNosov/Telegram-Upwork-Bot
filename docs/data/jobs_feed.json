@@ -1,5 +1,34 @@
 [
   {
+    "id": "2128624647931823296",
+    "ciphertext": "~022128624647931823296",
+    "title": "Experienced web designer needed to apply a new brand to an existing WordPress website",
+    "description": "We are a personal injury law firm and we have just completed a rebrand. as in we have a new logo which we wanted to launch early next year. We need an experienced web designer to update our existing website with the new look. This is a refresh, not a rebuild. The page structure, content and navigation stay the same. However, happy to hear your thoughts about it once you have had a look at the site. \n\nWhat we need\n\n1. Replace the logo across the site (header, footer, favicon and social sharing image)\n2. Apply our new colour palette to buttons, links, backgrounds, banners and text\n3. Swap the fonts for our new brand fonts \n4. Update the hero banner and section backgrounds, including some teal gradient treatments\n5. Make some small graphic design changes: recolour icons, adjust illustrations to the new palette, and tidy up section dividers and call to action blocks\n6. Check that everything looks right on desktop, tablet and mobile\n7. Make sure the site still loads fast and passes basic accessibility checks, especially text contrast\n\nWhat stays the same\n\n1. Site structure, pages and menu\n2. Existing copy and images (we may swap a few later)\n3. Hosting and domain\n\nWhat we will provide\n\n1. Final logo files in vector and PNG formats, from our brand designer\n2. Hex colour codes and font guidelines\n3. Admin access to the site\n\nIdeal candidate\n\n- Strong WordPress experience, including theme customisation and CSS\n- A design eye for typography and colour, and someone who can apply a brand guide faithfully\n- A portfolio of rebrand or refresh projects, ideally for professional services\n- Clear communication, and a willingness to share a staging link before changes go live\n\nTo apply, please include\n\n- Two or three examples of similar website refreshes\n- Your estimated timeline and fixed price\n- Any questions you have about the project",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Australia",
+      "totalFeedback": 4.96,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 27,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-design",
+      "web-programming",
+      "graphic-design"
+    ],
+    "score": 99,
+    "coverLetter": "Hi! \n\nI’d love to help your personal injury law firm seamlessly apply your new brand to your existing WordPress site. Since this is a targeted refresh rather than a rebuild, I can efficiently update your theme styling, color palettes, typography, logos, and graphic assets without disrupting your current page structure, copy, or SEO rankings. \n\nWith deep expertise in WordPress theme customization, advanced CSS, and responsive design, I ensure brand guidelines are applied meticulously across desktop, tablet, and mobile while maintaining fast load times and strict accessibility standards (such as text contrast ratios). You can view some of my live WordPress work here: https://www.thelifeyoucansave.org/.\n\nFor a project of this scope, I estimate a turnaround of [Number] days for a fixed price of $[Amount], working carefully within a staging environment before pushing anything live. \n\nDo you have your brand guidelines and logo files ready, and what page builder or theme is the current site built with?\n\nBest,\n[Your Name]",
+    "publishedDateTime": "2026-12-03T22:57:21+0000",
+    "addedAt": "2026-12-03T22:59:04.156Z",
+    "url": "https://www.upwork.com/jobs/~022128624647931823296",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128624647931823296/apply/"
+  },
+  {
     "id": "2128615390852142711",
     "ciphertext": "~022128615390852142711",
     "title": "Website Revamp with Speaker Experience",

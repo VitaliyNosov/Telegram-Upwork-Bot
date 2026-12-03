@@ -1,10 +1,10 @@
 {
   "date": "2026-12-04",
   "lastDigestSentDate": "2026-12-03",
-  "totalScanned": 4,
-  "matchedFilters": 1,
+  "totalScanned": 5,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 3098,
       "url": "https://www.upwork.com/jobs/~022128615390852142711",
       "addedAt": "2026-12-03T22:23:01.162Z"
+    },
+    {
+      "title": "Experienced web designer needed to apply a new brand to an existing WordPress website",
+      "budget": "Fixed-price",
+      "score": 99,
+      "url": "https://www.upwork.com/jobs/~022128624647931823296",
+      "addedAt": "2026-12-03T22:58:59.668Z"
     }
   ]
 }
