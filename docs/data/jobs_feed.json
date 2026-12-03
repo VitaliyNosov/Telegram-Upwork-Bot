@@ -1,5 +1,35 @@
 [
   {
+    "id": "2128319047654048960",
+    "ciphertext": "~022128319047654048960",
+    "title": "Website Developer Needed",
+    "description": "Hi,\n\nI am looking for a highly experienced website designer and developer to create a premium, professional website for InvincibleBrain.com, a brain health and neuroscience-focused brand.\n\nI am looking for a modern, sophisticated, visually engaging website that combines scientific credibility with a strong consumer-facing brand. I particularly like the design and presentation of Huberman Lab, Peter Attia, Levels, and Function Health.\n\nI am not looking for a generic template-based website. I would like to work with someone who can provide original creative direction and develop a custom design in Figma for approval before beginning website development.\n\nCould you please share:\n\n- Three to five live websites you have personally designed and developed\n- Your experience with healthcare, wellness, or professional brands\n- Your design and development process\n- Your recommended website platform\n- Estimated pricing and timeline\n- Post-launch support and maintenance options\n\nI am interested in finding someone who can deliver exceptional quality and potentially establish a long-term working relationship.\n\nThank you!",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 6,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-programming",
+      "wordpress",
+      "html",
+      "web-design",
+      "graphic-design"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nI would love to help you build a sophisticated, high-credibility digital home for InvincibleBrain.com, blending neuroscience with a polished, consumer-facing aesthetic similar to the brands you mentioned. \n\nMy design and development process starts with custom Figma wireframes and visual design for your review, ensuring we capture that premium feel before a single line of code is written. For a brand like yours that requires both editorial credibility and smooth functionality, I recommend custom WordPress development (or Webflow, depending on your content needs), built clean without generic templates. \n\nHere are three live websites I’ve personally developed:\n- https://about.offerup.com/\n- https://www.thelifeyoucansave.org/\n- https://www.cchpca.org/\n\nFor health, wellness, and professional brands, I focus on clean typography, clear user journeys, and robust performance. I'd be happy to discuss timeline, estimated pricing, and long-term support options once we map out the exact scope.\n\nWould you be open to a quick chat this week to discuss your vision for InvincibleBrain?",
+    "publishedDateTime": "2026-12-03T02:43:50+0000",
+    "addedAt": "2026-12-03T02:47:01.155Z",
+    "url": "https://www.upwork.com/jobs/~022128319047654048960",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128319047654048960/apply/"
+  },
+  {
     "id": "2128256824468626385",
     "ciphertext": "~022128256824468626385",
     "title": "Wordpress to Clio Integration Help",
