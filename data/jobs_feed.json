@@ -1,5 +1,36 @@
 [
   {
+    "id": "2128499909773603092",
+    "ciphertext": "~022128499909773603092",
+    "title": "Senior WordPress plugin audit: security, performance and code review (report by Sun Dec 6)",
+    "description": "We're about to put a custom WordPress plugin in front of real businesses for the first time, and we want an experienced outside developer to inspect it first. You don't fix anything. You review it and tell us what's wrong and what to do about it, ranked by importance.\n\nAbout the plugin \n– A large custom plugin, roughly 110,000 lines of PHP, JavaScript and CSS across about 200 files. \n– It runs a logged-in business dashboard inside WordPress, with contacts, a sales pipeline, calendar, tasks, email, reports and user roles. It also adds public-facing pages and forms to the site. \n– It uses custom database tables, custom post types, AJAX and REST endpoints, scheduled jobs (WP-Cron), file uploads, outgoing email, and connections to a few outside services. \n– The full code and a test site are shared once you're hired.\n\nWhat we want reviewed \n– Security: user roles and permission checks, nonces, input sanitizing and output escaping, SQL queries, file uploads, REST and AJAX endpoints, and data one user shouldn't see from another. Anything that could leak customer data. \n– Performance: slow queries, missing indexes, heavy page loads, and how it should behave with a few thousand records and several staff using it at once. \n– Code quality: structure, WordPress coding standards, error handling, and anything that will be painful to maintain or update. \n– Reliability: cron jobs, email sending, uninstall and upgrade paths, and conflicts with common plugins and themes. \n– Accessibility and front end (lighter pass): keyboard use, contrast, mobile layout, and obvious JavaScript errors.\n\nWhat you deliver \n– A written report (Google Doc or PDF) listing each issue with its file and line or the page it's on, why it matters, and a recommended fix. \n– Each issue ranked Fix before launch, Fix soon or Nice to have. \n– A short summary up top: overall health, the top 5 risks, and anything that should stop a launch. \n\nTimeline \n– Start as soon as possible, ideally Thursday Dec 3. \n– The report is due by Sunday Dec 6 at the latest. Partial findings for anything urgent are welcome before then.\n\nAccess we provide \n– The source code as a zip, including the test files (run with wp eval-file on a development site). \n– A test site with sample data and logins for each user role. \n– No access to production or real customer data is needed. \n– Please keep the code and anything you find confidential, and delete your copy when the job ends.\n\nYou're a good fit if you have \n– Several years of building or auditing custom WordPress plugins, not only themes or page builders. \n– Experience with WordPress security reviews: capabilities, nonces, escaping, prepared SQL queries, and the REST API. \n– Experience with tools like PHPCS with WordPress Coding Standards, PHPStan, Query Monitor or similar. \n– Clear written English. The report will be read by non-developers too.\n\nTo apply, please include \n– One or two WordPress plugin audits or security reviews you've done. Describe them if they're under NDA. \n– How you'd approach a codebase this size in the time available. \n– Your fixed price for the audit and report, and your earliest start date.\n\nFixed price. Proposals that start with a generic template will be skipped.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 18,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "php",
+      "wordpress",
+      "javascript",
+      "html",
+      "web-programming",
+      "wordpress-plugin"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! I can deliver your audit report by Sunday, December 6, and I am available to start immediately this Thursday.\n\nWith 110,000 lines of code, a structured approach is essential. I will use PHPCS with WordPress Coding Standards and PHPStan for static analysis, followed by a manual deep-dive into your REST endpoints, AJAX handlers, and custom database queries to ensure data isolation. I specialize in complex WordPress architecture, including plugin development and API integrations, which aligns perfectly with your requirements for security and scalability.\n\nRegarding past work, I have performed security and performance audits for high-traffic platforms like https://www.cchpca.org/, ensuring their custom integrations remain secure and performant under load. I will provide a clear, prioritized report that translates technical debt into actionable business decisions.\n\nWhat is the best time for a quick call to discuss the access requirements?",
+    "publishedDateTime": "2026-12-03T14:42:12+0000",
+    "addedAt": "2026-12-03T14:45:16.634Z",
+    "url": "https://www.upwork.com/jobs/~022128499909773603092",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128499909773603092/apply/"
+  },
+  {
     "id": "2128477160142500439",
     "ciphertext": "~022128477160142500439",
     "title": "React Native and WordPress Developer Needed",
