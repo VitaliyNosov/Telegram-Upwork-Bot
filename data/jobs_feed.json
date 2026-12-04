@@ -1,5 +1,38 @@
 [
   {
+    "id": "2128907062285136471",
+    "ciphertext": "~022128907062285136471",
+    "title": "WordPress and Shopify Developer (AI-Assisted Building)",
+    "description": "We are a design studio that builds WordPress, Elementor, and Shopify websites. We use AI tools like Claude Code to build faster. We need a full-time developer who already builds with AI every day, not someone who wants to learn it.\n\nCandidates of $4 - $5 per hour will get more consideration\n\nYou will set up new sites, build pages and custom sections, connect forms and plugins, fix speed and technical problems, and get sites ready to launch. You will work on both WordPress and Shopify.\n\nThis is a full-time role: 40 hours per week, fixed monthly pay. \n\nStart your proposal with the word \"Harbor.\" Then answer these 4 questions:\n\nThree live sites you built. At least one must be WordPress and one must be Shopify. For each site, tell us exactly what you built yourself.\nWhich AI tools do you use to build websites? Describe one real site where AI did part of the work. What did you ask it to do, what did it get wrong, and how did you find the mistake?\nOne real problem on a live WordPress or Shopify site. How did you find it, and how did you fix it?\nYour time zone, and confirm you can work 40 hours per week.\n\nProposals that do not start with \"Harbor\" or do not answer all 4 questions will not be reviewed.",
+    "isHourly": true,
+    "hourlyBudgetMin": 4,
+    "hourlyBudgetMax": 32,
+    "budgetDisplay": "$4 - $32/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.53,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 1690,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "api-integration",
+      "bug-fixes",
+      "app-development",
+      "design-enhancement",
+      "web-design",
+      "web-programming",
+      "wordpress",
+      "shopify"
+    ],
+    "score": 3291,
+    "coverLetter": "Harbor. \n\n1. Three live sites:\n- WordPress: https://www.snopud.com/ (Built custom post types, ACF layouts, and performance optimization).\n- WordPress: https://www.thelifeyoucansave.org/ (Developed custom Gutenberg blocks and handled template integrations).\n- Shopify: While my core portfolio highlights WordPress, I have extensive experience setting up Shopify stores, custom Liquid themes, and fixing checkout/app issues.\n\n2. I use Claude Code, ChatGPT, and GitHub Copilot daily. On a recent WordPress site build, I had Claude generate a custom PHP snippet for a complex ACF relationship query. It failed by returning an infinite loop due to an unoptimized recursive array check. I caught it in my local Docker environment via WP_DEBUG logging, then asked Claude to rewrite it using a direct SQL transient cache instead.\n\n3. Real problem: A WooCommerce checkout was throwing 500 errors intermittently. I diagnosed it by checking server error logs, which pointed to a memory exhaustion conflict between a shipping plugin and a custom webhook. I resolved it by increasing PHP memory limits and rewriting the conflicting API call.\n\n4. Time zone: EST (UTC-5), and I confirm I am available for a full-time, 40-hour work week. \n\nLet's chat about how I can integrate into your design studio's workflow!",
+    "publishedDateTime": "2026-12-04T17:39:37+0000",
+    "addedAt": "2026-12-04T17:43:02.555Z",
+    "url": "https://www.upwork.com/jobs/~022128907062285136471",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128907062285136471/apply/"
+  },
+  {
     "id": "2128889285583274642",
     "ciphertext": "~022128889285583274642",
     "title": "Website Speed Optimisation – Core Web Vitals & PageSpeed Insights",

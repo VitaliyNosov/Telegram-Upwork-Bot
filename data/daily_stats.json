@@ -1,10 +1,10 @@
 {
   "date": "2026-12-04",
   "lastDigestSentDate": "2026-12-03",
-  "totalScanned": 48,
-  "matchedFilters": 8,
+  "totalScanned": 49,
+  "matchedFilters": 9,
   "byKeyword": {
-    "wordpress developer": 7,
+    "wordpress developer": 8,
     "woocommerce": 1
   },
   "topJobs": [
@@ -28,6 +28,13 @@
       "score": 3595,
       "url": "https://www.upwork.com/jobs/~022128626143464751762",
       "addedAt": "2026-12-03T23:05:02.502Z"
+    },
+    {
+      "title": "WordPress and Shopify Developer (AI-Assisted Building)",
+      "budget": "$4-$32/hr",
+      "score": 3291,
+      "url": "https://www.upwork.com/jobs/~022128907062285136471",
+      "addedAt": "2026-12-04T17:43:00.446Z"
     },
     {
       "title": "Website Revamp with Speaker Experience",
