@@ -1,10 +1,10 @@
 {
   "date": "2026-12-04",
   "lastDigestSentDate": "2026-12-03",
-  "totalScanned": 44,
-  "matchedFilters": 7,
+  "totalScanned": 45,
+  "matchedFilters": 8,
   "byKeyword": {
-    "wordpress developer": 6,
+    "wordpress developer": 7,
     "woocommerce": 1
   },
   "topJobs": [
@@ -49,6 +49,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022128848941091371762",
       "addedAt": "2026-12-04T13:52:59.451Z"
+    },
+    {
+      "title": "Website Speed Optimisation – Core Web Vitals & PageSpeed Insights",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022128889285583274642",
+      "addedAt": "2026-12-04T16:33:00.159Z"
     },
     {
       "title": "Experienced web designer needed to apply a new brand to an existing WordPress website",

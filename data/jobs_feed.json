@@ -1,5 +1,34 @@
 [
   {
+    "id": "2128889285583274642",
+    "ciphertext": "~022128889285583274642",
+    "title": "Website Speed Optimisation – Core Web Vitals & PageSpeed Insights",
+    "description": "We are a boutique Australian family law firm seeking an experienced website performance specialist to optimise the speed and loading performance of our existing website across mobile and desktop devices.\n\n**Scope of work**\n\n- Audit the website and identify performance bottlenecks\n- Implement improvements to website loading speed and responsiveness\n- Optimise images, fonts and other website assets.\n- Address render-blocking resources, unnecessary scripts and inefficient code.\n- Optimise caching and resource delivery where appropriate.\n- Improve Google PageSpeed Insights scores and Core Web Vitals.\n- Test key pages across mobile and desktop devices.\n\n**Requirements**\n\n- Preserve the existing website design, layout and functionality.\n- Ensure contact forms, analytics, tracking and existing SEO settings remain functional.\n- Create a backup or restore point before implementing changes.\n- No additional paid plugins, subscriptions or hosting changes without prior approval.\n- Implement improvements directly rather than simply providing an audit or recommendations.\n\n**Deliverables**\n\n- Fully implemented performance improvements.\n- Before-and-after performance testing results.\n- Brief summary of changes made.\n- Recommendations for maintaining website performance.\n\n**When applying, please provide:**\n\n1. Examples of previous website speed optimisation projects, including before-and-after results.\n3. The improvements you reasonably expect to achieve.\n4. Your proposed fixed price and turnaround time.\n\nThis is a one-off project with potential for future website maintenance and optimisation work.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Australia",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 6,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "page-speed-optimization",
+      "wordpress",
+      "web-programming",
+      "seo"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nTo answer your project requirements upfront: I typically achieve green, passing Core Web Vitals and 90+ PageSpeed scores on mobile and desktop by properly addressing render-blocking resources, inefficient scripts, database overhead, and asset delivery, while strictly preserving all existing design, forms, and tracking. \n\nAs a WordPress performance specialist, I handle these speed optimizations directly under the hood using clean code, advanced caching configurations, and image/font optimization—without requiring you to purchase additional paid plugins or change hosting. You can review my WordPress performance work on sites like https://www.snopud.com/ and https://www.thelifeyoucansave.org/.\n\nFor your law firm's site, I can complete a full speed audit and implement all optimizations for a fixed price of [Insert Price], delivered within [Insert Days] days, complete with before-and-after PageSpeed results.\n\nShall we get started? Feel free to share your URL so I can take a quick look.",
+    "publishedDateTime": "2026-12-04T16:29:51+0000",
+    "addedAt": "2026-12-04T16:33:02.533Z",
+    "url": "https://www.upwork.com/jobs/~022128889285583274642",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128889285583274642/apply/"
+  },
+  {
     "id": "2128848941091371762",
     "ciphertext": "~022128848941091371762",
     "title": "One page design & develop for divi website Super straightforward.  Mobile responsive",
