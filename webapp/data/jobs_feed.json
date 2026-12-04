@@ -1,5 +1,31 @@
 [
   {
+    "id": "2128806075214726336",
+    "ciphertext": "~022128806075214726336",
+    "title": "Wordpress developer (solo, no teams)",
+    "description": "Hello,\n\nI'm looking for someone to help us with developing new parts of our website website, together with changing existing designs.\n\nNo teams, only solo developers.",
+    "isHourly": true,
+    "hourlyBudgetMin": 20,
+    "hourlyBudgetMax": 40,
+    "budgetDisplay": "$20 - $40/hr",
+    "client": {
+      "country": "Netherlands",
+      "totalFeedback": 4.99,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 138,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress"
+    ],
+    "score": 4150,
+    "coverLetter": "Hi! I am a solo WordPress developer, and I work independently on every project without any agencies or teams involved. \n\nI can help you build new sections for your website and update your existing designs with clean, maintainable code. Whether you need custom Gutenberg blocks, Advanced Custom Fields (ACF) integration, or layout adjustments using page builders, I ensure seamless execution that matches your exact requirements. For instance, I recently developed custom functionality and managed design updates for sites like https://waapple.org/.\n\nWhen are you looking to kick this off? Let's jump into a quick chat about your current design files and what parts of the site you want to tackle first.",
+    "publishedDateTime": "2026-12-04T10:58:17+0000",
+    "addedAt": "2026-12-04T11:01:04.998Z",
+    "url": "https://www.upwork.com/jobs/~022128806075214726336",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128806075214726336/apply/"
+  },
+  {
     "id": "2128786588259549842",
     "ciphertext": "~022128786588259549842",
     "title": "Cpanel FIle Manager Update and Todyup",
