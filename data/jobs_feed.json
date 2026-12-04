@@ -1,5 +1,37 @@
 [
   {
+    "id": "2128786588259549842",
+    "ciphertext": "~022128786588259549842",
+    "title": "Cpanel FIle Manager Update and Todyup",
+    "description": "We have 2 websites, one with a Joomla front page that is way out of date that leads to an opencart shop (eventually to be migrated to woocommerce), the second has a new wordpress site. We want the wordpress site to replace the joomla site however were told there is a problem with the php versions that wouldnt allow our opencart site to work.\nWe also need out cpanel/file manager cleaned up getting rid of any redundant old foles and data on it. Lastly check through the wordpress site, make sure all is good, SSL is there and SEO is working.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Australia",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 12,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "php",
+      "wordpress",
+      "cpanel",
+      "web-design",
+      "mysql",
+      "joomla",
+      "opencart"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! \n\nI can help you clean up your cPanel, resolve your PHP version conflicts, and successfully transition your Joomla/OpenCart setup over to your new WordPress and WooCommerce site. \n\nHandling multi-platform migrations, backend file cleanups, and PHP/MySQL version compatibility issues is core to my daily work. I will safely purge redundant files from your cPanel, ensure your current WordPress site is fully optimized with active SSL, and review its SEO settings to guarantee a seamless handover once we retire the legacy Joomla page. You can see examples of my recent WordPress builds here: https://www.thelifeyoucansave.org/\n\nLet’s chat about your current hosting environment and map out the transition steps. When would be a good time to review your cPanel access?",
+    "publishedDateTime": "2026-12-04T09:40:54+0000",
+    "addedAt": "2026-12-04T09:45:01.043Z",
+    "url": "https://www.upwork.com/jobs/~022128786588259549842",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128786588259549842/apply/"
+  },
+  {
     "id": "2128626143464751762",
     "ciphertext": "~022128626143464751762",
     "title": "Website and email issues",

@@ -1,10 +1,11 @@
 {
   "date": "2026-12-04",
   "lastDigestSentDate": "2026-12-03",
-  "totalScanned": 21,
-  "matchedFilters": 4,
+  "totalScanned": 22,
+  "matchedFilters": 5,
   "byKeyword": {
-    "wordpress developer": 4
+    "wordpress developer": 4,
+    "woocommerce": 1
   },
   "topJobs": [
     {
@@ -27,6 +28,13 @@
       "score": 3098,
       "url": "https://www.upwork.com/jobs/~022128615390852142711",
       "addedAt": "2026-12-03T22:23:01.162Z"
+    },
+    {
+      "title": "Cpanel FIle Manager Update and Todyup",
+      "budget": "Fixed-price",
+      "score": 150,
+      "url": "https://www.upwork.com/jobs/~022128786588259549842",
+      "addedAt": "2026-12-04T09:44:58.336Z"
     },
     {
       "title": "Experienced web designer needed to apply a new brand to an existing WordPress website",
