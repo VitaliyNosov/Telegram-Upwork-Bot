@@ -1,5 +1,37 @@
 [
   {
+    "id": "2128961500507257586",
+    "ciphertext": "~022128961500507257586",
+    "title": "Website Migration WordPress (without losing SEO progress)",
+    "description": "We need a freelancer to migrate a 30-page website to WordPress while preserving existing SEO and local SEO progress. The project includes moving all current pages, ensuring clean URL structure, maintaining redirects, and keeping the site fully functional after launch. Experience with SEO-friendly migrations and handling local search visibility is important. Please share relevant examples of similar migrations and your approach to protecting rankings during the transition.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 15,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "web-programming",
+      "web-design",
+      "website-migration",
+      "seo",
+      "local-seo"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nMigrating a 30-page site to WordPress while fully protecting your existing SEO and local search rankings requires a meticulous, zero-downtime approach—something I handle regularly. \n\nMy migration process guarantees your hard-earned SEO progress remains intact. I ensure exact URL structure mapping, implement robust 301 redirect architectures, preserve metadata and schema markup, and rigorously test everything on a staging environment before pushing live. A great example of my work with complex WordPress builds and migrations is https://www.cchpca.org/.\n\nAre you moving from another specific CMS (like Wix, Squarespace, or Shopify), and do you already have a target hosting provider set up for the new WordPress site? Let’s chat about getting this done smoothly.",
+    "publishedDateTime": "2026-12-04T21:15:55+0000",
+    "addedAt": "2026-12-04T21:18:21.605Z",
+    "url": "https://www.upwork.com/jobs/~022128961500507257586",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022128961500507257586/apply/"
+  },
+  {
     "id": "2128954105186540497",
     "ciphertext": "~022128954105186540497",
     "title": "Experienced Website Developer & Automation Specialist – Chemical and Hazardous Materials Logistics",

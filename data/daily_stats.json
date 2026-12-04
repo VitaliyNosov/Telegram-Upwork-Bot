@@ -1,10 +1,10 @@
 {
   "date": "2026-12-04",
   "lastDigestSentDate": "2026-12-04",
-  "totalScanned": 55,
-  "matchedFilters": 10,
+  "totalScanned": 56,
+  "matchedFilters": 11,
   "byKeyword": {
-    "wordpress developer": 9,
+    "wordpress developer": 10,
     "woocommerce": 1
   },
   "topJobs": [
@@ -70,6 +70,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022128954105186540497",
       "addedAt": "2026-12-04T20:50:24.713Z"
+    },
+    {
+      "title": "Website Migration WordPress (without losing SEO progress)",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022128961500507257586",
+      "addedAt": "2026-12-04T21:18:20.406Z"
     },
     {
       "title": "Experienced web designer needed to apply a new brand to an existing WordPress website",
