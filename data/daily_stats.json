@@ -1,10 +1,10 @@
 {
   "date": "2026-12-05",
   "lastDigestSentDate": "2026-12-04",
-  "totalScanned": 26,
-  "matchedFilters": 6,
+  "totalScanned": 27,
+  "matchedFilters": 7,
   "byKeyword": {
-    "wordpress developer": 5,
+    "wordpress developer": 6,
     "woocommerce": 1
   },
   "topJobs": [
@@ -49,6 +49,13 @@
       "score": 98,
       "url": "https://www.upwork.com/jobs/~022129023166674569270",
       "addedAt": "2026-12-05T01:24:20.643Z"
+    },
+    {
+      "title": "Need help with wordpress site",
+      "budget": "Fixed-price",
+      "score": 96,
+      "url": "https://www.upwork.com/jobs/~022129303462441349719",
+      "addedAt": "2026-12-05T19:58:20.046Z"
     }
   ]
 }

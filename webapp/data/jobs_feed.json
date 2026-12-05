@@ -1,5 +1,31 @@
 [
   {
+    "id": "2129303462441349719",
+    "ciphertext": "~022129303462441349719",
+    "title": "Need help with wordpress site",
+    "description": "These are pretty minor edits. I need email hooked up to contact form, favicon design resized for logo and placed in footer, and one of the links scrolls too far down the page when you click on it. Looking for immediate help.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.82,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 356,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress"
+    ],
+    "score": 96,
+    "coverLetter": "Hi! I can knock out these quick edits for you right away. \n\nFixing contact form email routing, adjusting your favicon/logo placement in the footer, and correcting smooth-scroll anchor offsets are routine fixes I handle daily. I specialize in rapid WordPress troubleshooting and can jump on these minor adjustments immediately. \n\nHere is a recent WordPress site I built: https://www.thelifeyoucansave.org/\n\nShall I get started on this now? Send over your login details and I'll have everything cleaned up in no time.",
+    "publishedDateTime": "2026-12-05T19:54:43+0000",
+    "addedAt": "2026-12-05T19:58:21.174Z",
+    "url": "https://www.upwork.com/jobs/~022129303462441349719",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022129303462441349719/apply/"
+  },
+  {
     "id": "2129291403580652274",
     "ciphertext": "~022129291403580652274",
     "title": "WordPress Website Redesign – Residential Architectural Design Business",
