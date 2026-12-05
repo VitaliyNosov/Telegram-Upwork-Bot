@@ -1,61 +1,8 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "lastDigestSentDate": "2026-12-05",
-  "totalScanned": 29,
-  "matchedFilters": 7,
-  "byKeyword": {
-    "wordpress developer": 6,
-    "woocommerce": 1
-  },
-  "topJobs": [
-    {
-      "title": "WordPress Website Developer & Youtube/Meta Ads Specialist",
-      "budget": "$18-$40/hr",
-      "score": 4150,
-      "url": "https://www.upwork.com/jobs/~022129105811956171968",
-      "addedAt": "2026-12-05T06:52:22.693Z"
-    },
-    {
-      "title": "WordPress / Elementor Cleanup & Video Optimization (Inspiro Pro Theme)",
-      "budget": "Fixed-price",
-      "score": 150,
-      "url": "https://www.upwork.com/jobs/~022129176086241685007",
-      "addedAt": "2026-12-05T11:32:22.126Z"
-    },
-    {
-      "title": "E-Commerce Manager – Nature Nomad LLC",
-      "budget": "Fixed-price",
-      "score": 150,
-      "url": "https://www.upwork.com/jobs/~022129203371825412850",
-      "addedAt": "2026-12-05T13:20:23.534Z"
-    },
-    {
-      "title": "WordPress to React Website Conversion – Project Requirements",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022129022281363714647",
-      "addedAt": "2026-12-05T01:20:19.134Z"
-    },
-    {
-      "title": "WordPress Website Redesign – Residential Architectural Design Business",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022129291403580652274",
-      "addedAt": "2026-12-05T19:10:20.304Z"
-    },
-    {
-      "title": "Real Estate Website Developer Needed: Miami MLS / IDX Integration",
-      "budget": "Fixed-price",
-      "score": 98,
-      "url": "https://www.upwork.com/jobs/~022129023166674569270",
-      "addedAt": "2026-12-05T01:24:20.643Z"
-    },
-    {
-      "title": "Need help with wordpress site",
-      "budget": "Fixed-price",
-      "score": 96,
-      "url": "https://www.upwork.com/jobs/~022129303462441349719",
-      "addedAt": "2026-12-05T19:58:20.046Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
