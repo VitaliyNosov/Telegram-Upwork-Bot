@@ -1,10 +1,11 @@
 {
   "date": "2026-12-05",
   "lastDigestSentDate": "2026-12-04",
-  "totalScanned": 16,
-  "matchedFilters": 4,
+  "totalScanned": 17,
+  "matchedFilters": 5,
   "byKeyword": {
-    "wordpress developer": 4
+    "wordpress developer": 4,
+    "woocommerce": 1
   },
   "topJobs": [
     {
@@ -20,6 +21,13 @@
       "score": 150,
       "url": "https://www.upwork.com/jobs/~022129176086241685007",
       "addedAt": "2026-12-05T11:32:22.126Z"
+    },
+    {
+      "title": "E-Commerce Manager – Nature Nomad LLC",
+      "budget": "Fixed-price",
+      "score": 150,
+      "url": "https://www.upwork.com/jobs/~022129203371825412850",
+      "addedAt": "2026-12-05T13:20:23.534Z"
     },
     {
       "title": "WordPress to React Website Conversion – Project Requirements",
