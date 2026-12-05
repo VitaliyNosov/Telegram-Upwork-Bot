@@ -1,5 +1,36 @@
 [
   {
+    "id": "2129023166674569270",
+    "ciphertext": "~022129023166674569270",
+    "title": "Real Estate Website Developer Needed: Miami MLS / IDX Integration",
+    "description": "Hi! I'm looking for an experienced web developer to build a new website for a Miami real estate agent. The site needs live MLS home search through IDX, and it needs to be fast and built with SEO in mind.\n\nMuch of the groundwork is done. We already have a design system, the written content, and draft pages in English and Spanish. The domain is registered at GoDaddy. The agent is a Miami REALTORS® member using Matrix and can request the IDX feed. Our current site shuts down soon, so the new one has to be live by December 18, 2026.\n\nHere's what I need help with:\n\n- Building the site from our design system. It should be mobile-first and use sans-serif fonts only.\n- Setting up IDX home search: map search, filters, listing pages, saved searches and lead capture. Please recommend the IDX provider you think works best for Miami REALTORS®, with its monthly cost.\n- Connecting the contact and lead forms so they email the agent.\n- Technical SEO: page speed, schema markup, sitemap, Google Search Console, and English and Spanish versions of each page.\n- Following MLS/IDX display rules, Florida real estate advertising rules, fair housing guidelines and basic accessibility standards.\n- Connecting the domain and launching without disrupting email or DNS.\n- Handing over all logins with short instructions, so we own everything.\n\nThe right person has built at least two IDX-integrated real estate websites and knows technical SEO well. Experience with Florida MLS rules is a big plus, and Spanish is a bonus.\n\nWe'd like to keep monthly costs low, so please list every recurring fee: hosting, IDX and any plugins. This is a fixed-price project.\n\nIn your proposal, please include:\n\n1. Links to two or more real estate sites with IDX that you've built\n2. The IDX solution you'd recommend and its monthly cost\n3. Whether you can launch by December 18\n4. Your fixed-price quote\n\nPlease start your proposal with the word \"Matrix\" so I know you read this far. Thanks, and I look forward to hearing from you!",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.92,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 29,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "real-estate-idx",
+      "wordpress",
+      "web-programming",
+      "seo",
+      "real-estate-industry",
+      "responsive-design"
+    ],
+    "score": 98,
+    "coverLetter": "Matrix—I can certainly meet your December 18 launch deadline and handle the full migration of your Miami real estate site.\n\nI specialize in high-performance WordPress builds and have extensive experience with IDX integrations and technical SEO. For a Miami-based agent, I recommend Showcase IDX; it offers the best map-based search, lead capture, and mobile responsiveness for roughly $60–$100/month depending on the plan. I will ensure the site is fully optimized for speed and schema markup to help your SEO rankings from day one.\n\nYou can see my work on projects like https://www.thelifeyoucansave.org/, which demonstrates my ability to handle complex page structures and clean design systems. I am comfortable managing the bilingual setup and ensuring strict compliance with Florida real estate advertising rules.\n\nAre you available for a brief chat to discuss your budget and the specific IDX feed requirements?",
+    "publishedDateTime": "2026-12-05T01:21:02+0000",
+    "addedAt": "2026-12-05T01:24:24.714Z",
+    "url": "https://www.upwork.com/jobs/~022129023166674569270",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022129023166674569270/apply/"
+  },
+  {
     "id": "2129022281363714647",
     "ciphertext": "~022129022281363714647",
     "title": "WordPress to React Website Conversion – Project Requirements",

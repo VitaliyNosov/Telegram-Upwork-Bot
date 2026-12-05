@@ -1,10 +1,10 @@
 {
   "date": "2026-12-05",
   "lastDigestSentDate": "2026-12-04",
-  "totalScanned": 7,
-  "matchedFilters": 1,
+  "totalScanned": 8,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022129022281363714647",
       "addedAt": "2026-12-05T01:20:19.134Z"
+    },
+    {
+      "title": "Real Estate Website Developer Needed: Miami MLS / IDX Integration",
+      "budget": "Fixed-price",
+      "score": 98,
+      "url": "https://www.upwork.com/jobs/~022129023166674569270",
+      "addedAt": "2026-12-05T01:24:20.643Z"
     }
   ]
 }
