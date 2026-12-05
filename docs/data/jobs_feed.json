@@ -1,5 +1,38 @@
 [
   {
+    "id": "2129176086241685007",
+    "ciphertext": "~022129176086241685007",
+    "title": "WordPress / Elementor Cleanup & Video Optimization (Inspiro Pro Theme)",
+    "description": "We need an experienced WordPress developer to clean up and optimize our existing site: https://supercoolcreative.com\n\nCurrent setup:\n\n• WordPress + Elementor\n• Inspiro Pro theme (WPZOOM)\n• Hosted on Cloudways (Vultr)\n\nSCOPE OF WORK\n\n• Remove duplicate and leftover content\n• Homepage currently has repeated portfolio blocks (same projects listed multiple times).\n• Several service pages contain mismatched or leftover theme content (for example, post-production sections appearing on the pre-production page, repeated service summaries, empty Quick Links, and other template leftovers).\n• Clean any unused or redundant Elementor sections/widgets so the site feels intentional and professional.\n\nVIDEO\n• Optimize video performance to industry standard\n• Videos currently do not always start or load quickly.\n• Make video playback as fast as industry standard for a professional portfolio site.\n• Preferred approach: Vimeo (or equivalent high-performance hosting) with proper compression if any videos remain self-hosted.\n\nINSPIRO\n•  Clean out leftover theme template elements that might conflict\n• Ensure the Inspiro Pro 1-click lightbox/modal works cleanly — strong thumbnails/posters, and the full player only loads when the visitor clicks.\n\nGOAL\n• Visitors can watch relevant work quickly with minimal friction or buffering.\n• General polish for outreach readiness\n\nOVERALL\n• Tighten the hero section.\n• Tighten the hero section.\n• Make the contact form easy to find and use.\n• Ensure the portfolio grid is clean and scannable (each project appears once).\n\nIMPORTANT NOTES\n• This is a cleanup and optimization project, not a full redesign.\n• We want to stay on the current WordPress + Elementor + Inspiro Pro setup.\n• Site must remain functional and stable throughout the work.\n\nIDEAL CANDIDATE\n• Strong experience with WordPress + Elementor\n• Comfortable cleaning bloated or leftover theme content\n• Experience with video portfolio sites and performance optimization\n• Familiarity with Inspiro / WPZOOM is a plus but not required\n\nPLEASE INCLUDE IN YOUR PROPOSAL - \n\n• Examples of similar WordPress/Elementor cleanup or speed work\n• Your approach to achieving fast video loading\n• Estimated timeline and fixed-price quote\n\nBUDGET\n• Budget: Fixed price (please provide your quote)\n• Timeline: starting right away - less than 1 week delivery preferred",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 13,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "cms-development",
+      "wordpress",
+      "elementor",
+      "web-programming",
+      "performance-tuning",
+      "page-speed-optimization",
+      "theme-customization",
+      "wordpress-website"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! I can help you clean up and polish supercoolcreative.com right away to get it outreach-ready within your timeline. \n\nWith deep expertise in WordPress, Elementor, and performance tuning, I regularly fix bloated layouts, remove duplicate portfolio blocks, and resolve theme/content mismatches. For your video performance, my approach is to offload self-hosted video files to Vimeo (or optimize compression poster images and use lazy-loading for the iframe/lightbox) so the modal only fetches the heavy player upon click, eliminating buffering and speeding up Core Web Vitals. I will also ensure the Inspiro Pro lightbox, hero section, and contact form function smoothly without disrupting your current setup.\n\nYou can view a similar clean, portfolio-focused WordPress build I've worked on here: https://www.seeintl.org/\n\nI can complete this entire cleanup and video optimization within 3 to 4 days for a fixed price of $XXX. Let's get started—when would you like to review the staging plan?",
+    "publishedDateTime": "2026-12-05T11:28:35+0000",
+    "addedAt": "2026-12-05T11:32:26.658Z",
+    "url": "https://www.upwork.com/jobs/~022129176086241685007",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022129176086241685007/apply/"
+  },
+  {
     "id": "2129105811956171968",
     "ciphertext": "~022129105811956171968",
     "title": "WordPress Website Developer & Youtube/Meta Ads Specialist",
