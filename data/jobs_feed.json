@@ -1,5 +1,40 @@
 [
   {
+    "id": "2129022281363714647",
+    "ciphertext": "~022129022281363714647",
+    "title": "WordPress to React Website Conversion – Project Requirements",
+    "description": "I would like to convert my existing WordPress website into a fully developed React-based website while preserving its current functionality, features, and overall purpose.\n\nThe goal is to modernize the website, improve its performance, and provide a more flexible platform for future updates and expansion.\n\n1. Website Conversion and Functionality\n\nRebuild the existing website using React.\n\nPreserve all existing features, functionality, and user interactions.\n\nEnsure that all pages, navigation menus, links, buttons, forms, and other interactive elements work as they currently do.\n\nMaintain the existing website's content, images, and overall design unless improvements are necessary.\n\nMake sure all internal and external links route to the correct destinations.\n\nPreserve existing URLs where possible to avoid broken links and loss of search engine rankings.\n\nEnsure that any existing third-party integrations, plugins, or services continue to function or are replaced with equivalent functionality.\n\n2. Mobile Responsiveness\n\nThe website must be fully responsive and optimized for mobile devices.\n\nEnsure the website displays properly on cell phones, tablets, laptops, and desktop computers.\n\nAdjust navigation menus, images, text, forms, and page layouts for smaller screens.\n\nMake buttons and clickable elements easy to access and use on mobile devices.\n\nPrevent overlapping text, cut-off content, horizontal scrolling, and improperly sized images.\n\nTest the website across different screen sizes and major browsers.\n\n3. Administrative Panel\n\nI need a secure, user-friendly Admin Panel that allows me to manage the website without having to contact a developer for routine changes.\n\nThe Admin Panel should allow me to:\n\nAdd, edit, and delete website content.\n\nUpdate text, images, and other media.\n\nManage website pages and sections.\n\nManage blog posts or other published content, if applicable.\n\nUpdate navigation links and other editable website elements.\n\nManage forms and view submitted information, where applicable.\n\nEasily make routine website updates without having to edit code.\n\nThe Admin Panel should have a clean, professional interface and be accessible through a secure administrator login. Administrative permissions should be protected so unauthorized users cannot access the backend.\n\n4. Performance and Security\n\nOptimize website loading speed and overall performance.\n\nImplement appropriate security measures for the website and Admin Panel.\n\nProtect administrative access and submitted information.\n\nOptimize images and other media for faster loading.\n\nImplement proper error handling and form validation.\n\nFollow modern web development and security standards.\n\n5. SEO and Search Engine Compatibility\n\nPreserve existing SEO information, including page titles, meta descriptions, and relevant structured data.\n\nEnsure search engines can properly crawl and index the React website.\n\nImplement appropriate redirects if any existing URLs must change.\n\nMaintain compatibility with Google Analytics and other existing tracking tools, if applicable.\n\n6. Testing and Final Delivery\n\nBefore the website goes live, I want all existing functionality tested to ensure nothing has been lost during the conversion.\n\nPlease provide:\n\nA fully functioning React website.\n\nA working and secure Admin Panel.\n\nA mobile-responsive design.\n\nTesting of all pages, links, forms, and interactive features.\n\nA properly configured production environment.\n\nAccess to the source code and necessary project documentation.\n\nImportant: I do not want a simplified recreation of my existing website. I want a complete conversion that retains everything the current WordPress website does while improving its performance, responsiveness, maintainability, and ability to grow in the future.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 11,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "cloudflare",
+      "web-programming",
+      "wordpress",
+      "web-design",
+      "html",
+      "php",
+      "react-js",
+      "css3",
+      "javascript",
+      "html5"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! Converting a WordPress site to a high-performance React application while preserving complex functionality, SEO rankings, and integrating a user-friendly admin CMS is a project I can help you execute seamlessly.\n\nWith deep expertise in both WordPress architecture and modern web development (including Headless CMS setups, REST/GraphQL APIs, and JavaScript frameworks), I understand how to map existing database structures, custom post types, and plugins to a clean React frontend without losing data or breaking user flows. I can also set up a secure, intuitive admin panel (via a Headless CMS like Strapi, Contentful, or a custom solution) so you can easily manage content without touching code.\n\nYou can view some of my recent web builds here: https://www.thelifeyoucansave.org/\n\nCould you share the current WordPress URL so I can review its plugins, custom post types, and integrations to provide a precise roadmap?",
+    "publishedDateTime": "2026-12-05T01:17:24+0000",
+    "addedAt": "2026-12-05T01:20:23.404Z",
+    "url": "https://www.upwork.com/jobs/~022129022281363714647",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022129022281363714647/apply/"
+  },
+  {
     "id": "2128961500507257586",
     "ciphertext": "~022128961500507257586",
     "title": "Website Migration WordPress (without losing SEO progress)",

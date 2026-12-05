@@ -1,8 +1,18 @@
 {
   "date": "2026-12-05",
   "lastDigestSentDate": "2026-12-04",
-  "totalScanned": 6,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 7,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "WordPress to React Website Conversion – Project Requirements",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022129022281363714647",
+      "addedAt": "2026-12-05T01:20:19.134Z"
+    }
+  ]
 }
