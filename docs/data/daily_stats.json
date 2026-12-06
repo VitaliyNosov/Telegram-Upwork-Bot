@@ -1,8 +1,18 @@
 {
   "date": "2026-12-06",
   "lastDigestSentDate": "2026-12-05",
-  "totalScanned": 0,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 1,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Website Designer & Developer for New Beauty and Hair App (WordPress / Bluehost)",
+      "budget": "Fixed-price",
+      "score": 99,
+      "url": "https://www.upwork.com/jobs/~022129377267423204256",
+      "addedAt": "2026-12-06T00:50:21.817Z"
+    }
+  ]
 }
