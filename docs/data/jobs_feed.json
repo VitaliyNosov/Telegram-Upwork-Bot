@@ -1,5 +1,39 @@
 [
   {
+    "id": "2129653874977658686",
+    "ciphertext": "~022129653874977658686",
+    "title": "WordPress & WooCommerce Developer Needed – Hair & Beauty Website Pages and Online Store Setup",
+    "description": "We are looking for an experienced WordPress and WooCommerce developer to continue working on our existing website.\n\nThe homepage has already been completed. Now we need a skilled developer to create additional service pages and build a professional WooCommerce shop with properly configured products, variations, and pricing.\n\nThis project is for a hair and beauty business, so experience with beauty, hair extensions, wigs, or eCommerce websites would be an advantage.\n\n1. Create New Website Pages\n\nPlease design and develop the following three pages, maintaining consistency with the existing homepage design:\n\n- Hair Loss Solutions\n- Bridal Hair and Makeup\n- Hair Extensions\n\nAll pages should be professionally designed, visually appealing, fully responsive, and easy to edit using Elementor.\n\n2. WooCommerce Shop Setup\n\nWe need a complete WooCommerce shop with properly organized products and product categories.\n\nRequirements:\n\n- Set up the main shop page.\n- Create and configure individual product pages.\n- Add product images, descriptions, prices, and relevant information.\n- Organize products into appropriate categories.\n- Ensure the shop is fully responsive.\n- Configure product variations and dynamic pricing.\n- Make sure customers can select product options before adding items to their cart.\n\n3. Human Hair Extensions – Variable Product Setup\n\nThis is an important part of the project.\n\nHuman hair extensions have multiple variations. We need these products configured properly in WooCommerce using variable products.\n\nPlease use the following reference product page to understand the product layout, variations, and overall functionality:\n\nReference:\nhttps://www.rshairuk.co.uk/product-page/virgin-frontal-and-closure-pre-order\n\nWe want a similar product page structure and variation-selection experience in WooCommerce.\n\n4. Copy Product Information and Pricing\n\nPlease use the following website as the main reference for copying product information, product images, descriptions, and pricing:\n\nhttps://toniahairlondon.co.uk\n\nWe want the relevant products and their available variations added to our WooCommerce store.\n\nAdditional business reference:\nHair Extensions Windsor:\nhttps://share.google/jQ4gG4m9C72Rn0ozb\n\nProduct information and pricing spreadsheet:\nhttps://docs.google.com/spreadsheets/d/1W-v6V_vBEDnqaz6HY78EDEa4e3k2M4PUG_6ZP47m68o/edit?usp=drivesdk\n\nPlease review the spreadsheet and use it as an additional source for product details and pricing.\n\n5. Half Wig Product Setup\n\nPlease add the Half Wig product with the following length variations and prices:\n\n- 18 Inch – £250\n- 25 Inch – £350\n\nThe selected length should automatically display the correct price on the product page.\n\n6. Important Requirements\n\n- WordPress and WooCommerce expertise is required.\n- Strong experience with Elementor Pro.\n- Experience creating complex variable products.\n- Ability to recreate product layouts from reference websites.\n- Proper product variation and pricing configuration.\n- Mobile, tablet, and desktop responsiveness.\n- Clean and user-friendly design.\n- Easy product management from the WordPress dashboard.\n\nExpected Deliverables\n\n1. Three fully completed service pages.\n2. A fully functional WooCommerce shop.\n3. Individual product pages with product information.\n4. Human hair extension products with all required variations.\n5. Correct product pricing and dynamic variation selection.\n6. Half Wig product with both length and price variations.\n7. Final responsive testing across devices.\n\nHow to Apply\n\nPlease share examples of WooCommerce websites you have developed, especially websites with variable products and complex product options.\n\nI am looking for someone experienced who can follow the reference websites closely and complete the work professionally.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 2,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming",
+      "web-design",
+      "css",
+      "e-commerce-website",
+      "ecommerce-consulting",
+      "woocommerce",
+      "seo",
+      "html"
+    ],
+    "score": 50,
+    "coverLetter": "Hi! I’d love to help you build out your hair and beauty website pages and set up your WooCommerce store. \n\nAs a WordPress and WooCommerce expert with deep experience in Elementor Pro and complex variable product setups, I can seamlessly match your existing homepage design while accurately configuring products like your human hair extensions and half wigs with dynamic pricing, attributes, and variation-selection experiences just like your reference sites. I am very comfortable working from spreadsheets and competitor references to populate clean, responsive, and easy-to-manage product catalogs.\n\nYou can view some of my recent WordPress and WooCommerce work here: https://waapple.org/\n\nCould we chat briefly about your timeline and the exact product count from the spreadsheet to get started?",
+    "publishedDateTime": "2026-12-06T19:15:50+0000",
+    "addedAt": "2026-12-06T19:18:33.941Z",
+    "url": "https://www.upwork.com/jobs/~022129653874977658686",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022129653874977658686/apply/"
+  },
+  {
     "id": "2129643918123561559",
     "ciphertext": "~022129643918123561559",
     "title": "Looking for AI developers to create modules for my CRM",
