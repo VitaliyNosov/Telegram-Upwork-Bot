@@ -1,5 +1,31 @@
 [
   {
+    "id": "2129724429368277746",
+    "ciphertext": "~022129724429368277746",
+    "title": "Website with 2,000 pages",
+    "description": "I have a current concrete and asphalt paving website. I want to make a new one with a new design on a different .com. \n\n184 cities - 11 services - 2,024 city-service pages • 2,208 total pages\n\nI have the complete template design made, city list, schema, pictures, etc… I need unique content for each city, so the SEO is strong.  Pages can not be duplicates, but unique to the city. I can send complete details when I narrow down to the right person. \n\nHow long will it take and what is your offer.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.99,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 116,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "website"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nBuilding a high-volume, programmatic SEO site with over 2,000 unique city-service pages requires a solid technical setup to ensure clean URL structures, proper schema implementation, and fast performance without database bloat. \n\nI specialize in custom WordPress architecture and large-scale CMS builds (similar to my work on high-traffic platforms like https://www.snopud.com/). I can help you structure these 2,208 pages efficiently using Custom Post Types, Advanced Custom Fields (ACF), and automated content generation workflows to ensure every single city page has unique content, localized schema, and strong SEO foundations. \n\nRegarding your timeline and offer: I typically map out a project like this in phases, starting with the template build and programmatic framework setup, followed by content ingestion and SEO testing. \n\nAre you looking to use a specific plugin or custom PHP/database approach to handle the 2,000+ pages, and do you already have the unique content generated or structured for import? Let's discuss the exact details in chat.",
+    "publishedDateTime": "2026-12-06T23:47:36+0000",
+    "addedAt": "2026-12-06T23:48:33.548Z",
+    "url": "https://www.upwork.com/jobs/~022129724429368277746",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022129724429368277746/apply/"
+  },
+  {
     "id": "2129653874977658686",
     "ciphertext": "~022129653874977658686",
     "title": "WordPress & WooCommerce Developer Needed – Hair & Beauty Website Pages and Online Store Setup",

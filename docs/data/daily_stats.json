@@ -1,8 +1,18 @@
 {
   "date": "2026-12-07",
   "lastDigestSentDate": "2026-12-06",
-  "totalScanned": 2,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 3,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Website with 2,000 pages",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022129724429368277746",
+      "addedAt": "2026-12-06T23:48:32.328Z"
+    }
+  ]
 }
