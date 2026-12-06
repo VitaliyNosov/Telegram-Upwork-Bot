@@ -1,32 +1,8 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "lastDigestSentDate": "2026-12-06",
-  "totalScanned": 24,
-  "matchedFilters": 3,
-  "byKeyword": {
-    "wordpress developer": 3
-  },
-  "topJobs": [
-    {
-      "title": "Website Designer & Developer for New Beauty and Hair App (WordPress / Bluehost)",
-      "budget": "Fixed-price",
-      "score": 99,
-      "url": "https://www.upwork.com/jobs/~022129377267423204256",
-      "addedAt": "2026-12-06T00:50:21.817Z"
-    },
-    {
-      "title": "Looking for AI developers to create modules for my CRM",
-      "budget": "Fixed-price",
-      "score": 97,
-      "url": "https://www.upwork.com/jobs/~022129643918123561559",
-      "addedAt": "2026-12-06T18:30:41.480Z"
-    },
-    {
-      "title": "WordPress & WooCommerce Developer Needed – Hair & Beauty Website Pages and Online Store Setup",
-      "budget": "Fixed-price",
-      "score": 50,
-      "url": "https://www.upwork.com/jobs/~022129653874977658686",
-      "addedAt": "2026-12-06T19:18:32.723Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
