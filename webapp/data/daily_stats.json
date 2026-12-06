@@ -1,10 +1,10 @@
 {
   "date": "2026-12-06",
   "lastDigestSentDate": "2026-12-05",
-  "totalScanned": 15,
-  "matchedFilters": 1,
+  "totalScanned": 16,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 99,
       "url": "https://www.upwork.com/jobs/~022129377267423204256",
       "addedAt": "2026-12-06T00:50:21.817Z"
+    },
+    {
+      "title": "Looking for AI developers to create modules for my CRM",
+      "budget": "Fixed-price",
+      "score": 97,
+      "url": "https://www.upwork.com/jobs/~022129643918123561559",
+      "addedAt": "2026-12-06T18:30:41.480Z"
     }
   ]
 }

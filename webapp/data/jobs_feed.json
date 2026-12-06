@@ -1,5 +1,31 @@
 [
   {
+    "id": "2129643918123561559",
+    "ciphertext": "~022129643918123561559",
+    "title": "Looking for AI developers to create modules for my CRM",
+    "description": "We are looking for AI developers to create plugins for our CRM.  Our CRM is has a WordPress like marketplace where AI dev's can build and sell their modules to our users..  \n\nBlackhawk CRM is a free to use CRM and we have a hosted version as well.\n\nYou can view the full documentation here.\nhttps://blackhawkcrm.com/sell-plugins.html",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.87,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 34,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "php"
+    ],
+    "score": 97,
+    "coverLetter": "Hi!\n\nBuilding AI-powered modules and plugins for a marketplace like Blackhawk CRM is right in my wheelhouse. With extensive experience in PHP, custom plugin development, and REST API integrations (including connecting third-party AI services and APIs), I can help you build scalable, high-performing modules that integrate seamlessly into your CRM ecosystem.\n\nWhether you need foundational plugins or advanced feature modules designed for other users to buy and install, I write clean, secure PHP code built for long-term reliability. I’m comfortable working with structured marketplace guidelines and ensuring smooth extension architecture. \n\nTo help me understand the scope better, are the AI modules primarily communicating via external APIs, or will there be local processing components involved? Let’s chat about your roadmap.",
+    "publishedDateTime": "2026-12-06T18:28:59+0000",
+    "addedAt": "2026-12-06T18:30:42.751Z",
+    "url": "https://www.upwork.com/jobs/~022129643918123561559",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022129643918123561559/apply/"
+  },
+  {
     "id": "2129377267423204256",
     "ciphertext": "~022129377267423204256",
     "title": "Website Designer & Developer for New Beauty and Hair App (WordPress / Bluehost)",
