@@ -1,5 +1,34 @@
 [
   {
+    "id": "2129917102725249778",
+    "ciphertext": "~022129917102725249778",
+    "title": "Custom WordPress Live TV Station Plugin (24/7 Stream, Scheduler & Dashboard)",
+    "description": "Looking for an experienced WordPress plugin developer to build a custom 24/7 Live TV station plugin matching the exact UI and layout of 7 ready-made mockup screens (which will be shared privately via Upwork chat with shortlisted candidates).\nRequired Screens & Features:\n1. WordPress Admin – Team & Permissions + Team Dashboard: Role-based access (Lead Interviewer, Interviewer, Content Editor, Scheduler).\n2. Station Dashboard: Views over time, top profiles, top videos, watch time, and views by content type.\n3. Creator / Artist Profiles: Create and manage profiles (logo, country, genre, active status).\n4. Video Library: Upload and manage videos, interviews, live shows, and commercials linked to profiles.\n5. 24-Hour Programming Scheduler: Daily/weekly/monthly broadcast clock to schedule shows, video blocks, and commercials automatically.\n6. Live Broadcast Screen: 24/7 continuous stream player with seamless switch-over for live host interviews, on-screen lower-third banner, and \"Up Next\" queue.\n7. Reports & Analytics: Geographic viewers, device breakdown, and audience overview.\nTechnical Requirements:\n• Must match the exact dark-mode/red UI shown in our 7 private mockup screens.\n• Connect to a reliable cloud 24/7 playout/streaming API (e.g., Mux, Livepush, Playout.video, or RTMP/HLS) so live switch-over and 24/7 looping run smoothly without overloading WordPress hosting.\nPlease answer these 3 questions in your proposal:\n1. Have you built a custom WordPress plugin with live video streaming (RTMP/HLS/API) before? Please share a link.\n2. Which streaming backend/API do you recommend to handle the 24/7 loop + live host cut-in?\n3. Can you deliver all 7 screens matching our exact mockups within 1–2 weeks?",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 5,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "javascript",
+      "api"
+    ],
+    "score": 50,
+    "coverLetter": "Hi! Regarding your questions: 1) I have built custom WordPress plugins integrating video streaming and API management (similar to my work on sites like https://www.snopud.com/), and I am ready to handle your 7-screen architecture. 2) For a reliable 24/7 loop with seamless live host cut-ins without overloading your WordPress server, I recommend Mux or Playout.video due to their robust HLS/RTMP handling and reliable cloud playout scheduling APIs. 3) Yes, I can deliver all 7 screens with the dark-mode/red UI within your 1–2 weeks timeline.\n\nAs a senior WordPress and PHP plugin developer, I specialize in building complex, custom backend dashboards, role-based permission systems, scheduling tools, and API integrations. I write clean, performant code that ensures heavy media operations run smoothly via cloud offloading rather than bogging down the database.\n\nLet's hop on a quick chat so you can share the mockups and we can get started right away.",
+    "publishedDateTime": "2026-12-07T12:33:07+0000",
+    "addedAt": "2026-12-07T12:34:35.578Z",
+    "url": "https://www.upwork.com/jobs/~022129917102725249778",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022129917102725249778/apply/"
+  },
+  {
     "id": "2129730103445706386",
     "ciphertext": "~022129730103445706386",
     "title": "WordPress and Server Update Needed",
