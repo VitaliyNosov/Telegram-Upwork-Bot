@@ -1,12 +1,19 @@
 {
   "date": "2026-12-07",
   "lastDigestSentDate": "2026-12-06",
-  "totalScanned": 3,
-  "matchedFilters": 1,
+  "totalScanned": 4,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
+    {
+      "title": "WordPress and Server Update Needed",
+      "budget": "$20-$38/hr",
+      "score": 3900,
+      "url": "https://www.upwork.com/jobs/~022129730103445706386",
+      "addedAt": "2026-12-07T00:12:33.055Z"
+    },
     {
       "title": "Website with 2,000 pages",
       "budget": "Fixed-price",

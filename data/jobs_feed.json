@@ -1,5 +1,39 @@
 [
   {
+    "id": "2129730103445706386",
+    "ciphertext": "~022129730103445706386",
+    "title": "WordPress and Server Update Needed",
+    "description": "I have a wordpress Ecommerce website that needs to be transferred from one server to a new one within the same hosting company.  The wordpress , pluging and PHP version need to be all compatible.  Current attempts have caused crashes due to non compatibility with versions",
+    "isHourly": true,
+    "hourlyBudgetMin": 20,
+    "hourlyBudgetMax": 38,
+    "budgetDisplay": "$20 - $38/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 4,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "apache-http-server",
+      "apache-tomcat",
+      "nginx",
+      "apache-geronimo",
+      "wordpress",
+      "php",
+      "web-programming",
+      "mysql",
+      "cpanel"
+    ],
+    "score": 3900,
+    "coverLetter": "Hi! \n\nI can safely migrate your WordPress eCommerce site to the new server and resolve all PHP, plugin, and version compatibility issues without causing downtime or checkout crashes. \n\nSite migrations and debugging post-update fatal errors are core parts of my daily work. I will handle the server transfer via cPanel, ensure your PHP version, WordPress core, and WooCommerce plugins are fully compatible, and thoroughly test the payment gateway and database before pointing your live domain to the new environment. \n\nYou can review some of my recent client work here: https://www.thelifeyoucansave.org/\n\nCould you share the current PHP version and the target PHP version on the new server so we can map out a quick game plan?",
+    "publishedDateTime": "2026-12-07T00:10:02+0000",
+    "addedAt": "2026-12-07T00:12:34.297Z",
+    "url": "https://www.upwork.com/jobs/~022129730103445706386",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022129730103445706386/apply/"
+  },
+  {
     "id": "2129724429368277746",
     "ciphertext": "~022129724429368277746",
     "title": "Website with 2,000 pages",
