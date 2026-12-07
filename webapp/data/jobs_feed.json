@@ -1,5 +1,35 @@
 [
   {
+    "id": "2130062372035064407",
+    "ciphertext": "~022130062372035064407",
+    "title": "Basic Website for Cleaning Company",
+    "description": "I have a small cleaning and hospitality company based in Oak Island, NC, serving homeowner-managed vacation rentals. I need a very basic, professional website to support our launch. The site should be clean, easy to navigate, and suitable for a small business. I already have the domain registered on GoDaddy and would like to discuss the project further to make sure the final result meets our needs.",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$15 - $30/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 2,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-design",
+      "web-programming",
+      "wordpress",
+      "graphic-design",
+      "godaddy"
+    ],
+    "score": 3000,
+    "coverLetter": "Hi! I can help you build a clean, professional, and easy-to-navigate website for your Oak Island cleaning and hospitality company. \n\nSince your domain is already registered on GoDaddy, I can easily connect it and set up a modern WordPress site tailored specifically for a small local business. I focus on creating fast, mobile-friendly sites that build instant trust with homeowner-managed vacation rental clients. \n\nFor reference, you can check out https://www.seeintl.org/ to see an example of the clean layout and professional design quality I deliver. \n\nDo you already have a logo, text, and basic ideas for the pages you need (like Home, Services, and Contact), or should we map that out together?",
+    "publishedDateTime": "2026-12-07T22:10:21+0000",
+    "addedAt": "2026-12-07T22:14:39.193Z",
+    "url": "https://www.upwork.com/jobs/~022130062372035064407",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130062372035064407/apply/"
+  },
+  {
     "id": "2129993212995962048",
     "ciphertext": "~022129993212995962048",
     "title": "Website Redesign for Reputation Management - 1 Long Form Lead Gen Lander",

@@ -1,8 +1,18 @@
 {
   "date": "2026-12-08",
   "lastDigestSentDate": "2026-12-07",
-  "totalScanned": 0,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 1,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Basic Website for Cleaning Company",
+      "budget": "$15-$30/hr",
+      "score": 3000,
+      "url": "https://www.upwork.com/jobs/~022130062372035064407",
+      "addedAt": "2026-12-07T22:14:32.953Z"
+    }
+  ]
 }
