@@ -1,10 +1,10 @@
 {
   "date": "2026-12-07",
   "lastDigestSentDate": "2026-12-06",
-  "totalScanned": 25,
-  "matchedFilters": 4,
+  "totalScanned": 26,
+  "matchedFilters": 5,
   "byKeyword": {
-    "wordpress developer": 4
+    "wordpress developer": 5
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 3900,
       "url": "https://www.upwork.com/jobs/~022129730103445706386",
       "addedAt": "2026-12-07T00:12:33.055Z"
+    },
+    {
+      "title": "Website Cleanup and Maintenance",
+      "budget": "$15-$25/hr",
+      "score": 2500,
+      "url": "https://www.upwork.com/jobs/~022129973765500982930",
+      "addedAt": "2026-12-07T16:22:31.350Z"
     },
     {
       "title": "WordPress Website Redesign & Custom ACF Development Specialist",
