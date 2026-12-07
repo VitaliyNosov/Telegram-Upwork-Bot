@@ -1,5 +1,32 @@
 [
   {
+    "id": "2129954560164459095",
+    "ciphertext": "~022129954560164459095",
+    "title": "WordPress Website Redesign & Custom ACF Development Specialist",
+    "description": "We're looking for an experienced WordPress developer to redesign and improve our existing business website. We have an established WordPress site and want a cleaner layout, improved content management, and a more professional user experience.\n\nScope of Work:\n\n- Redesign 3 existing website pages.\n- Implement custom layouts using WordPress and Elementor Pro.\n- Configure Advanced Custom Fields (ACF) for editable content sections.\n- Improve mobile responsiveness and cross-browser compatibility.\n- Optimize images and improve basic page loading performance.\n\nWe need someone with strong experience in custom WordPress development, Elementor Pro, ACF, PHP, and responsive web design.\n\nExpected Deliverables:\n\n- Three redesigned website pages.\n- Functional and properly configured ACF fields.\n- Responsive layouts for desktop, tablet, and mobile devices.\n- Improved image optimization and page loading performance.\n- Fully tested and functional website updates.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.99,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 422,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress-website",
+      "wordpress-theme"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! Redesigning your 3 pages with custom Elementor Pro layouts and clean ACF fields is right in my wheelhouse. I specialize in building flexible WordPress pages that make content management simple for your team while keeping the front-end polished, responsive, and fast.\n\nI regularly combine Elementor Pro with ACF to give clients full control over custom content sections without adding unnecessary code bloat. As part of the redesign, I will optimize your images, clean up styling for mobile/tablet devices, and ensure page load speeds remain sharp. You can see an example of my responsive WordPress work here: https://about.offerup.com/\n\nDo you already have design mockups (like Figma or Adobe XD) for these 3 pages, or are we basing the redesign on reference websites? Let's connect in chat to discuss!",
+    "publishedDateTime": "2026-12-07T15:01:56+0000",
+    "addedAt": "2026-12-07T15:05:00.732Z",
+    "url": "https://www.upwork.com/jobs/~022129954560164459095",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022129954560164459095/apply/"
+  },
+  {
     "id": "2129917102725249778",
     "ciphertext": "~022129917102725249778",
     "title": "Custom WordPress Live TV Station Plugin (24/7 Stream, Scheduler & Dashboard)",
