@@ -1,53 +1,8 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "lastDigestSentDate": "2026-12-07",
-  "totalScanned": 37,
-  "matchedFilters": 6,
-  "byKeyword": {
-    "wordpress developer": 6
-  },
-  "topJobs": [
-    {
-      "title": "WordPress and Server Update Needed",
-      "budget": "$20-$38/hr",
-      "score": 3900,
-      "url": "https://www.upwork.com/jobs/~022129730103445706386",
-      "addedAt": "2026-12-07T00:12:33.055Z"
-    },
-    {
-      "title": "Website Cleanup and Maintenance",
-      "budget": "$15-$25/hr",
-      "score": 2500,
-      "url": "https://www.upwork.com/jobs/~022129973765500982930",
-      "addedAt": "2026-12-07T16:22:31.350Z"
-    },
-    {
-      "title": "WordPress Website Redesign & Custom ACF Development Specialist",
-      "budget": "Fixed-price",
-      "score": 150,
-      "url": "https://www.upwork.com/jobs/~022129954560164459095",
-      "addedAt": "2026-12-07T15:04:37.243Z"
-    },
-    {
-      "title": "Website with 2,000 pages",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022129724429368277746",
-      "addedAt": "2026-12-06T23:48:32.328Z"
-    },
-    {
-      "title": "Website Redesign for Reputation Management - 1 Long Form Lead Gen Lander",
-      "budget": "Fixed-price",
-      "score": 98,
-      "url": "https://www.upwork.com/jobs/~022129993212995962048",
-      "addedAt": "2026-12-07T17:40:35.504Z"
-    },
-    {
-      "title": "Custom WordPress Live TV Station Plugin (24/7 Stream, Scheduler & Dashboard)",
-      "budget": "Fixed-price",
-      "score": 50,
-      "url": "https://www.upwork.com/jobs/~022129917102725249778",
-      "addedAt": "2026-12-07T12:34:34.124Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
