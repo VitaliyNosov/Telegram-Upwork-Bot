@@ -1,10 +1,10 @@
 {
   "date": "2026-12-08",
   "lastDigestSentDate": "2026-12-07",
-  "totalScanned": 28,
-  "matchedFilters": 8,
+  "totalScanned": 29,
+  "matchedFilters": 9,
   "byKeyword": {
-    "wordpress developer": 8
+    "wordpress developer": 9
   },
   "topJobs": [
     {
@@ -41,6 +41,13 @@
       "score": 150,
       "url": "https://www.upwork.com/jobs/~022130157917785446034",
       "addedAt": "2026-12-08T07:32:51.887Z"
+    },
+    {
+      "title": "Experienced WordPress Developer – Aviation Website Modernization & SEO",
+      "budget": "Fixed-price",
+      "score": 150,
+      "url": "https://www.upwork.com/jobs/~022130296293617332352",
+      "addedAt": "2026-12-08T13:42:48.082Z"
     },
     {
       "title": "Website development and support",

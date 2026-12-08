@@ -1,5 +1,37 @@
 [
   {
+    "id": "2130296293617332352",
+    "ciphertext": "~022130296293617332352",
+    "title": "Experienced WordPress Developer – Aviation Website Modernization & SEO",
+    "description": "We are looking for an experienced WordPress developer to modernize an established aviation website that has been in operation for approximately 10 years.\n\nOur goal is to improve the existing website rather than rebuild it from scratch. The project involves cleaning up legacy code, updating the design to create a more modern and premium appearance, improving website performance, and strengthening our organic search visibility. Maintaining existing functionality throughout the process is essential.\n\nWe also have an aircraft search application built with Lovable that needs to be integrated into our main website so search engines can properly crawl and index its content. The existing search functionality and pricing calculations work well and should remain intact.\n\nThe ideal candidate should have strong experience with WordPress, PHP, MySQL, React, TypeScript, Lovable, API integrations, and maintaining legacy codebases.\n\nYou should also have a solid understanding of technical SEO, local SEO, AEO, structured data, Google Analytics, and Google Search Console. Responsibilities will include reviewing existing keyword research, optimizing website content, improving mobile performance, resolving indexing issues, and managing testing and deployment.\n\nWe are looking for someone with a strong eye for design who can work independently, communicate effectively, and take full ownership of the project without requiring constant supervision.\n\nWhen applying, please include examples of relevant websites you have personally worked on, your proposed approach, availability, estimated timeline, and fixed-price quote.\n\nCandidates who include a short Loom video introducing themselves and explaining how they would approach the project will be given preference.\n\nThere is potential for a long-term partnership involving ongoing website improvements, maintenance, SEO, and additional feature development.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 6,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "mysql",
+      "react-js",
+      "local-seo",
+      "website-redesign",
+      "api-integration"
+    ],
+    "score": 150,
+    "coverLetter": null,
+    "publishedDateTime": "2026-12-08T13:39:58+0000",
+    "addedAt": "2026-12-08T13:43:13.605Z",
+    "url": "https://www.upwork.com/jobs/~022130296293617332352",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130296293617332352/apply/"
+  },
+  {
     "id": "2130278359024665792",
     "ciphertext": "~022130278359024665792",
     "title": "WordPress Site Content Update",
