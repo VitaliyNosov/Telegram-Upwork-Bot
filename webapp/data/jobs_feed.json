@@ -1,5 +1,40 @@
 [
   {
+    "id": "2130349168071785202",
+    "ciphertext": "~022130349168071785202",
+    "title": "Website Designer & Developer for Book Launch",
+    "description": "We need a designer and developer to create a fast-launch website for a two-time award-winning book. The project includes a complete redesign of the current site, building a new homepage, and creating a clean, professional layout that supports a strong launch. You will also help with the overall site structure, improve usability, and ensure the site is ready for a quick public release. Please share relevant examples of book-related or launch-focused websites you have built.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.99,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 31,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-design",
+      "web-programming",
+      "wordpress",
+      "graphic-design",
+      "adobe-photoshop",
+      "style-guide",
+      "illustration",
+      "html",
+      "print-layout-design",
+      "adobe-illustrator"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! Launching a site for a two-time award-winning book requires a clean, high-converting design and a fast technical setup so you are completely ready for release day. I specialize in custom WordPress design and development, turning brand assets into sleek, easy-to-navigate websites optimized for both speed and usability.\n\nI can lead the complete redesign of your homepage and site structure to showcase your book’s accolades and capture reader interest immediately. For a sense of my clean, content-focused layout work, check out a high-impact site I developed here: https://www.thelifeyoucansave.org/\n\nDo you already have the book cover art and brand guidelines ready, or will we be establishing the visual style guide together? Let's discuss your target launch date in chat!",
+    "publishedDateTime": "2026-12-08T17:10:03+0000",
+    "addedAt": "2026-12-08T17:13:02.627Z",
+    "url": "https://www.upwork.com/jobs/~022130349168071785202",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130349168071785202/apply/"
+  },
+  {
     "id": "2130296293617332352",
     "ciphertext": "~022130296293617332352",
     "title": "Experienced WordPress Developer – Aviation Website Modernization & SEO",
