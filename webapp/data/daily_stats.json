@@ -1,10 +1,10 @@
 {
   "date": "2026-12-08",
   "lastDigestSentDate": "2026-12-07",
-  "totalScanned": 7,
-  "matchedFilters": 2,
+  "totalScanned": 8,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 3000,
       "url": "https://www.upwork.com/jobs/~022130062372035064407",
       "addedAt": "2026-12-07T22:14:32.953Z"
+    },
+    {
+      "title": "WordPress Developer Needed to Redesign and Rebuild Existing Tour Website",
+      "budget": "Fixed-price",
+      "score": 150,
+      "url": "https://www.upwork.com/jobs/~022130104288309394162",
+      "addedAt": "2026-12-08T00:58:34.152Z"
     },
     {
       "title": "WordPress Developer Needed for Website Redesign and SEO",

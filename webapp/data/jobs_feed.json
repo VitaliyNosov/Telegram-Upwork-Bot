@@ -1,5 +1,35 @@
 [
   {
+    "id": "2130104288309394162",
+    "ciphertext": "~022130104288309394162",
+    "title": "WordPress Developer Needed to Redesign and Rebuild Existing Tour Website",
+    "description": "We are looking for an experienced WordPress developer to redesign and rebuild our existing website: https://www.bangkokbytheriver.com/.\n\nOur current website uses too many plugins, and we would like to rebuild it from scratch with a cleaner, faster and more efficient setup.\n\nSomeone has already created a new website design for us using Claude AI. We are looking for a developer who can recreate this design in WordPress as closely as possible. We only have access to a video and screenshots of the new design. The video is attached to this job post, and we will share the screenshots later.\n\nYou can watch the video here:\nhttps://vimeo.com/1253445625 \n\nWe have also been considering connecting Claude Code to WordPress using MCP, but we are not yet sure whether this is the best approach for our project. We are open to suggestions from developers who have experience with this or can recommend a better alternative.\n\nWe recommend reviewing our current website before applying to understand its structure, functionality and booking process.\n\nYou can also visit the following tour page to see how our individual tour pages are structured and what information we require from customers during the booking process:\n\nhttps://www.bangkokbytheriver.com/tours/private-sunset-boat-tour-bangkok/\n\nProject requirements:\nRebuild the website in WordPress based on the provided design.\nRecreate the design as closely as possible, including typography, spacing, colors and interactive elements shown in the video and screenshots.\nMinimize the use of plugins and avoid unnecessary dependencies.\nEnsure the website is fully responsive on desktop, tablet and mobile.\nEnsure all pages are easily editable without coding knowledge.\nCreate reusable templates for individual tour pages and blog articles so we can easily add new content ourselves.\nMaintain all existing booking options and required customer information fields.\nMaintain the existing payment functionality.\nPreserve all existing pages, blog articles, images and content.\nMaintain existing URLs and permalink structures.\nPreserve all existing Yoast SEO information, including meta titles and meta descriptions.\nOptimize website speed and overall performance.\nEnsure we have full ownership of the completed website.\n\nImportant: Communication through Upwork only\n\nPlease do not contact us via WhatsApp, email, phone or our website's contact form. The last time we posted a job on Upwork, we received at least 10 unsolicited WhatsApp messages.\n\nWe want to keep all communication and work related to this project strictly on Upwork. Applicants who contact us outside Upwork will not be considered.\n\nWe will review all applications over the next few days and make a decision on Thursday or Friday this week.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Netherlands",
+      "totalFeedback": 4.98,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 167,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming",
+      "web-design",
+      "html",
+      "wordpress-theme"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! I would love to help you rebuild Bangkok bytheriver.com from scratch into a lean, lightning-fast site based on your new design video. \n\nI specialize in custom, low-plugin WordPress development and clean site rebuilds. Instead of bloating the site with heavy page builders, I build lightweight, easily editable templates using Gutenberg or ACF tailored specifically to your exact typography, spacing, and booking requirements—ensuring your custom tour structures and checkout fields transfer smoothly. I am also comfortable discussing modern developer tooling like MCP/Claude Code if it fits your workflow, or sticking to a streamlined standard build for maximum stability.\n\nCrucially, I will safely migrate all existing content, URLs, and Yoast SEO metadata so you won't lose any search rankings. You can view a sample of my clean custom WordPress builds here: https://www.seeintl.org/\n\nAll communication and work will remain strictly on Upwork, as requested. Are the video and screenshots enough to map out the exact tour booking steps, or should we review the live site's checkout flow first?",
+    "publishedDateTime": "2026-12-08T00:56:55+0000",
+    "addedAt": "2026-12-08T00:58:35.497Z",
+    "url": "https://www.upwork.com/jobs/~022130104288309394162",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130104288309394162/apply/"
+  },
+  {
     "id": "2130094085361111916",
     "ciphertext": "~022130094085361111916",
     "title": "WordPress Developer Needed for Website Redesign and SEO",
