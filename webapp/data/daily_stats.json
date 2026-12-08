@@ -1,8 +1,18 @@
 {
   "date": "2026-12-09",
   "lastDigestSentDate": "2026-12-08",
-  "totalScanned": 2,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 3,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Event Website Builder and Manager",
+      "budget": "$15-$25/hr",
+      "score": 2500,
+      "url": "https://www.upwork.com/jobs/~022130433315620502258",
+      "addedAt": "2026-12-08T22:46:48.950Z"
+    }
+  ]
 }
