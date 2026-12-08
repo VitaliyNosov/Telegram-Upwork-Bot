@@ -1,5 +1,41 @@
 [
   {
+    "id": "2130390718686156606",
+    "ciphertext": "~022130390718686156606",
+    "title": "WordPress Website Redesign with n8n Lead Follow-Up Automation",
+    "description": "Our WordPress site looks outdated, and enquiries from it sit for hours before anyone replies. We need a redesign that turns more visitors into enquiries, and an automation that follows up with every lead straight away.\n\nScope:\n\n* Redesign the main pages in Elementor with a clear offer, strong calls to action and a mobile-first layout\n* Rebuild the enquiry forms\n* An n8n workflow that sends every enquiry to [HubSpot / GoHighLevel / Google Sheets], uses AI to tag it by service and urgency, and sends an instant personalised reply\n* Alerts to our team for urgent leads, plus a handover video",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United Kingdom",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 97,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-design",
+      "php",
+      "css",
+      "web-programming",
+      "landing-pages",
+      "javascript",
+      "html5",
+      "very-small-1-9-employees",
+      "html",
+      "elementor"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nI can help modernize your WordPress site and set up that instant n8n lead follow-up system so no enquiry sits waiting. \n\nI specialize in high-converting WordPress rebuilds using Elementor, ensuring your layout is mobile-first, fast, and structured around strong calls to action. Beyond the frontend redesign, I routinely build robust workflows and API integrations—including HubSpot and CRM connections—making an automated n8n pipeline with AI tagging and instant replies a great fit for my skillset. \n\nYou can see an example of my clean, professional WordPress work here: https://www.thelifeyoucansave.org/\n\nWhen do you ideally want to kick this off? Let’s chat about your current setup and goals.",
+    "publishedDateTime": "2026-12-08T19:55:40+0000",
+    "addedAt": "2026-12-08T19:56:53.995Z",
+    "url": "https://www.upwork.com/jobs/~022130390718686156606",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130390718686156606/apply/"
+  },
+  {
     "id": "2130379966663473749",
     "ciphertext": "~022130379966663473749",
     "title": "WordPress Developer Needed",

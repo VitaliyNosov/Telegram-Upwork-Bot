@@ -1,10 +1,10 @@
 {
   "date": "2026-12-08",
   "lastDigestSentDate": "2026-12-07",
-  "totalScanned": 45,
-  "matchedFilters": 11,
+  "totalScanned": 46,
+  "matchedFilters": 12,
   "byKeyword": {
-    "wordpress developer": 11
+    "wordpress developer": 12
   },
   "topJobs": [
     {
@@ -69,6 +69,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022130349168071785202",
       "addedAt": "2026-12-08T17:12:47.975Z"
+    },
+    {
+      "title": "WordPress Website Redesign with n8n Lead Follow-Up Automation",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022130390718686156606",
+      "addedAt": "2026-12-08T19:56:52.858Z"
     },
     {
       "title": "WordPress/ Brand designer for Website and Brand Refresh",
