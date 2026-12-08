@@ -1,5 +1,37 @@
 [
   {
+    "id": "2130094085361111916",
+    "ciphertext": "~022130094085361111916",
+    "title": "WordPress Developer Needed for Website Redesign and SEO",
+    "description": "We are looking for a web developer to help modernize an existing aircraft website.\n\nThe site has been around for about 10 years and has gone through several developers. We don't want to rebuild everything from scratch. The idea is to clean up the existing code, give the site a more modern and premium look, and improve its SEO without breaking anything that already works.\n\nThere's also an existing search tool built with Lovable that needs to be migrated into the main website so Google can properly index its content. The current search and pricing system works well, so we want to keep that intact.\n\nYou should be comfortable with PHP, MySQL, WordPress, React, TypeScript, Lovable, API integrations and working with legacy code.\n\nStrong experience with technical SEO, local SEO, AEO, structured data, Google Analytics and Search Console is also important. You'll need to review existing keyword data, improve content, optimize mobile performance and handle testing and deployment.\n\nI'm looking for someone who has a good eye for design, takes ownership of their work and doesn't need to be micromanaged.\n\nWhen you apply, please send a few relevant websites you've personally worked on, your availability and an estimated fixed price. Applicants with loom video will be highly preferred.\n\nThere's definitely room for ongoing work if things go well.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 2,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "mysql",
+      "react-js",
+      "seo",
+      "local-seo",
+      "web-design"
+    ],
+    "score": 50,
+    "coverLetter": "Hi! Here is a link to a website I personally worked on that required modernizing an older codebase while preserving its core structure: https://www.snopud.com/\n\nModernizing a 10-year-old legacy WordPress site without breaking existing functionality is right in my wheelhouse. I frequently clean up accumulated tech debt, refactor PHP/MySQL codebases, and give outdated sites a premium look while boosting Core Web Vitals and technical SEO. \n\nI am also comfortable bridging external tools and integrating custom components like your Lovable search tool into the main WordPress ecosystem so it gets properly indexed by Google. \n\nI have strong availability to get started. Since project scopes can vary based on the current state of the legacy code, I’d love to review the backend briefly before locking in a fixed price. \n\nAre you available for a quick chat this week, and would a brief Loom video walking through my approach be helpful?",
+    "publishedDateTime": "2026-12-08T00:16:24+0000",
+    "addedAt": "2026-12-08T00:18:36.415Z",
+    "url": "https://www.upwork.com/jobs/~022130094085361111916",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130094085361111916/apply/"
+  },
+  {
     "id": "2130062372035064407",
     "ciphertext": "~022130062372035064407",
     "title": "Basic Website for Cleaning Company",
