@@ -1,10 +1,10 @@
 {
   "date": "2026-12-08",
   "lastDigestSentDate": "2026-12-08",
-  "totalScanned": 47,
-  "matchedFilters": 12,
+  "totalScanned": 48,
+  "matchedFilters": 13,
   "byKeyword": {
-    "wordpress developer": 12
+    "wordpress developer": 13
   },
   "topJobs": [
     {
@@ -34,6 +34,13 @@
       "score": 2950,
       "url": "https://www.upwork.com/jobs/~022130379966663473749",
       "addedAt": "2026-12-08T19:14:54.737Z"
+    },
+    {
+      "title": "WordPress Website Update Needed",
+      "budget": "$15-$25/hr",
+      "score": 2500,
+      "url": "https://www.upwork.com/jobs/~022130395955205749490",
+      "addedAt": "2026-12-08T20:18:46.103Z"
     },
     {
       "title": "WordPress Developer Needed to Redesign and Rebuild Existing Tour Website",
