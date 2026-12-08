@@ -1,10 +1,10 @@
 {
   "date": "2026-12-08",
   "lastDigestSentDate": "2026-12-07",
-  "totalScanned": 22,
-  "matchedFilters": 6,
+  "totalScanned": 23,
+  "matchedFilters": 7,
   "byKeyword": {
-    "wordpress developer": 6
+    "wordpress developer": 7
   },
   "topJobs": [
     {
@@ -34,6 +34,13 @@
       "score": 150,
       "url": "https://www.upwork.com/jobs/~022130157917785446034",
       "addedAt": "2026-12-08T07:32:51.887Z"
+    },
+    {
+      "title": "Website development and support",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022130251892436855052",
+      "addedAt": "2026-12-08T10:46:48.031Z"
     },
     {
       "title": "WordPress/ Brand designer for Website and Brand Refresh",

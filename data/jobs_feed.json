@@ -1,5 +1,36 @@
 [
   {
+    "id": "2130251892436855052",
+    "ciphertext": "~022130251892436855052",
+    "title": "Website development and support",
+    "description": "I currently havce a word press website developed a year ago from here but it's not working for me. \n\nI know what i want and need it exacuting \n\ncurrent website www.property-sure.co.uk",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United Kingdom",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 9,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-programming",
+      "web-design",
+      "wordpress",
+      "javascript",
+      "php",
+      "website"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nI took a quick look at www.property-sure.co.uk and your current setup, and I can help you overhaul it so it finally works the way you need. Whether it's a structural redesign, fixing broken elements, or optimizing the user flow, I can take your exact vision and execute it cleanly using WordPress, PHP, and modern frontend practices. \n\nWith years of experience building and rescuing WordPress sites—like my work on www.thelifeyoucansave.org—I focus on delivering reliable, high-performing websites without the usual headaches. \n\nWhat are the biggest pain points with your current site that you want fixed first? Let's chat about your requirements and get this done.",
+    "publishedDateTime": "2026-12-08T10:43:27+0000",
+    "addedAt": "2026-12-08T10:46:49.667Z",
+    "url": "https://www.upwork.com/jobs/~022130251892436855052",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130251892436855052/apply/"
+  },
+  {
     "id": "2130237345560293504",
     "ciphertext": "~022130237345560293504",
     "title": "WordPress/ Brand designer for Website and Brand Refresh",
