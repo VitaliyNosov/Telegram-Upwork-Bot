@@ -1,10 +1,10 @@
 {
   "date": "2026-12-08",
   "lastDigestSentDate": "2026-12-07",
-  "totalScanned": 17,
-  "matchedFilters": 4,
+  "totalScanned": 18,
+  "matchedFilters": 5,
   "byKeyword": {
-    "wordpress developer": 4
+    "wordpress developer": 5
   },
   "topJobs": [
     {
@@ -27,6 +27,13 @@
       "score": 150,
       "url": "https://www.upwork.com/jobs/~022130104288309394162",
       "addedAt": "2026-12-08T00:58:34.152Z"
+    },
+    {
+      "title": "WordPress Developer Needed: Secure Google Slides Integration",
+      "budget": "Fixed-price",
+      "score": 150,
+      "url": "https://www.upwork.com/jobs/~022130157917785446034",
+      "addedAt": "2026-12-08T07:32:51.887Z"
     },
     {
       "title": "WordPress Developer Needed for Website Redesign and SEO",

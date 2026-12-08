@@ -1,5 +1,32 @@
 [
   {
+    "id": "2130157917785446034",
+    "ciphertext": "~022130157917785446034",
+    "title": "WordPress Developer Needed: Secure Google Slides Integration",
+    "description": "We are looking for an experienced WordPress developer to help us streamline how we deliver our online teaching resources to subscribed teachers.\n\nWe have an established WordPress website with a membership system and a library of lessons created in Google Slides. We want to replace our current time-consuming HTML5 conversion process with a more efficient, secure and user-friendly solution that allows teachers to view and present our lessons directly on our website.\n\nOur teaching resources are valuable intellectual property, so protecting our content from unauthorised access and casual downloading is a key priority..\n\nOur lessons are created and maintained in Google Slides. Our current workflow is:\n\n- Create and edit lessons in Google Slides.\n- Download each presentation as a PowerPoint file.\n- Upload the PowerPoint file to Spring to convert it to HTML5.\n- Download and upload the HTML5 files to our WordPress website.\n- Embed each lesson into its corresponding lesson page using a URL.\n\nThis process is time-consuming, and converting presentations to PowerPoint can alter elements of the original slides. We then have to manually repair, check and proofread the lessons before publishing them.\n\nWe want to eliminate as much of this process as possible while retaining our existing website and membership infrastructure.\n\nWe would like a solution that allows teachers to:\n1. View lessons directly within our existing WordPress lesson pages.\n2. Navigate through presentations using Previous and Next buttons.\n3. Present lessons on classroom screens and interactive whiteboards.\n4. Access resources only while they have the appropriate active membership.\n\nWe would like to continue using Google Slides as our primary authoring tool, so that we can update our resources without repeatedly exporting and converting files.\n\nKey requirements\n\n1. Google Slides integration\n\nIdeally, presentations should be displayed directly from Google Slides or through an automated process that does not require us to manually convert each lesson to PowerPoint and HTML5.\n\n2. Intellectual property protection\n\nOur resources are proprietary. We do not want to rely on publicly published Google Slides URLs that subscribers can share outside our paywall.\n\nWe would like the strongest practical protection against unauthorised access and downloading, including:\n\nAccess controls linked to our existing WordPress membership system.\n\nNo obvious download buttons or direct links to original files.\n\nProtection against unauthorised users accessing lessons directly through their URLs.\n\nRecommendations for reducing copying and redistribution.\n\nWe understand that no browser-based solution can completely prevent screenshots or all forms of copying, but we want to make unauthorised access and downloading as difficult as reasonably possible.\n\n3. Preserve slide quality\n\nThe solution should preserve the appearance of our original Google Slides as closely as possible, including layouts, fonts, images, animations and other presentation elements where supported.\n\n4. Retain our existing infrastructure\n\nWe already have our WordPress website, membership system and lesson pages. We would prefer to build on this infrastructure rather than rebuild the website or migrate our entire resource library to a new platform.\n\n5. Easy ongoing maintenance\n\nWe need a workflow that allows our team to add new lessons and update existing presentations without extensive technical work.\n\nIdeally, changes to the source presentation would flow through to the lesson viewer with minimal manual intervention.\n\nPotential approaches\n\nWe are open to your recommendations and would like you to evaluate the most appropriate solution.\n\nPossible approaches include:\n\nA custom WordPress integration using Google Slides as the source.\n\nA secure presentation viewer embedded in our existing lesson pages.\n\nAn automated process that converts Google Slides into protected slide images or another browser-friendly format.\n\nAn established third-party presentation hosting service with private embedding and suitable access controls.\n\nPlease explain which approach you would recommend, why it is suitable for our requirements, and what limitations we should understand before proceeding.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Australia",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 2,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! Bypassing that clunky PowerPoint-to-HTML5 conversion workflow will save your team a massive amount of time while preserving your exact Google Slides layouts, fonts, and animations. \n\nTo protect your intellectual property and lock this to your existing WordPress membership system, I recommend embedding Google Slides using a server-side authenticated proxy approach combined with dynamic iframe tokenization or converting slides into secure, non-downloadable image/JSON slide renderers protected by WP-CLI and custom access control logic. This keeps your Google Slides as the single source of truth without exposing direct, shareable URLs to non-subscribers. \n\nI have extensive experience building custom WordPress membership integrations, secure content delivery pipelines, and API integrations (such as https://www.thelifeyoucansave.org/). \n\nWhich membership plugin are you currently using on the site (e.g., Paid Memberships Pro, MemberPress, WooCommerce Memberships)? Let’s discuss the best security approach in chat.",
+    "publishedDateTime": "2026-12-08T07:30:07+0000",
+    "addedAt": "2026-12-08T07:32:53.196Z",
+    "url": "https://www.upwork.com/jobs/~022130157917785446034",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130157917785446034/apply/"
+  },
+  {
     "id": "2130107970847208023",
     "ciphertext": "~022130107970847208023",
     "title": "Web Developer for Three Websites",
