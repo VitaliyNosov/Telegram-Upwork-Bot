@@ -1,10 +1,10 @@
 {
   "date": "2026-12-09",
   "lastDigestSentDate": "2026-12-08",
-  "totalScanned": 3,
-  "matchedFilters": 1,
+  "totalScanned": 4,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 2500,
       "url": "https://www.upwork.com/jobs/~022130433315620502258",
       "addedAt": "2026-12-08T22:46:48.950Z"
+    },
+    {
+      "title": "Enhance my charity Wordpress site",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022130436342911562327",
+      "addedAt": "2026-12-08T22:58:48.535Z"
     }
   ]
 }
