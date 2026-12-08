@@ -1,12 +1,19 @@
 {
   "date": "2026-12-08",
   "lastDigestSentDate": "2026-12-07",
-  "totalScanned": 8,
-  "matchedFilters": 3,
+  "totalScanned": 9,
+  "matchedFilters": 4,
   "byKeyword": {
-    "wordpress developer": 3
+    "wordpress developer": 4
   },
   "topJobs": [
+    {
+      "title": "Web Developer for Three Websites",
+      "budget": "$15-$30/hr",
+      "score": 3091,
+      "url": "https://www.upwork.com/jobs/~022130107970847208023",
+      "addedAt": "2026-12-08T01:12:31.235Z"
+    },
     {
       "title": "Basic Website for Cleaning Company",
       "budget": "$15-$30/hr",

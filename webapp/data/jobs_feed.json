@@ -1,5 +1,34 @@
 [
   {
+    "id": "2130107970847208023",
+    "ciphertext": "~022130107970847208023",
+    "title": "Web Developer for Three Websites",
+    "description": "We need a freelancer to create, design, and launch three websites for our business. The work includes building each site from a mock-up that was made in AI, developing a clean and professional layout and enhancing what was created, and ensuring the final product is functional and gets launched live. You should be comfortable handling multiple projects at once and delivering polished results on time. Please share relevant examples of similar work and your approach to building and launching websites efficiently.",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$15 - $30/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.57,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 239,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-design",
+      "web-programming",
+      "wordpress",
+      "graphic-design"
+    ],
+    "score": 3091,
+    "coverLetter": "Hi!\n\nHandling three website builds simultaneously while elevating AI-generated mockups into polished, high-performing sites is right in my wheelhouse. I specialize in turning design concepts into clean, fully functional WordPress websites efficiently, ensuring every layout looks professional and launches smoothly. \n\nMy approach focuses on structured development: taking your foundational mockups, refining the UI/UX, and building robust, easy-to-manage sites using clean code. For instance, I built and launched sites like https://www.seeintl.org/ and https://www.cchpca.org/, delivering professional results on tight schedules. I am fully comfortable managing parallel builds without compromising on quality.\n\nAre the AI mockups ready to review, and do you have a target timeline for launching all three sites? Let’s chat about how we can get started.",
+    "publishedDateTime": "2026-12-08T01:11:32+0000",
+    "addedAt": "2026-12-08T01:12:32.410Z",
+    "url": "https://www.upwork.com/jobs/~022130107970847208023",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130107970847208023/apply/"
+  },
+  {
     "id": "2130104288309394162",
     "ciphertext": "~022130104288309394162",
     "title": "WordPress Developer Needed to Redesign and Rebuild Existing Tour Website",
