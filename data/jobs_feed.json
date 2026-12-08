@@ -1,5 +1,34 @@
 [
   {
+    "id": "2130278359024665792",
+    "ciphertext": "~022130278359024665792",
+    "title": "WordPress Site Content Update",
+    "description": "I need help updating a client’s WordPress site with the content I provide. The work includes adding new pages, updating existing pages, and ensuring the site looks clean and functions properly after changes. I’m looking for someone reliable who can complete the updates accurately and communicate clearly throughout the project.",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 45,
+    "budgetDisplay": "$15 - $45/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 16,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming",
+      "web-design",
+      "php"
+    ],
+    "score": 4600,
+    "coverLetter": null,
+    "publishedDateTime": "2026-12-08T12:28:36+0000",
+    "addedAt": "2026-12-08T12:33:24.833Z",
+    "url": "https://www.upwork.com/jobs/~022130278359024665792",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130278359024665792/apply/"
+  },
+  {
     "id": "2130251892436855052",
     "ciphertext": "~022130251892436855052",
     "title": "Website development and support",

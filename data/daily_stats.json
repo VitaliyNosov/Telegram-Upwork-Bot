@@ -1,12 +1,19 @@
 {
   "date": "2026-12-08",
   "lastDigestSentDate": "2026-12-07",
-  "totalScanned": 23,
-  "matchedFilters": 7,
+  "totalScanned": 24,
+  "matchedFilters": 8,
   "byKeyword": {
-    "wordpress developer": 7
+    "wordpress developer": 8
   },
   "topJobs": [
+    {
+      "title": "WordPress Site Content Update",
+      "budget": "$15-$45/hr",
+      "score": 4600,
+      "url": "https://www.upwork.com/jobs/~022130278359024665792",
+      "addedAt": "2026-12-08T12:32:48.236Z"
+    },
     {
       "title": "Web Developer for Three Websites",
       "budget": "$15-$30/hr",
