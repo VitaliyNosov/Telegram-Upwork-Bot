@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
   "lastDigestSentDate": "2026-12-09",
-  "totalScanned": 6,
-  "matchedFilters": 2,
+  "totalScanned": 7,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 3150,
       "url": "https://www.upwork.com/jobs/~022130802725663671488",
       "addedAt": "2026-12-09T23:14:50.014Z"
+    },
+    {
+      "title": "Remove malware issues from wordpress website",
+      "budget": "Fixed-price",
+      "score": 99,
+      "url": "https://www.upwork.com/jobs/~022130808743117707070",
+      "addedAt": "2026-12-09T23:40:48.236Z"
     },
     {
       "title": "Webmaster for Website Management",

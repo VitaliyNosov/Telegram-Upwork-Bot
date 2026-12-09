@@ -1,5 +1,33 @@
 [
   {
+    "id": "2130808743117707070",
+    "ciphertext": "~022130808743117707070",
+    "title": "Remove malware issues from wordpress website",
+    "description": "** DO NOT CONTACT OUTSIDE OF UPWORK - i will report you**\n\nMust be able to start NOW.\n\nI have a client whose website has gone offline due to the hosting suspending it. it has some kind of malware attack or something that caused the cpu to go insanely high. It's urgent to get it cleaned up so they will lift the suspension.\n\nurl is https://pitstopcoffee.com/\nPlease provide your FIXED PRICE. Thank you!",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.97,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 177,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "wordpress-malware-removal",
+      "virus-removal"
+    ],
+    "score": 99,
+    "coverLetter": "Hi! I can start right now to clean up the malware on pitstopcoffee.com, resolve the CPU overload, and get your hosting suspension lifted immediately. \n\nI specialize in WordPress malware removal, hacked site recovery, and security hardening. I will thoroughly scan the core files, database, and plugins, remove all malicious scripts, patch any vulnerabilities, and work with your host to restore the site quickly. \n\nMy fixed price for this urgent cleanup and security hardening is $150. \n\nShall we get started right away?",
+    "publishedDateTime": "2026-12-09T23:36:15+0000",
+    "addedAt": "2026-12-09T23:40:49.119Z",
+    "url": "https://www.upwork.com/jobs/~022130808743117707070",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130808743117707070/apply/"
+  },
+  {
     "id": "2130802725663671488",
     "ciphertext": "~022130802725663671488",
     "title": "Solve problem with MemberPress and WooCommerce",
