@@ -1,10 +1,10 @@
 {
   "date": "2026-12-09",
   "lastDigestSentDate": "2026-12-08",
-  "totalScanned": 33,
-  "matchedFilters": 2,
+  "totalScanned": 34,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
     {
@@ -20,6 +20,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022130436342911562327",
       "addedAt": "2026-12-08T22:58:48.535Z"
+    },
+    {
+      "title": "Website & Blog Management",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022130661845153200725",
+      "addedAt": "2026-12-09T13:56:46.619Z"
     }
   ]
 }
