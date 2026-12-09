@@ -1,5 +1,34 @@
 [
   {
+    "id": "2130778538307213118",
+    "ciphertext": "~022130778538307213118",
+    "title": "Sanity.io Website Troubleshooting",
+    "description": "Our website, HomeLyfe.net, was built by a marketing company using Sanity.io and was intended to be self-maintained after our contract ended. Today, changes made in Sanity.io do not appear on the live site, even though Sanity shows it is active and operational. Additionally, when visitors submit the request info form, we are not receiving any notifications via email, text, or Go High Level. We need help diagnosing the issue, restoring form functionality, and ensuring published changes appear correctly on the site.",
+    "isHourly": true,
+    "hourlyBudgetMin": 20,
+    "hourlyBudgetMax": 25,
+    "budgetDisplay": "$20 - $25/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 7,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-programming",
+      "wordpress",
+      "php",
+      "mysql"
+    ],
+    "score": 2600,
+    "coverLetter": "Hi! \n\nIt sounds frustrating to have updates trapped in Sanity.io while your contact forms are failing to push data to Go High Level and your inbox. \n\nWhile my primary core is WordPress and PHP, I regularly handle headless CMS integrations (such as Sanity, Contentful, and Strapi) via REST and GraphQL APIs, along with troubleshooting broken form submission pipelines and webhook/API delivery failures. I can quickly audit your API connection between Sanity and the frontend to restore real-time content publishing, and trace your form submission hooks to get your notifications flowing into Go High Level again.\n\nCould you share temporary access to your Sanity project and frontend hosting repository so I can take a quick look under the hood?",
+    "publishedDateTime": "2026-12-09T21:36:08+0000",
+    "addedAt": "2026-12-09T21:40:52.449Z",
+    "url": "https://www.upwork.com/jobs/~022130778538307213118",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130778538307213118/apply/"
+  },
+  {
     "id": "2130661845153200725",
     "ciphertext": "~022130661845153200725",
     "title": "Website & Blog Management",
