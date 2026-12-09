@@ -1,39 +1,8 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "lastDigestSentDate": "2026-12-09",
-  "totalScanned": 51,
-  "matchedFilters": 4,
-  "byKeyword": {
-    "wordpress developer": 4
-  },
-  "topJobs": [
-    {
-      "title": "Sanity.io Website Troubleshooting",
-      "budget": "$20-$25/hr",
-      "score": 2600,
-      "url": "https://www.upwork.com/jobs/~022130778538307213118",
-      "addedAt": "2026-12-09T21:40:51.420Z"
-    },
-    {
-      "title": "Event Website Builder and Manager",
-      "budget": "$15-$25/hr",
-      "score": 2500,
-      "url": "https://www.upwork.com/jobs/~022130433315620502258",
-      "addedAt": "2026-12-08T22:46:48.950Z"
-    },
-    {
-      "title": "Enhance my charity Wordpress site",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022130436342911562327",
-      "addedAt": "2026-12-08T22:58:48.535Z"
-    },
-    {
-      "title": "Website & Blog Management",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022130661845153200725",
-      "addedAt": "2026-12-09T13:56:46.619Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
