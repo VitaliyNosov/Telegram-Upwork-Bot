@@ -1,5 +1,33 @@
 [
   {
+    "id": "2130802725663671488",
+    "ciphertext": "~022130802725663671488",
+    "title": "Solve problem with MemberPress and WooCommerce",
+    "description": "The problem is with a WordPress website running WooCommerce [shantisadan.org]. Some of our products are Journal subscriptions, lasting from one week to one year [https://www.shantisadan.org/journal-subscription-pricing] . When a customer buys a subscription product, they should automatically receive access to restricted content and downloads. This was previously set up and working. It is not currently working. A customer is not immediately given a MemberPress subscription when they purchase the product. The problem began recently, but I am not sure exactly when. I need the problem diagnosed and resolved.\nIf this issue is resolved, it may be possible to establish an on-going connection for support when needed with the site.",
+    "isHourly": true,
+    "hourlyBudgetMin": 12,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$12 - $30/hr",
+    "client": {
+      "country": "United Kingdom",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 14,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "woocommerce",
+      "wordpress",
+      "wp-ecommerce"
+    ],
+    "score": 3150,
+    "coverLetter": "Hi!\n\nI can help you diagnose and fix the integration issue between WooCommerce and MemberPress on shantisadan.org so your journal subscription purchases automatically grant restricted content access again. \n\nAs a WordPress developer with extensive experience troubleshooting WooCommerce, membership systems, and plugin conflicts, I regularly resolve broken automated workflows like this one. Since this was previously working, the issue is likely a broken webhook, a recent plugin/PHP update conflict, or a misconfigured MemberPress-WooCommerce rule. I will quickly audit the site logs, check the checkout hooks, and restore the subscription provisioning.\n\nIf we get this sorted out quickly, I would be more than happy to provide ongoing technical support for your site as needed. \n\nCould you share temporary admin/staging access so I can take a look under the hood?",
+    "publishedDateTime": "2026-12-09T23:12:52+0000",
+    "addedAt": "2026-12-09T23:14:51.074Z",
+    "url": "https://www.upwork.com/jobs/~022130802725663671488",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130802725663671488/apply/"
+  },
+  {
     "id": "2130801515488859966",
     "ciphertext": "~022130801515488859966",
     "title": "Webmaster for Website Management",

@@ -1,12 +1,19 @@
 {
   "date": "2026-12-10",
   "lastDigestSentDate": "2026-12-09",
-  "totalScanned": 3,
-  "matchedFilters": 1,
+  "totalScanned": 4,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
+    {
+      "title": "Solve problem with MemberPress and WooCommerce",
+      "budget": "$12-$30/hr",
+      "score": 3150,
+      "url": "https://www.upwork.com/jobs/~022130802725663671488",
+      "addedAt": "2026-12-09T23:14:50.014Z"
+    },
     {
       "title": "Webmaster for Website Management",
       "budget": "Fixed-price",
