@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
   "lastDigestSentDate": "2026-12-10",
-  "totalScanned": 47,
-  "matchedFilters": 10,
+  "totalScanned": 48,
+  "matchedFilters": 11,
   "byKeyword": {
-    "wordpress developer": 10
+    "wordpress developer": 11
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 3150,
       "url": "https://www.upwork.com/jobs/~022130802725663671488",
       "addedAt": "2026-12-09T23:14:50.014Z"
+    },
+    {
+      "title": "RAH - website design and development",
+      "budget": "$15-$30/hr",
+      "score": 3100,
+      "url": "https://www.upwork.com/jobs/~022131140673095753193",
+      "addedAt": "2026-12-10T21:36:47.419Z"
     },
     {
       "title": "WordPress Website Redesign & Development for Company",
