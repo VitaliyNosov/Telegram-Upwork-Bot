@@ -1,5 +1,32 @@
 [
   {
+    "id": "2131058327951321701",
+    "ciphertext": "~022131058327951321701",
+    "title": "Pages added to Website",
+    "description": "Hello, i have 2 pages to add to my website, have some templates to replicate.",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$15 - $30/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.97,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 15,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming"
+    ],
+    "score": 3099,
+    "coverLetter": "Hi!\n\nI can help you quickly add your 2 new pages and precisely replicate your existing templates. \n\nWith extensive experience in custom WordPress development, Gutenberg blocks, and page builders like Elementor and Divi, I frequently build and match exact layouts to maintain complete design consistency across websites. For instance, I recently developed pixel-perfect custom layouts for projects like https://www.cchpca.org/, ensuring seamless integration with the existing site structure.\n\nWhenever you're ready, feel free to share the link to your website and the templates you'd like replicated, and we can get started right away.",
+    "publishedDateTime": "2026-12-10T16:09:23+0000",
+    "addedAt": "2026-12-10T16:10:55.210Z",
+    "url": "https://www.upwork.com/jobs/~022131058327951321701",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022131058327951321701/apply/"
+  },
+  {
     "id": "2130971586192026213",
     "ciphertext": "~022130971586192026213",
     "title": "Web Developer AI knowledge",
