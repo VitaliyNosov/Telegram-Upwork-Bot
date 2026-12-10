@@ -1,12 +1,20 @@
 {
   "date": "2026-12-11",
   "lastDigestSentDate": "2026-12-10",
-  "totalScanned": 4,
-  "matchedFilters": 1,
+  "totalScanned": 5,
+  "matchedFilters": 2,
   "byKeyword": {
-    "woocommerce": 1
+    "woocommerce": 1,
+    "wordpress developer": 1
   },
   "topJobs": [
+    {
+      "title": "WordPress Developer for 403 Error (Hostinger)",
+      "budget": "$20-$40/hr",
+      "score": 4149,
+      "url": "https://www.upwork.com/jobs/~022131169282463435895",
+      "addedAt": "2026-12-10T23:32:49.106Z"
+    },
     {
       "title": "Workflow Automation for Southern Vapors CED Commerce and Etsy Shop Selling Antique Bottles",
       "budget": "$12-$35/hr",
