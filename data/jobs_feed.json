@@ -1,5 +1,34 @@
 [
   {
+    "id": "2130848245114300684",
+    "ciphertext": "~022130848245114300684",
+    "title": "Marketplace WordPress Template Customization",
+    "description": "We are seeking a skilled freelancer to customize a marketplace WordPress theme. The project involves working with PHP, CSS, JS, and WooCommerce to enhance the template's functionality and design.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.72,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 45,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "css",
+      "php",
+      "css3",
+      "html5"
+    ],
+    "score": 144,
+    "coverLetter": "Hi!\n\nI can help you customize your marketplace WordPress theme and tailor its PHP, CSS, and WooCommerce functionality to meet your exact design and operational requirements. \n\nWith extensive experience in custom WordPress and WooCommerce development, I frequently handle template modifications, custom checkout flows, and backend logic adjustments using PHP, JavaScript, and CSS. Whether you need to adapt multi-vendor features, optimize the user experience, or style specific components, I write clean, maintainable code to ensure everything runs smoothly.\n\nYou can view a sample of my recent WordPress work here: https://www.thelifeyoucansave.org/\n\nWhen do you need this customization completed, and could you share the theme you are currently using? Let's chat about your project details.",
+    "publishedDateTime": "2026-12-10T02:13:07+0000",
+    "addedAt": "2026-12-10T02:16:47.726Z",
+    "url": "https://www.upwork.com/jobs/~022130848245114300684",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130848245114300684/apply/"
+  },
+  {
     "id": "2130818212213059712",
     "ciphertext": "~022130818212213059712",
     "title": "WordPress Website Redesign & Development for Company",
