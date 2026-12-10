@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
   "lastDigestSentDate": "2026-12-09",
-  "totalScanned": 21,
-  "matchedFilters": 7,
+  "totalScanned": 22,
+  "matchedFilters": 8,
   "byKeyword": {
-    "wordpress developer": 7
+    "wordpress developer": 8
   },
   "topJobs": [
     {
@@ -27,6 +27,13 @@
       "score": 2597,
       "url": "https://www.upwork.com/jobs/~022130904829948141383",
       "addedAt": "2026-12-10T06:00:49.684Z"
+    },
+    {
+      "title": "White Label Web Developer",
+      "budget": "$20-$25/hr",
+      "score": 2500,
+      "url": "https://www.upwork.com/jobs/~022130960483637658816",
+      "addedAt": "2026-12-10T09:42:47.266Z"
     },
     {
       "title": "Marketplace WordPress Template Customization",

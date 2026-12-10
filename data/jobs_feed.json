@@ -1,5 +1,35 @@
 [
   {
+    "id": "2130960483637658816",
+    "ciphertext": "~022130960483637658816",
+    "title": "White Label Web Developer",
+    "description": "Job Title:\nWhite Label Web Developer \n\nJob Description:\n\nI run a website design company (Osprey Merchant Solutions) building websites for local small businesses across all industries. I'm looking for a freelance web developer to build full, professional multi-page websites, not just single landing pages, for my clients on an ongoing basis.\n\n\n\nWhat you'll be building:\nComplete business websites, typically including a homepage, service/about pages, and a working contact form, tailored to each client's business. Projects will vary in size and complexity depending on the client, which is why this is hourly rather than fixed-price work.\n\n\nNo client contact required.\nYou won't be talking to clients directly. I handle all client communication, requirements gathering, feedback, and revisions myself, you'll just receive clear specs and deliverables to build from. I have 4+ years of experience in client-facing account management, so I manage all customer inquiries and communication so you can focus entirely on the work.\n\n\nWhat I'm looking for:\n\nSolid, reliable web development skills (responsive design, clean code, cross-browser compatibility)\nAbility to work from clear written specs and deliver on agreed timelines\nGood communication with me (not clients), including realistic time estimates and proactive updates if something's off-track\nSomeone interested in ongoing, repeat work, not just a one-off project\n\nWhy work with me:\nMy goal is to build enough steady business to offer consistent, ongoing freelance work to the right person (or people) long-term, rather than one-off gigs. If we work well together, there's real potential for this to become a reliable, recurring source of freelance income.\n\nYou can see my own company site here: ospreymerchantsolutions.com. I'll be looking for a range of styles depending on each client's business",
+    "isHourly": true,
+    "hourlyBudgetMin": 20,
+    "hourlyBudgetMax": 25,
+    "budgetDisplay": "$20 - $25/hr",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 4,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-programming",
+      "wordpress",
+      "css",
+      "html",
+      "php"
+    ],
+    "score": 2500,
+    "coverLetter": "Hi! \n\nI’d love to partner with Osprey Merchant Solutions as your go-to white-label developer for your small business clients. Since you handle all client communication and specs, I can focus entirely on what I do best: writing clean, responsive, production-ready code to turn your requirements into polished, multi-page business websites. \n\nWith deep expertise in WordPress, PHP, HTML, and CSS, I build everything from custom Gutenberg blocks to Advanced Custom Fields and fully functional contact forms, ensuring cross-browser compatibility and seamless mobile responsiveness every time. You can review my code quality and delivery standards on projects like https://www.seeintl.0rg/ or https://www.cchpca.org/.\n\nI'm looking for a steady, long-term relationship, so you can count on reliable timelines, realistic time estimates, and proactive updates from me. \n\nHow many client sites are you typically looking to roll out each month right now?",
+    "publishedDateTime": "2026-12-10T09:39:30+0000",
+    "addedAt": "2026-12-10T09:42:57.401Z",
+    "url": "https://www.upwork.com/jobs/~022130960483637658816",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130960483637658816/apply/"
+  },
+  {
     "id": "2130904829948141383",
     "ciphertext": "~022130904829948141383",
     "title": "Landing Page Builder with a Strong Design Eye | AI, Webflow & WordPress",
