@@ -1,5 +1,34 @@
 [
   {
+    "id": "2130818212213059712",
+    "ciphertext": "~022130818212213059712",
+    "title": "WordPress Website Redesign & Development for Company",
+    "description": "WordPress Website Redesign & Development for Company\n\nProject Overview\n\nWe are looking for an experienced WordPress designer and developer to modernize our existing website for an aerospace quality consulting business.\n\nThe primary goal is to improve the website's visual appeal, user experience, SEO performance, and lead-generation capabilities while continuing to use WordPress.\n\nOur target audience primarily consists of companies in the aerospace and defense industries. We want a professional, modern, and trustworthy website that communicates our expertise and encourages potential clients to get in touch.\n\nScope of Work\n\nThe project will include:\n\n- Website Redesign: Improve the overall layout, visual appearance, navigation, and user experience.\n- Responsive Design: Ensure the website works smoothly across desktop, tablet, and mobile devices.\n- Service Landing Pages: Create dedicated landing pages for 4–5 core service offerings that we plan to promote.\n- SEO Optimization: Improve website structure, on-page SEO, and targeted service pages for relevant search terms, including AS9100 consulting and audit readiness.\n- Lead Generation: Develop clear conversion paths, including consultation request forms and downloadable assessment resources.\n- CRM Integration: Integrate website inquiry forms with our Monday.com CRM so incoming leads are captured automatically.\n\n- **Reusable Components:** Build manageable WordPress components so our internal team can easily update content and maintain the website.\n\n Development Requirements\n\n- Continue using our existing WordPress platform.\n- Develop the redesigned website in a staging environment while the current website remains live.\n- Ensure the new website is fully tested before launch.\n- Maintain a clean, professional, and user-friendly design.\n- Follow SEO and website performance best practices.\n\n Ideal Candidate\n\nWe are looking for a designer/developer with:\n\n- Strong experience in WordPress design and development.\n- A solid portfolio of professional business or B2B websites.\n- Strong UI/UX and responsive web design skills.\n- Experience with SEO and conversion rate optimization.\n- Experience integrating third-party CRM platforms and lead-generation forms.\n- The ability to recommend design improvements, layouts, imagery, and overall visual direction.\n- Good communication skills and the ability to work independently.\n\nExperience with aerospace, defense, engineering, manufacturing, or technical consulting websites is a plus.\n\nAvailability & Communication Requirements\n\n- Must be available to collaborate during U.S. business hours.\n- Must maintain clear and timely communication throughout the project.\n\nProject Goal\n\nOur goal is to create a modern, professional, and conversion-focused WordPress website that strengthens our online presence, showcases our aerospace quality consulting services, improves search visibility, and generates more qualified business inquiries.\n\nWe look forward to working with a skilled designer/developer who can bring creative ideas and technical expertise to this project.",
+    "isHourly": true,
+    "hourlyBudgetMin": 10,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$10 - $30/hr",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 4.94,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 33,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-design",
+      "web-programming",
+      "seo"
+    ],
+    "score": 3099,
+    "coverLetter": "Hi! I can help modernize your aerospace quality consulting website into a professional, high-converting B2B platform while keeping it on WordPress.\n\nWith extensive experience in custom WordPress development, UI/UX, and SEO optimization, I specialize in building clean, responsive sites designed for lead generation. For your project, I will develop dedicated service landing pages for your core offerings, set up clear conversion paths, build easy-to-manage reusable components (using Gutenberg or ACF) so your team can effortlessly update content, and seamlessly integrate your inquiry forms with Monday.com for automated lead capture. \n\nI also ensure all builds are rigorously tested in a staging environment prior to launch, focusing on speed and on-page SEO best practices. You can view a sample of my professional business and technical web work here: https://www.snopud.com/.\n\nAre you currently working with finalized design mockups, or would you need help shaping the visual direction and layout from scratch?",
+    "publishedDateTime": "2026-12-10T00:13:50+0000",
+    "addedAt": "2026-12-10T00:14:48.641Z",
+    "url": "https://www.upwork.com/jobs/~022130818212213059712",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130818212213059712/apply/"
+  },
+  {
     "id": "2130808743117707070",
     "ciphertext": "~022130808743117707070",
     "title": "Remove malware issues from wordpress website",
