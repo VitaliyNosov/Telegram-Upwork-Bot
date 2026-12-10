@@ -1,5 +1,33 @@
 [
   {
+    "id": "2130904829948141383",
+    "ciphertext": "~022130904829948141383",
+    "title": "Landing Page Builder with a Strong Design Eye | AI, Webflow & WordPress",
+    "description": "We’re hiring two people to build homepages and landing pages for our agency. Good taste is what we’re hiring for. You might be a designer, a developer, or someone who taught yourself by building sites. The first thing we’ll look at is your best work.\n\nYou’ll use AI to explore design directions, choose one, and carry it through to a working page in Webflow, WordPress, or Leadpages. We want someone who can look at a first draft and tell us which image feels generic, what’s competing with the headline, and what to cut so the page works on a phone.\n\nSome projects are homepages or SEO pages that need to answer what someone came to find. Others are landing pages for Google Ads or Meta ads. If an ad makes a specific promise, the visitor should see that promise in the first screen and know what to do next.\n\nThis is a short-term hourly project at $10 to $25 per hour. We’re looking for two freelancers with a 90% or higher Upwork Job Success Score who can start within one to two days.",
+    "isHourly": true,
+    "hourlyBudgetMin": 10,
+    "hourlyBudgetMax": 25,
+    "budgetDisplay": "$10 - $25/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.86,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 360,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-design",
+      "wordpress",
+      "webflow"
+    ],
+    "score": 2597,
+    "coverLetter": "Hi! \n\nI’ve got the strong design eye and technical execution you’re looking for to build high-converting homepages and landing pages in both Webflow and WordPress. \n\nI don't just build functional pages; I look critically at layout hierarchy, mobile responsiveness, and visual noise—knowing exactly what to cut so the headline and core promise instantly grab the user. Whether it's matching a Google or Meta ad's hook above the fold or structuring an SEO-focused homepage, I ensure the user journey is completely friction-free. I also regularly leverage AI tools to rapidly prototype and test design directions before bringing them to life cleanly in code and CMS. \n\nYou can check out my design and development work on high-impact sites like https://www.thelifeyoucansave.org/. \n\nAre you looking for help on both Webflow and WordPress builds right out of the gate? Let’s chat about your current queue.",
+    "publishedDateTime": "2026-12-10T05:57:58+0000",
+    "addedAt": "2026-12-10T06:00:51.030Z",
+    "url": "https://www.upwork.com/jobs/~022130904829948141383",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130904829948141383/apply/"
+  },
+  {
     "id": "2130849220702531712",
     "ciphertext": "~022130849220702531712",
     "title": "Build a wordpress site with paywall video content",

@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
   "lastDigestSentDate": "2026-12-09",
-  "totalScanned": 15,
-  "matchedFilters": 6,
+  "totalScanned": 16,
+  "matchedFilters": 7,
   "byKeyword": {
-    "wordpress developer": 6
+    "wordpress developer": 7
   },
   "topJobs": [
     {
@@ -20,6 +20,13 @@
       "score": 3099,
       "url": "https://www.upwork.com/jobs/~022130818212213059712",
       "addedAt": "2026-12-10T00:14:47.392Z"
+    },
+    {
+      "title": "Landing Page Builder with a Strong Design Eye | AI, Webflow & WordPress",
+      "budget": "$10-$25/hr",
+      "score": 2597,
+      "url": "https://www.upwork.com/jobs/~022130904829948141383",
+      "addedAt": "2026-12-10T06:00:49.684Z"
     },
     {
       "title": "Marketplace WordPress Template Customization",
