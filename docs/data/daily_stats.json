@@ -1,8 +1,18 @@
 {
   "date": "2026-12-11",
   "lastDigestSentDate": "2026-12-10",
-  "totalScanned": 0,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 1,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "woocommerce": 1
+  },
+  "topJobs": [
+    {
+      "title": "Workflow Automation for Southern Vapors CED Commerce and Etsy Shop Selling Antique Bottles",
+      "budget": "$12-$35/hr",
+      "score": 3550,
+      "url": "https://www.upwork.com/jobs/~022131102497664401625",
+      "addedAt": "2026-12-10T22:06:52.975Z"
+    }
+  ]
 }

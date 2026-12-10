@@ -1,5 +1,33 @@
 [
   {
+    "id": "2131102497664401625",
+    "ciphertext": "~022131102497664401625",
+    "title": "Workflow Automation for Southern Vapors CED Commerce and Etsy Shop Selling Antique Bottles",
+    "description": "Southern Vapors – Automated Work Flow\n\nI would like to develop an automated product listing system for SouthernVapors.com (WooCommerce) and my Etsy shop (Etsy.com/southernvapors), building on my existing CedCommerce integration.\n\nMy objective is to upload one batch of raw, completely unedited photographs and video for each antique perfume bottle, along with basic product information, and have the system handle everything else.\n\nThe system should automatically:\n\n* Remove or replace backgrounds.\n* Correct lighting, exposure, color balance and shadows.\n* Crop, position and size photographs appropriately for both sales platforms.\n* Create an atmospheric, historically appropriate hero image in my established Southern Vapors style.\n* Preserve the actual appearance of each antique, including imperfections, without altering its physical characteristics.\n* Edit my original video to meet Etsy’s video requirements.\n* Incorporate product titles, descriptions, condition reports, dimensions, pricing and SEO tags developed in collaboration with ChatGPT.\n* Present the completed listing for my approval.\n* Publish the approved listing to SouthernVapors.com and Etsy, including all photographs and video including Etsy variations from the Website listing\n* Maintain existing inventory synchronization to prevent duplicate sales.\n\nPotential technology:\n\n* Google Nano Banana 3 or PhotoRoom for automated photography.\n* ChatGPT for hero images, product research, descriptions and potentially video processing.\n* Make.com to coordinate the entire workflow.\n* WooCommerce for website publication.\n* CedCommerce for Etsy integration and inventory synchronization.\n\nI am open to alternative software recommendations if they accomplish the same objectives more efficiently.\n\nPlease determine whether my existing CedCommerce WooCommerce-to-Etsy integration supports automatic video synchronization. If not, please investigate using Etsy’s API to accomplish this separately.\n\nI would like to continue my existing collaborative relationship with ChatGPT for research, valuation, descriptions and creative decisions.\n\nI do not want to manually crop, resize, shade, remove backgrounds, edit videos or transfer files between applications.\n\nPlease provide an estimated initial development cost, ongoing operating costs and any anticipated technical limitations.\n\nThe ultimate objective: One upload. One approval. Two published listings. Zero manual photo or video editing.\n\nThanks,\nLynn",
+    "isHourly": true,
+    "hourlyBudgetMin": 12,
+    "hourlyBudgetMax": 35,
+    "budgetDisplay": "$12 - $35/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 2,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "woocommerce",
+      "data-entry",
+      "wordpress"
+    ],
+    "score": 3550,
+    "coverLetter": "Hi Lynn,\n\nI can help you build this exact zero-touch workflow for Southern Vapors. Automating the bridge between raw media uploads, AI image/video processing, ChatGPT-generated copy, WooCommerce, and Etsy via Make.com and the Etsy API is completely doable and will save you hours of manual work. \n\nWith deep expertise in WooCommerce, API integrations, and automation tools, I regularly connect e-commerce platforms with external APIs and automated pipelines. I will also investigate your current CedCommerce setup regarding video synchronization to determine the cleanest path forward—whether through CedCommerce or a direct Etsy API implementation. \n\nFor projects like https://www.thelifeyoucansave.org/, I focus on robust integrations and streamlined backend logic. \n\nLet’s chat briefly about your preferred AI image tool (e.g., PhotoRoom API vs. alternatives) and map out the Make.com scenario steps to get this running smoothly.",
+    "publishedDateTime": "2026-12-10T22:03:26+0000",
+    "addedAt": "2026-12-10T22:06:58.708Z",
+    "url": "https://www.upwork.com/jobs/~022131102497664401625",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022131102497664401625/apply/"
+  },
+  {
     "id": "2131140673095753193",
     "ciphertext": "~022131140673095753193",
     "title": "RAH - website design and development",
