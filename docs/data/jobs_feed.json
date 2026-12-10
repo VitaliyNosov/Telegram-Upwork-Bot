@@ -1,5 +1,33 @@
 [
   {
+    "id": "2130849220702531712",
+    "ciphertext": "~022130849220702531712",
+    "title": "Build a wordpress site with paywall video content",
+    "description": "## Website Designer & Developer – E-commerce and Paid Video Content\n\nWe are launching a new brand in the sports and leisure sector and are looking for an experienced website designer and developer to build a premium e-commerce website.\n\nThe website will initially serve the UK and US markets, selling paperback books, e-books and online video courses.\n\n**Key requirements:**\n\n- WordPress and WooCommerce, or suitable alternatives.\n- Multi-currency e-commerce functionality.\n- Integrated paid video library with customer accounts, lifetime access to purchased content and viewing progress.\n- Specialist video hosting and secure streaming.\n- UX design, wireframes and responsive page layouts.\n- Fast, secure and SEO-friendly website.\n- Easy internal management of content, products and videos.\n\nA separate branding agency is developing our brand identity. We will provide brand guidelines, photography, video and written content.\n\nWe want to utilise established plugins wherever possible, avoiding unnecessary bespoke development.\n\nWe are looking for someone who can take ownership of the website design, UX and technical development, rather than simply build to supplied designs.\n\n**When applying, please provide:**\n\n- Examples of relevant websites you have designed and developed.\n- Experience integrating paid video content into e-commerce websites.\n- Your recommended technology and plugins.\n- An indicative budget and development timeline.\n\nA more detailed project brief is available for shortlisted applicants. We are looking for a fixed-price quotation and ongoing technical support following launch.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United Kingdom",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 3,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming",
+      "web-design"
+    ],
+    "score": 50,
+    "coverLetter": "Hi! \n\nTo bring your sports and leisure brand to life, I recommend building on WordPress and WooCommerce, paired with advanced membership/subscription plugins like Paid Memberships Pro or WooCommerce Memberships, integrated with a secure video hosting provider like Vimeo OTT or Bunny.net for DRM protection and streaming. This keeps maintenance simple and avoids heavy custom code while giving you user accounts, purchase history, and tracking progress.\n\nI have extensive experience building multi-currency WooCommerce stores and integrating secure, gated video libraries with user progress tracking. For UX and design, I specialize in taking brand guidelines and turning them into clean, responsive layouts using ACF and Gutenberg. \n\nYou can review a similar complex WordPress build from my portfolio here: https://www.thelifeyoucansave.org/\n\nFor an initial timeline, a project like this typically takes around 4 to 6 weeks from receiving brand assets to launch, with a fixed-price estimate we can finalize once I review your detailed brief. \n\nWould you like to hop on a quick chat to discuss the specifics?",
+    "publishedDateTime": "2026-12-10T02:17:01+0000",
+    "addedAt": "2026-12-10T02:18:54.029Z",
+    "url": "https://www.upwork.com/jobs/~022130849220702531712",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130849220702531712/apply/"
+  },
+  {
     "id": "2130848245114300684",
     "ciphertext": "~022130848245114300684",
     "title": "Marketplace WordPress Template Customization",
