@@ -1,5 +1,34 @@
 [
   {
+    "id": "2130971586192026213",
+    "ciphertext": "~022130971586192026213",
+    "title": "Web Developer AI knowledge",
+    "description": "Web Designer and Developer\n\nWe are looking for a long-term design and development partner to work with us across many website projects. This brief sets out how we work together and the standards every delivery must meet. The details of each project are agreed separately before work starts: pages, platform, dates and price.\nScope of work\nEach project includes some or all of these stages:\nDesign. Create new mockups, or improve existing ones, in a design tool such as Figma. Layouts cover desktop, tablet and mobile for every template. Keep the brand, structure and content as provided. Flag any change bigger than a polish, such as a new section or a new layout, before doing it. We approve the Figma file in writing before development starts.\nDevelopment. Build the site from the approved designs, from scratch, on the agreed platform (for example Webflow, Framer, WordPress or Shopify). This includes a style guide (colour and type variables, global classes), reusable components for shared elements, and all pages in scope.\nContent and integrations. Add the content we provide, and set up forms and any integrations listed in the quote.\nMigration, when applicable. Keep existing URLs wherever possible. Set up 301 redirects for every URL that changes or is retired.\nOne round of revisions after the build. We review the staging site and send one consolidated list of feedback. You apply it, including content tweaks and visual adjustments within the approved design. Further rounds, or new pages, are quoted separately.\nHandover. Transfer the project and all files to us, as described below.\nDesign standards\nOrganised Figma file: named pages and layers, components with variants, colour and text styles or variables, and auto layout.\nDesktop, tablet and mobile layouts for every page template.\nHover, focus, active, disabled and error states for interactive elements.\nColour contrast that meets WCAG 2.2 AA.\nEvery asset used is licensed for commercial use, or supplied by us.\nDevelopment standards\nFidelity: every page matches the approved design (fonts, colours, spacing, components), with no visible layout breaks.\nStructure: clean, consistent class naming (Client-First or an equivalent system), components for all shared elements, and no unused classes, styles or assets left in the project.\nResponsiveness: correct display on all breakpoints, from 320 px wide. Tested on current Chrome, Safari, Firefox and Edge, and on iOS Safari and Android Chrome.\nFunctionality: all links, buttons, navigation and interactions work. Forms have a consent checkbox and spam protection, show success and error states, and deliver notifications to the agreed address.\nSEO: one H1 per page, a meta title, meta description and 1200 × 630 Open Graph image on every page, and descriptive alt text on content images (empty alt on decorative icons). Images in WebP or AVIF with descriptive, hyphenated file names. Structured data (JSON-LD) where relevant, valid in Google's Rich Results Test. Legal pages set to noindex and excluded from the sitemap.\nPerformance: Lighthouse mobile score of at least 85 for Performance, and at least 90 for Accessibility, Best Practices and SEO, on the home page and the main templates. No layout shift from fonts or images.\nAccessibility: the whole site is usable with the keyboard, with visible focus states and labelled form fields.\nProcess\nKick-off: we share the brief, design files, content and any redirect list. You review them and send a written list of questions and missing assets.\nDesign: you deliver the Figma file, and we review and approve it.\nStyle guide and components: a first check-in on staging before you build pages.\nBuild: all pages on a staging domain, matching the approved design.\nReview and revisions: we send one consolidated feedback list, you apply it.\nHandover and launch: you transfer everything and support us on launch day if something breaks.\nAcceptance and handover\nA delivery is accepted when it meets the design and development standards above and passes our review.\nAt handover, you provide:\nFinal, editable design files and all assets used.\nIf applicable, the site project transferred to our workspace or account, with all platform settings configured.\nA short video or written guide on how to edit pages, components and forms.\nA short checklist confirming the SEO, redirect and performance points above, with the test results.\nAny access credentials, transferred securely.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Switzerland",
+      "totalFeedback": 4.5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 89,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "framer",
+      "artificial-intelligence",
+      "webflow"
+    ],
+    "score": 90,
+    "coverLetter": "Hi!\n\nI read through your development standards and process, and I completely align with your requirements for clean builds, strict performance benchmarks (Core Web Vitals/Lighthouse), WCAG accessibility, and structured handovers. \n\nAs a professional developer specializing in WordPress and Webflow, I frequently build pixel-perfect sites from Figma with clean design systems, proper responsive breakpoints, SEO optimization, and robust form integrations. While my primary expertise is in WordPress and Webflow, I focus heavily on writing maintainable, scalable code that meets high design fidelity. You can view an example of my production-ready work here: https://www.thelifeyoucansave.org/\n\nI’m looking for a long-term partnership and can easily adapt to your multi-stage workflow from design implementation to staging reviews and launch support. \n\nAre you looking to kick off the first project soon, and what platform are you planning to use for it?",
+    "publishedDateTime": "2026-12-10T10:23:15+0000",
+    "addedAt": "2026-12-10T10:26:49.414Z",
+    "url": "https://www.upwork.com/jobs/~022130971586192026213",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022130971586192026213/apply/"
+  },
+  {
     "id": "2130960483637658816",
     "ciphertext": "~022130960483637658816",
     "title": "White Label Web Developer",

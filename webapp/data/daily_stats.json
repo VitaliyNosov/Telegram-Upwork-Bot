@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
   "lastDigestSentDate": "2026-12-09",
-  "totalScanned": 24,
-  "matchedFilters": 8,
+  "totalScanned": 25,
+  "matchedFilters": 9,
   "byKeyword": {
-    "wordpress developer": 8
+    "wordpress developer": 9
   },
   "topJobs": [
     {
@@ -48,6 +48,13 @@
       "score": 99,
       "url": "https://www.upwork.com/jobs/~022130808743117707070",
       "addedAt": "2026-12-09T23:40:48.236Z"
+    },
+    {
+      "title": "Web Developer AI knowledge",
+      "budget": "Fixed-price",
+      "score": 90,
+      "url": "https://www.upwork.com/jobs/~022130971586192026213",
+      "addedAt": "2026-12-10T10:26:48.000Z"
     },
     {
       "title": "Build a wordpress site with paywall video content",
