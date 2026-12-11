@@ -1,5 +1,34 @@
 [
   {
+    "id": "2131392809605588821",
+    "ciphertext": "~022131392809605588821",
+    "title": "Website Creation and Domain Management",
+    "description": "We need a freelancer to build a website and handle general website housekeeping tasks. This includes setting up the site, managing domain hosting, and ensuring everything is organized and functioning properly. The right person should be comfortable with website setup, domain configuration, and ongoing maintenance to keep the site running smoothly.",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$15 - $30/hr",
+    "client": {
+      "country": "United Kingdom",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 10,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-programming",
+      "web-design",
+      "seo",
+      "wordpress"
+    ],
+    "score": 3100,
+    "coverLetter": "Hi!\n\nI can help you build your new website from the ground up and take care of all the technical housekeeping, including domain configuration, hosting setup, and ongoing maintenance to keep everything running securely and smoothly. \n\nWith extensive experience in WordPress development and site infrastructure, I routinely handle full site setups, database optimization, and long-term maintenance. You can view some of my recent WordPress builds here, such as https://www.thelifeyoucansave.org/, which showcases my focus on clean, high-performing websites.\n\nLet's chat about your vision for the site and your domain setup requirements. What platform or design preferences do you have in mind so far?",
+    "publishedDateTime": "2026-12-11T14:17:02+0000",
+    "addedAt": "2026-12-11T14:18:49.730Z",
+    "url": "https://www.upwork.com/jobs/~022131392809605588821",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022131392809605588821/apply/"
+  },
+  {
     "id": "2131368294532732999",
     "ciphertext": "~022131368294532732999",
     "title": "Web Designer & Developer for Telligent Solutions Consultancy Website",
