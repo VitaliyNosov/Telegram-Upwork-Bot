@@ -1,54 +1,8 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "lastDigestSentDate": "2026-12-11",
-  "totalScanned": 29,
-  "matchedFilters": 6,
-  "byKeyword": {
-    "woocommerce": 1,
-    "wordpress developer": 5
-  },
-  "topJobs": [
-    {
-      "title": "WordPress Developer for 403 Error (Hostinger)",
-      "budget": "$20-$40/hr",
-      "score": 4149,
-      "url": "https://www.upwork.com/jobs/~022131169282463435895",
-      "addedAt": "2026-12-10T23:32:49.106Z"
-    },
-    {
-      "title": "Workflow Automation for Southern Vapors CED Commerce and Etsy Shop Selling Antique Bottles",
-      "budget": "$12-$35/hr",
-      "score": 3550,
-      "url": "https://www.upwork.com/jobs/~022131102497664401625",
-      "addedAt": "2026-12-10T22:06:52.975Z"
-    },
-    {
-      "title": "Website Creation and Domain Management",
-      "budget": "$15-$30/hr",
-      "score": 3100,
-      "url": "https://www.upwork.com/jobs/~022131392809605588821",
-      "addedAt": "2026-12-11T14:18:48.667Z"
-    },
-    {
-      "title": "Web Designer & Developer for Telligent Solutions Consultancy Website",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022131368294532732999",
-      "addedAt": "2026-12-11T12:40:48.822Z"
-    },
-    {
-      "title": "Website Deployment – Launch an Existing Python Website (VPS, Domain & Hosting Setup)",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022131415539530517198",
-      "addedAt": "2026-12-11T15:50:46.756Z"
-    },
-    {
-      "title": "Payment Processor Setup for Agency",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022131463251817930037",
-      "addedAt": "2026-12-11T18:58:29.406Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
