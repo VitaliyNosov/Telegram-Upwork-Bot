@@ -1,11 +1,11 @@
 {
   "date": "2026-12-11",
   "lastDigestSentDate": "2026-12-10",
-  "totalScanned": 14,
-  "matchedFilters": 2,
+  "totalScanned": 15,
+  "matchedFilters": 3,
   "byKeyword": {
     "woocommerce": 1,
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
     {
@@ -21,6 +21,13 @@
       "score": 3550,
       "url": "https://www.upwork.com/jobs/~022131102497664401625",
       "addedAt": "2026-12-10T22:06:52.975Z"
+    },
+    {
+      "title": "Web Designer & Developer for Telligent Solutions Consultancy Website",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022131368294532732999",
+      "addedAt": "2026-12-11T12:40:48.822Z"
     }
   ]
 }
