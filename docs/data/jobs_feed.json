@@ -1,5 +1,34 @@
 [
   {
+    "id": "2131463251817930037",
+    "ciphertext": "~022131463251817930037",
+    "title": "Payment Processor Setup for Agency",
+    "description": "We need help setting up a payment processor for our agency as an alternative to Stripe. The work includes configuring the payment gateway, ensuring it works correctly with our current setup, and helping us understand the process so we can manage it moving forward. Please share relevant experience with payment gateway integration and any similar agency workflows you have supported.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 19,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "php",
+      "wordpress",
+      "mysql",
+      "web-programming"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nI can help you seamlessly set up and configure your new payment gateway alternative to Stripe, ensuring it integrates properly with your current WordPress and PHP setup. \n\nBeyond the technical setup, I always walk clients through the backend workflow so your team feels completely confident managing it moving forward. I have extensive experience with custom API integrations, including various payment processors and e-commerce setups for agencies and businesses—such as my work on projects like https://www.thelifeyoucansave.org/ where robust backend integrations were key.\n\nWhat specific payment processor are you looking to integrate alongside or instead of Stripe? Let's connect and get this running smoothly for you.",
+    "publishedDateTime": "2026-12-11T18:56:58+0000",
+    "addedAt": "2026-12-11T18:58:30.466Z",
+    "url": "https://www.upwork.com/jobs/~022131463251817930037",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022131463251817930037/apply/"
+  },
+  {
     "id": "2131415539530517198",
     "ciphertext": "~022131415539530517198",
     "title": "Website Deployment – Launch an Existing Python Website (VPS, Domain & Hosting Setup)",
