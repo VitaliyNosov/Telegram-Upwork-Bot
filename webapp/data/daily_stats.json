@@ -1,8 +1,18 @@
 {
   "date": "2026-12-13",
   "lastDigestSentDate": "2026-12-12",
-  "totalScanned": 0,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 1,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Website Functionality and Graphics Update",
+      "budget": "Fixed-price",
+      "score": 99,
+      "url": "https://www.upwork.com/jobs/~022131874705314396762",
+      "addedAt": "2026-12-12T22:14:27.453Z"
+    }
+  ]
 }
