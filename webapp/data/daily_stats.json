@@ -1,8 +1,18 @@
 {
   "date": "2026-12-12",
   "lastDigestSentDate": "2026-12-11",
-  "totalScanned": 15,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 16,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Website Developer for SEO Optimization",
+      "budget": "Fixed-price",
+      "score": 97,
+      "url": "https://www.upwork.com/jobs/~022131790230169565786",
+      "addedAt": "2026-12-12T16:38:29.945Z"
+    }
+  ]
 }
