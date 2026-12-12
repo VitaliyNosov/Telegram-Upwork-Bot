@@ -1,5 +1,40 @@
 [
   {
+    "id": "2131843769887853304",
+    "ciphertext": "~022131843769887853304",
+    "title": "WordPress Developer to Recreate Car Dealership Website Using Motors Theme (Finished Design Provided)",
+    "description": "Kovra Automotive is a licensed pre-owned car and motorcycle dealership in Hutto, Texas. We are rebuilding our website on WordPress. This is not a design job: we have a complete design draft of the exact site we want, page by page, and we own a license for the Motors theme by StyleMixThemes. WordPress is already installed on our Hostinger account. Your job is to recreate the draft in WordPress using Motors, matching the design as closely as the theme allows, and to flag anything the theme cannot match so we can decide together.\n\nView the full design draft here: https://muse.ai/s/kovra-automotive-homepage-draft-xdc6xdxcibxfsxz3/ePSNHUQ69ldDurLy0GceuboYas6uaYCmRSmGYAy2vcM\n\nSCOPE\n\nHomepage: hero; Featured Vehicles with exactly 4 cards, each with photo, price, a \"Price does not include dealer fees\" note, and 4 spec boxes in this order: Mileage, Exterior/Interior, Powertrain, Engine. Consignment vehicles get a \"Consignment\" label at the top left of the photo; no other card labels. Cars and Motorcycles inventory sections; a Bring Your Own Bank section; Add-on Services; Visit Us with address and contact on the left, an embedded Google Map in the middle, and store hours on the right (Monday to Saturday 10:00 AM to 8:00 PM, each day on its own line, Sunday Closed, with an Open Now indicator); Follow Us cards for Facebook, Instagram, and Google Business Profile; footer.\n\nInventory: Motors listings with separate Cars and Trucks and Motorcycles inventories; vehicle detail pages matching the draft (photo gallery, price with the dealer fees note, the same 4 spec boxes, description, contact options); working search and filters; enter our current vehicles from the data and photos we provide, and show us how to add and edit listings ourselves afterward.\n\nVehicle Sourcing page: an in-depth step-by-step explanation of how sourcing works (the request, auction and network search, inspection, written pricing agreed before purchase, transport and paperwork) plus a request form (vehicle wanted, must-haves, budget, max mileage, timeline, trade-in) that emails submissions to the dealership.\n\nConsignment page: an in-depth explanation of how consignment works (evaluation, agreed selling price and flat percentage fee confirmed in writing up front, preparation and professional photos, listing and marketing, buyer inquiries and paperwork, payment to the seller after the sale), what we handle versus what we need from the seller, how pricing and fees work, what happens while the vehicle is with us, and a FAQ, plus a submission form (contact information, vehicle details, VIN, title status, asking price) that emails submissions to the dealership.\n\nAlso: Services, About Us, and Contact pages matching the draft, with one header, navigation, and footer across the whole site.\n\nDESIGN AND TECHNICAL REQUIREMENTS\n- Charcoal and brass gold color scheme and Barlow fonts exactly as in the draft; plain button navigation with no menu icons.\n- Fully responsive, mobile first. Most of our customers reach us from Facebook Marketplace and CARFAX on their phones.\n- Build pages mainly with native Elementor so we can edit text and photos ourselves later without breaking the layout.\n- All forms must work and email submissions to the dealership.\n- Backups configured (UpdraftPlus to Google Drive) and basic security hardening in place. Our previous website was lost in an attack, so backups and security are hard requirements.\n- Keep plugins minimal and reputable, and keep mobile page speed reasonable.\n- The site stays on its current temporary domain during the build. Do not change DNS. Do not install any paid subscriptions on our behalf.\n\nDELIVERABLES\nThe finished website on our WordPress install matching the draft, all initial vehicle listings entered, a short recorded walkthrough or written guide showing us how to add and edit listings and page text, and a list of every plugin installed and what it is for.\n\nREQUIREMENTS FOR THE FREELANCER\nYou must have built at least one live website with the Motors theme by StyleMixThemes. Link to it in your proposal. This is a hard requirement. Strong Elementor skills and enough custom CSS ability to close the gap between theme defaults and our draft. Clear English communication and a short progress update every day you work on the project.\n\nIn your proposal include: your fixed price for the full scope, your timeline in days, a link to your Motors theme work, and one sentence on how you would handle any part of the draft the theme cannot reproduce exactly. Proposals without a Motors theme example will not be considered. We answer messages quickly and are ready to start as soon as we find the right developer.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 2,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-design",
+      "wordpress",
+      "web-programming",
+      "css",
+      "html",
+      "php",
+      "elementor",
+      "wordpress-theme",
+      "website-redesign",
+      "javascript"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! I have extensive experience building sites with the Motors theme by StyleMixThemes (you can see a live example here: https://www.snopud.com/) and have strong Elementor and custom CSS skills to bridge any gaps between theme defaults and your exact draft. \n\nAs a dedicated WordPress developer, I completely understand the importance of your security requirements. Having dealt with hacked site recovery and security hardening extensively, I will ensure your Hostinger install is fully protected, configured with automated UpdraftPlus backups to Google Drive, and kept lightweight for fast mobile speeds. \n\nMy fixed price for the full scope is $[Insert Price], and I can complete the entire build within [Insert Number] days. For any custom layout elements the Motors theme cannot native-reproduce, I will use custom CSS and Elementor wrappers to match your Charcoal and brass gold design seamlessly. \n\nAre you ready to share the design draft and vehicle data so we can get started right away?",
+    "publishedDateTime": "2026-12-12T20:09:04+0000",
+    "addedAt": "2026-12-12T20:12:30.721Z",
+    "url": "https://www.upwork.com/jobs/~022131843769887853304",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022131843769887853304/apply/"
+  },
+  {
     "id": "2131790230169565786",
     "ciphertext": "~022131790230169565786",
     "title": "Website Developer for SEO Optimization",

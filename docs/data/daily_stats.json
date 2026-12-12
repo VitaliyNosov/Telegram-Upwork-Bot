@@ -1,12 +1,19 @@
 {
   "date": "2026-12-12",
   "lastDigestSentDate": "2026-12-12",
-  "totalScanned": 19,
-  "matchedFilters": 1,
+  "totalScanned": 20,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
+    {
+      "title": "WordPress Developer to Recreate Car Dealership Website Using Motors Theme (Finished Design Provided)",
+      "budget": "Fixed-price",
+      "score": 150,
+      "url": "https://www.upwork.com/jobs/~022131843769887853304",
+      "addedAt": "2026-12-12T20:12:29.550Z"
+    },
     {
       "title": "Website Developer for SEO Optimization",
       "budget": "Fixed-price",
