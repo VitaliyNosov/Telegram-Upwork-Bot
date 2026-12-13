@@ -1,5 +1,39 @@
 [
   {
+    "id": "2132083280963968309",
+    "ciphertext": "~022132083280963968309",
+    "title": "Build Bilingual Course Booking Website",
+    "description": "I run a banking & financial services training business delivering courses in multiple locations. I need a responsive, English/Arabic (RTL) website that lets individuals and teams book course seats online and pay in different currencies.\n\nCore features:\nCourse catalogue with filters (location: location, topic, date, price)\nCourse detail pages with outline, trainer bio, venue info\nMulti-seat booking: one buyer books multiple seats in a single transaction (attendee names/emails per seat), with real-time capacity limits\nPayment: Visa/Mastercard, Apple Pay, Google Pay; ideally Tabby/Tamara BNPL. Gateway suggestions: Nomod or Ziina\nCustomer accounts (booking history, PDF invoices) + admin dashboard (manage courses, sessions, capacity, bookings, refunds)\nAutomated emails: confirmation, invoice, reminders, calendar file\nHotel referral links only (external links to partner hotels — no hotel booking integration)\nOut of scope: hotel APIs, LMS, native app, government system integration.\n\nDeliverables: staging + production site, admin training (recorded), full source code handover",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United Kingdom",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 2,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "ui-design",
+      "landing-pages",
+      "website",
+      "mockup",
+      "website-customization",
+      "wordpress",
+      "web-design",
+      "web-programming",
+      "woocommerce"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! I can build your bilingual English/Arabic (RTL) financial training platform with seamless multi-seat booking and regional payment gateway integration. \n\nBuilding a course booking system with multi-seat ticketing, real-time capacity management, and right-to-left language support requires a clean, robust WordPress and WooCommerce architecture. I specialize in complex custom WooCommerce setups, advanced filtering, multi-currency transactions, and multilingual configurations using WPML. I'll ensure your clients can easily book for teams, checkout via Visa/Apple Pay/Google Pay or regional BNPL options, and automatically generate attendee invoices and calendar invites. \n\nYou can review a sample of my complex WordPress builds here: https://www.thelifeyoucansave.org/\n\nDo you already have merchant accounts set up with Nomod or Ziina, or would you like recommendations on integrating them? Let's discuss your timeline in chat.",
+    "publishedDateTime": "2026-12-13T12:00:46+0000",
+    "addedAt": "2026-12-13T12:04:18.884Z",
+    "url": "https://www.upwork.com/jobs/~022132083280963968309",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022132083280963968309/apply/"
+  },
+  {
     "id": "2132007548386166044",
     "ciphertext": "~022132007548386166044",
     "title": "Digital Product Store Setup Expert",
