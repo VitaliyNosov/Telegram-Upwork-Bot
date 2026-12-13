@@ -1,5 +1,34 @@
 [
   {
+    "id": "2132007548386166044",
+    "ciphertext": "~022132007548386166044",
+    "title": "Digital Product Store Setup Expert",
+    "description": "I’m looking for an expert with strong experience in digital products to help launch my store as soon as possible. The ideal freelancer should be able to set up the store efficiently, support consistent daily sales and profit, and be comfortable working on a commission-based profit model. I need someone who can start immediately, manage the store consistently, and help drive steady revenue growth.",
+    "isHourly": true,
+    "hourlyBudgetMin": 3,
+    "hourlyBudgetMax": 45,
+    "budgetDisplay": "$3 - $45/hr",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 4.88,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 47,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "graphic-design",
+      "web-programming"
+    ],
+    "score": 4598,
+    "coverLetter": "Hi! \n\nLaunching a digital product store quickly and setting it up for seamless daily transactions is right in my wheelhouse. With extensive experience in WordPress and WooCommerce development, I can build a high-performing, secure store tailored specifically for digital downloads—ensuring smooth checkouts, automated delivery, and zero friction for your buyers.\n\nWhile I focus primarily on the technical development, architecture, and optimization side of things rather than direct commission-based sales models, I can build you a lightning-fast, conversion-optimized platform that is ready to drive revenue from day one. You can see an example of my recent work at https://www.thelifeyoucansave.org/.\n\nAre you set on using WooCommerce for this, or do you have a specific stack in mind for the digital products? Let’s connect and get your store launched immediately.",
+    "publishedDateTime": "2026-12-13T07:00:01+0000",
+    "addedAt": "2026-12-13T07:02:33.478Z",
+    "url": "https://www.upwork.com/jobs/~022132007548386166044",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022132007548386166044/apply/"
+  },
+  {
     "id": "2131874705314396762",
     "ciphertext": "~022131874705314396762",
     "title": "Website Functionality and Graphics Update",

@@ -1,12 +1,19 @@
 {
   "date": "2026-12-13",
   "lastDigestSentDate": "2026-12-12",
-  "totalScanned": 9,
-  "matchedFilters": 1,
+  "totalScanned": 10,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
+    {
+      "title": "Digital Product Store Setup Expert",
+      "budget": "$3-$45/hr",
+      "score": 4598,
+      "url": "https://www.upwork.com/jobs/~022132007548386166044",
+      "addedAt": "2026-12-13T07:02:32.271Z"
+    },
     {
       "title": "Website Functionality and Graphics Update",
       "budget": "Fixed-price",
