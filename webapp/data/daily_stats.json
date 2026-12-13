@@ -1,47 +1,8 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "lastDigestSentDate": "2026-12-13",
-  "totalScanned": 24,
-  "matchedFilters": 5,
-  "byKeyword": {
-    "wordpress developer": 4,
-    "woocommerce": 1
-  },
-  "topJobs": [
-    {
-      "title": "Google Shopping & Performance Max Expert – WooCommerce E-commerce Sales",
-      "budget": "$18-$51/hr",
-      "score": 5250,
-      "url": "https://www.upwork.com/jobs/~022132126671343160056",
-      "addedAt": "2026-12-13T14:54:18.393Z"
-    },
-    {
-      "title": "Digital Product Store Setup Expert",
-      "budget": "$3-$45/hr",
-      "score": 4598,
-      "url": "https://www.upwork.com/jobs/~022132007548386166044",
-      "addedAt": "2026-12-13T07:02:32.271Z"
-    },
-    {
-      "title": "WordPress (Astra/Gutenberg) Designer-Developer: Ongoing Support for a B2B Cybersecurity Site",
-      "budget": "$20-$30/hr",
-      "score": 3099,
-      "url": "https://www.upwork.com/jobs/~022132231072088520337",
-      "addedAt": "2026-12-13T21:50:18.106Z"
-    },
-    {
-      "title": "Build Bilingual Course Booking Website",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022132083280963968309",
-      "addedAt": "2026-12-13T12:04:17.860Z"
-    },
-    {
-      "title": "Website Functionality and Graphics Update",
-      "budget": "Fixed-price",
-      "score": 99,
-      "url": "https://www.upwork.com/jobs/~022131874705314396762",
-      "addedAt": "2026-12-12T22:14:27.453Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
