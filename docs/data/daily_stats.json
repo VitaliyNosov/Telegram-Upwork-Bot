@@ -1,10 +1,10 @@
 {
   "date": "2026-12-13",
   "lastDigestSentDate": "2026-12-13",
-  "totalScanned": 23,
-  "matchedFilters": 4,
+  "totalScanned": 24,
+  "matchedFilters": 5,
   "byKeyword": {
-    "wordpress developer": 3,
+    "wordpress developer": 4,
     "woocommerce": 1
   },
   "topJobs": [
@@ -21,6 +21,13 @@
       "score": 4598,
       "url": "https://www.upwork.com/jobs/~022132007548386166044",
       "addedAt": "2026-12-13T07:02:32.271Z"
+    },
+    {
+      "title": "WordPress (Astra/Gutenberg) Designer-Developer: Ongoing Support for a B2B Cybersecurity Site",
+      "budget": "$20-$30/hr",
+      "score": 3099,
+      "url": "https://www.upwork.com/jobs/~022132231072088520337",
+      "addedAt": "2026-12-13T21:50:18.106Z"
     },
     {
       "title": "Build Bilingual Course Booking Website",
