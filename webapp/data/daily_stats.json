@@ -1,8 +1,18 @@
 {
   "date": "2026-12-14",
   "lastDigestSentDate": "2026-12-13",
-  "totalScanned": 4,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 5,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "WordPress Website Design",
+      "budget": "Fixed-price",
+      "score": 97,
+      "url": "https://www.upwork.com/jobs/~022132293535624480028",
+      "addedAt": "2026-12-14T01:58:18.702Z"
+    }
+  ]
 }

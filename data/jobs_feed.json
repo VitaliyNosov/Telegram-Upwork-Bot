@@ -1,5 +1,34 @@
 [
   {
+    "id": "2132293535624480028",
+    "ciphertext": "~022132293535624480028",
+    "title": "WordPress Website Design",
+    "description": "We need a freelancer to design and build a modern, responsive website for our business. The project includes creating a clean layout, organizing key pages, and ensuring the site works well on desktop and mobile. You should be able to translate our brand into a polished online presence and deliver a functional website that is easy to navigate and visually appealing. Please share relevant examples of similar projects and your approach to designing a user-friendly website.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Australia",
+      "totalFeedback": 4.87,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 10,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "web-design",
+      "web-programming"
+    ],
+    "score": 97,
+    "coverLetter": "Hi!\n\nI can help you design and build a modern, responsive WordPress website that translates your brand into a polished, user-friendly online presence. \n\nMy approach focuses on creating clean layouts, seamless desktop and mobile responsiveness, and intuitive navigation so your visitors can easily find what they need. I specialize in turning design concepts into high-performing, easy-to-manage WordPress sites using clean code, custom themes (from Figma if needed), and the right page builder setup for your workflow.\n\nYou can check out a similar full WordPress build I completed here: https://www.seeintl.org/\n\nWhat is your current timeline for this project, and do you already have brand guidelines or wireframes ready to go?",
+    "publishedDateTime": "2026-12-14T01:56:11+0000",
+    "addedAt": "2026-12-14T01:58:24.596Z",
+    "url": "https://www.upwork.com/jobs/~022132293535624480028",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022132293535624480028/apply/"
+  },
+  {
     "id": "2132231072088520337",
     "ciphertext": "~022132231072088520337",
     "title": "WordPress (Astra/Gutenberg) Designer-Developer: Ongoing Support for a B2B Cybersecurity Site",
