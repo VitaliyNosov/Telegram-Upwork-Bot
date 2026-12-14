@@ -1,68 +1,8 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "lastDigestSentDate": "2026-12-14",
-  "totalScanned": 43,
-  "matchedFilters": 8,
-  "byKeyword": {
-    "wordpress developer": 7,
-    "woocommerce": 1
-  },
-  "topJobs": [
-    {
-      "title": "WordPress Malware Removal Expert",
-      "budget": "$15-$30/hr",
-      "score": 3100,
-      "url": "https://www.upwork.com/jobs/~022132511499272360543",
-      "addedAt": "2026-12-14T16:26:20.222Z"
-    },
-    {
-      "title": "WordPress Developer Needed",
-      "budget": "Fixed-price",
-      "score": 150,
-      "url": "https://www.upwork.com/jobs/~022132432533651660921",
-      "addedAt": "2026-12-14T11:10:18.740Z"
-    },
-    {
-      "title": "Design & SEO for Luxury Rebrand of a Functional Mushroom Wellness Brand",
-      "budget": "Fixed-price",
-      "score": 150,
-      "url": "https://www.upwork.com/jobs/~022132456746918616491",
-      "addedAt": "2026-12-14T12:48:19.797Z"
-    },
-    {
-      "title": "Website Designer Needed for Professional Website Redesign",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022132378099301192656",
-      "addedAt": "2026-12-14T07:34:19.225Z"
-    },
-    {
-      "title": "WordPress Website Design",
-      "budget": "Fixed-price",
-      "score": 97,
-      "url": "https://www.upwork.com/jobs/~022132293535624480028",
-      "addedAt": "2026-12-14T01:58:18.702Z"
-    },
-    {
-      "title": "Web Designer for Home Service Website",
-      "budget": "Fixed-price",
-      "score": 97,
-      "url": "https://www.upwork.com/jobs/~022132494959944910709",
-      "addedAt": "2026-12-14T15:20:19.284Z"
-    },
-    {
-      "title": "WordPress & Laravel Developer | Security Hardening + Ongoing Support",
-      "budget": "Fixed-price",
-      "score": 95,
-      "url": "https://www.upwork.com/jobs/~022132335145067702091",
-      "addedAt": "2026-12-14T04:44:21.374Z"
-    },
-    {
-      "title": "Redesign website to wordpress",
-      "budget": "Fixed-price",
-      "score": 0,
-      "url": "https://www.upwork.com/jobs/~022132503964356429685",
-      "addedAt": "2026-12-14T15:56:18.320Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
