@@ -1,5 +1,34 @@
 [
   {
+    "id": "2132456746918616491",
+    "ciphertext": "~022132456746918616491",
+    "title": "Design & SEO for Luxury Rebrand of a Functional Mushroom Wellness Brand",
+    "description": "Hi all! I’m the owner of an established e-commerce brand Sayan Chaga https://sayanchaga.com/.\nWe're now looking for a freelancer or a small team that will conduct a full rebrand of our site to reflect the quality of our products and business and differentiate us from basic shops. We don’t want generic and we do not want AI slop.\nWe need a rebrand with custom graphics and illustrations, not stock imagery or a template that will make us look like every other supplement store out there\nWhat’s specifically important for this project is your experience with SEO/AEO/GEO.\nThe new structure should not break what is already working and it should be set up from the start to perform in Google and AI search (ChatGPT, Perplexity, Gemini, Google AI Overviews).\nWhat we need\nWebsites we like:\nhttps://www.rugiet.com\nhttps://biologica.com/\nhttps://idlehourmatcha.com/\nBrand and visual identity\nRefreshed luxury visual direction: typography, color palette, art direction\nCustom illustrations and graphics that tell the Siberian chaga story (forest, harvesting, product benefits)\nGuidelines our team can follow for future content and social media\nWebsite redesign\nRedesign of the homepage, shop and category pages, product pages, About Chaga section, FAQ and About Us\nClear paths from content to products and a smooth checkout experience\nFully responsive, fast and accessible\nSEO, AEO and GEO structure\nSite architecture, URL structure and internal linking planned before design starts\nStructured data (Organization, Product, FAQPage, Article, BreadcrumbList and others where they fit)\nContent structured so answer engines can understand, trust and cite it: clear answers, FAQs, author and trust signals\nTechnical health: Core Web Vitals, crawlability, AI crawler access, GSC and GA4 checked and working\nBlog\nWe want our content to show up in searches related to chaga and the products we sell\nPlease advise on how the Blog should be set up technically to strengthen the whole domain: structure (subfolder or subdomain), categories and topic clusters, links between articles and products, templates and schema\nA blog post template our team can use going forward\nTo apply, please answer the following\nShow 2 or 3 branding and graphic design projects, including custom illustration work if you have it.\nShow 2 or 3 website redesign projects and explain your personal role in each.\nShare SEO/AEO projects with before/after results. Include the metrics and the timeframe. For AI search, show an example of a site you worked on being cited, with the prompt, platform and date.\nHow are you going to measure results after launch? Which metrics and tools would you report on?\nHow will you make sure the redesign does not break what already works (rankings, URLs, store functionality)?\nHow do you measure or check whether AI assistants cite a site?\nWhat platform do you suggest and why? We're open to staying on WooCommerce or moving if there's a strong reason.\nYour estimated price, split by branding, design, development, SEO/AEO setup and Blog, plus a rough timeline.\nPlease start your proposal with the word \"Siberia\" so we know you've read the full post. Generic or copy-paste proposals will be declined.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.99,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 26,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-design",
+      "seo",
+      "wordpress",
+      "uiux"
+    ],
+    "score": 150,
+    "coverLetter": "Siberia! Hi! I run a team specializing in high-end WordPress and WooCommerce builds that elevate established e-commerce brands far beyond generic templates—just like your vision for Sayan Chaga, as seen in projects like https://www.thelifeyoucansave.org/. \n\nTo answer your technical platform question: I recommend staying on WooCommerce (or evaluating Headless WordPress) because it gives you absolute ownership, seamless custom taxonomy management for your upcoming blog topic clusters, and robust integration for advanced schema markup vital for AEO/GEO without restrictive SaaS limitations. We ensure zero disruption during migrations by mapping 301 redirects meticulously, preserving link equity, and staging every update. \n\nRegarding your specific questions on AI search citation tracking, Core Web Vitals, and the itemized estimate for branding, design, development, and SEO setup—let's connect in chat so I can share those metrics and our exact workflow.",
+    "publishedDateTime": "2026-12-14T12:44:54+0000",
+    "addedAt": "2026-12-14T12:48:23.590Z",
+    "url": "https://www.upwork.com/jobs/~022132456746918616491",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022132456746918616491/apply/"
+  },
+  {
     "id": "2132432533651660921",
     "ciphertext": "~022132432533651660921",
     "title": "WordPress Developer Needed",
