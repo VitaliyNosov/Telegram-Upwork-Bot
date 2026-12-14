@@ -1,5 +1,34 @@
 [
   {
+    "id": "2132511499272360543",
+    "ciphertext": "~022132511499272360543",
+    "title": "WordPress Malware Removal Expert",
+    "description": "Need a freelancer to remove malware from my WordPress site and ensure it is fully cleaned and secure. The work includes identifying the source of the infection, removing malicious files, restoring affected areas, and verifying the site is safe. Please share your experience with WordPress security issues and similar cleanup projects. I’m looking for someone reliable, detail-oriented, and able to complete the work efficiently.",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$15 - $30/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 16,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "virus-removal",
+      "cpanel"
+    ],
+    "score": 3100,
+    "coverLetter": "Hi! I can help you thoroughly clean up your malware-infected WordPress site, locate the root vulnerability, and secure it against future attacks. \n\nAs a WordPress security and troubleshooting specialist, I routinely handle cPanel-level cleanups, inspect modified core/plugin/theme files, patch exploited entry points, and implement robust hardening measures. For instance, I recently secured and restored a high-traffic nonprofit site like https://www.thelifeyoucansave.org/ after a technical breakdown, ensuring all malicious injections were completely eradicated and the database was optimized.\n\nI'm ready to dive into your cPanel right away to diagnose the infection and get your site safely back online. \n\nWhat is the current state of the site? Is it still accessible via the admin dashboard, or are you seeing a specific error or warning page?",
+    "publishedDateTime": "2026-12-14T16:22:18+0000",
+    "addedAt": "2026-12-14T16:26:25.955Z",
+    "url": "https://www.upwork.com/jobs/~022132511499272360543",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022132511499272360543/apply/"
+  },
+  {
     "id": "2132503964356429685",
     "ciphertext": "~022132503964356429685",
     "title": "Redesign website to wordpress",

@@ -1,13 +1,20 @@
 {
   "date": "2026-12-14",
   "lastDigestSentDate": "2026-12-13",
-  "totalScanned": 29,
-  "matchedFilters": 7,
+  "totalScanned": 30,
+  "matchedFilters": 8,
   "byKeyword": {
-    "wordpress developer": 6,
+    "wordpress developer": 7,
     "woocommerce": 1
   },
   "topJobs": [
+    {
+      "title": "WordPress Malware Removal Expert",
+      "budget": "$15-$30/hr",
+      "score": 3100,
+      "url": "https://www.upwork.com/jobs/~022132511499272360543",
+      "addedAt": "2026-12-14T16:26:20.222Z"
+    },
     {
       "title": "WordPress Developer Needed",
       "budget": "Fixed-price",
