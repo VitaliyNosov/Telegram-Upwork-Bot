@@ -1,12 +1,19 @@
 {
   "date": "2026-12-14",
   "lastDigestSentDate": "2026-12-13",
-  "totalScanned": 13,
-  "matchedFilters": 2,
+  "totalScanned": 14,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
+    {
+      "title": "Website Designer Needed for Professional Website Redesign",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022132378099301192656",
+      "addedAt": "2026-12-14T07:34:19.225Z"
+    },
     {
       "title": "WordPress Website Design",
       "budget": "Fixed-price",
