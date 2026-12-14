@@ -1,5 +1,33 @@
 [
   {
+    "id": "2132503964356429685",
+    "ciphertext": "~022132503964356429685",
+    "title": "Redesign website to wordpress",
+    "description": "update our current website to a wordpress site and do all the other needed items",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 6,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming",
+      "graphic-design"
+    ],
+    "score": 0,
+    "coverLetter": "Hi! \n\nI can help you seamlessly redesign and rebuild your current website into a fast, secure, and fully customized WordPress site. \n\nI specialize in translating designs into clean, high-performing WordPress websites using Gutenberg and Advanced Custom Fields (ACF), ensuring your new site is easy to manage, mobile-responsive, and optimized for speed. For instance, I recently redesigned and migrated complex platforms like https://www.thelifeyoucansave.org/ and https://www.seeintl.org/ to ensure they were robust, secure, and user-friendly.\n\nBeyond the core redesign, I can handle any additional items you need, from setting up custom post types to integrating necessary plugins and ensuring your SEO and security are locked down. \n\nCould you share a link to your current site and any design files or references you already have in place? Let's discuss the details!",
+    "publishedDateTime": "2026-12-14T15:53:20+0000",
+    "addedAt": "2026-12-14T15:56:19.529Z",
+    "url": "https://www.upwork.com/jobs/~022132503964356429685",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022132503964356429685/apply/"
+  },
+  {
     "id": "2132494959944910709",
     "ciphertext": "~022132494959944910709",
     "title": "Web Designer for Home Service Website",

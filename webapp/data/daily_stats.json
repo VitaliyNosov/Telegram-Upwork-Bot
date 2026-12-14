@@ -1,10 +1,10 @@
 {
   "date": "2026-12-14",
   "lastDigestSentDate": "2026-12-13",
-  "totalScanned": 27,
-  "matchedFilters": 6,
+  "totalScanned": 28,
+  "matchedFilters": 7,
   "byKeyword": {
-    "wordpress developer": 5,
+    "wordpress developer": 6,
     "woocommerce": 1
   },
   "topJobs": [
@@ -49,6 +49,13 @@
       "score": 95,
       "url": "https://www.upwork.com/jobs/~022132335145067702091",
       "addedAt": "2026-12-14T04:44:21.374Z"
+    },
+    {
+      "title": "Redesign website to wordpress",
+      "budget": "Fixed-price",
+      "score": 0,
+      "url": "https://www.upwork.com/jobs/~022132503964356429685",
+      "addedAt": "2026-12-14T15:56:18.320Z"
     }
   ]
 }
