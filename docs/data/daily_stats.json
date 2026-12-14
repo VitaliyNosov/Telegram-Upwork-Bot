@@ -1,8 +1,18 @@
 {
   "date": "2026-12-15",
   "lastDigestSentDate": "2026-12-14",
-  "totalScanned": 1,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 2,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "WordPress and Elementor Trainer",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022132611569202834980",
+      "addedAt": "2026-12-14T23:04:19.649Z"
+    }
+  ]
 }
