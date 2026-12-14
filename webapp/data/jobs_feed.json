@@ -1,5 +1,34 @@
 [
   {
+    "id": "2132335145067702091",
+    "ciphertext": "~022132335145067702091",
+    "title": "WordPress & Laravel Developer | Security Hardening + Ongoing Support",
+    "description": "WordPress & Laravel Developer | Security Hardening + Ongoing Support\n\nWe are an established California-based experiential entertainment company looking for a reliable, security-conscious developer to help protect and maintain two existing web properties.\n\nBoth are fully functioning. We are looking for targeted security improvements, not redesigns or rebuilds.\n\nPROJECT 1: WordPress Website Security\n\nOur primary business website is built on WordPress using Kadence.\n\nWe would like to:\n\nConduct a security and vulnerability audit.\n\nCheck for existing malware or signs of compromise.\n\nReview plugins, themes and software updates.\n\nStrengthen login security and administrator access.\n\nImplement appropriate firewall, brute-force and bot protection.\n\nReview hosting security and automated backups.\n\nEstablish a sensible ongoing security and maintenance protocol.\n\nPROJECT 2: Custom Laravel Application Security\n\nWe have a proprietary application that generates AI fashion illustrations at live events.\n\nExisting stack: Laravel/PHP, MySQL, GitHub, Laravel Forge, DigitalOcean and fal.ai.\n\nWe would like to:\n\nDisable public account registration.\n\nEstablish administrator-controlled user access.\n\nAudit existing accounts and permissions.\n\nPrevent unauthorized image generation and API credit abuse.\n\nImplement appropriate usage limits and safeguards.\n\nReview guest image storage and gallery privacy.\n\nReview application dependencies, server security and backups.\n\nIdentify and address other significant vulnerabilities.\n\nTechnical documentation is available.\n\nIMPORTANT WORKING REQUIREMENTS\n\nPerform an initial audit before making changes.\n\nProvide prioritized recommendations for our approval.\n\nEnsure reliable backups and a rollback plan before implementation.\n\nTest changes thoroughly without disrupting existing functionality.\n\nDocument changes and provide a simple owner-friendly maintenance guide.\n\nAvoid unnecessary subscriptions, plugins or infrastructure changes.\n\nIDEAL CANDIDATE\n\nStrong experience with both WordPress and Laravel/PHP.\n\nDemonstrated web application security experience.\n\nFamiliarity with GitHub, Laravel Forge and DigitalOcean.\n\nClear communication with non-technical business owners.\n\nAvailable for occasional future maintenance, troubleshooting and development.\n\nWe would love to establish an ongoing working relationship with the right person, without requiring a monthly retainer.\n\nPlease include examples of relevant security work, your experience with both platforms, and your proposed approach to this project.\n\nInitial project budget: $700, flexible depending on scope and experience.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.74,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 68,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "laravel-framework",
+      "php",
+      "website-security"
+    ],
+    "score": 95,
+    "coverLetter": "Hi! \n\nSecuring both your Kadence WordPress site and your Laravel/DigitalOcean/Forge AI application is right in my wheelhouse. I specialize in full-stack PHP development, WordPress security hardening, malware recovery, and protecting custom Laravel applications from API abuse and unauthorized access. \n\nMy approach strictly follows your requirements: I will begin with a comprehensive security audit and provide prioritized recommendations before touching a single line of code, ensuring reliable backups and zero downtime. For your Laravel app, I'll secure the authentication layer, restrict public registration, and implement proper usage safeguards for your fal.ai integration. \n\nYou can review my clean code standards and previous work on large-scale sites like https://www.cchpca.org/. \n\nLet’s chat about your technical documentation and get this audit scheduled. When would you like to kick off?",
+    "publishedDateTime": "2026-12-14T04:41:34+0000",
+    "addedAt": "2026-12-14T04:44:25.502Z",
+    "url": "https://www.upwork.com/jobs/~022132335145067702091",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022132335145067702091/apply/"
+  },
+  {
     "id": "2132293535624480028",
     "ciphertext": "~022132293535624480028",
     "title": "WordPress Website Design",
