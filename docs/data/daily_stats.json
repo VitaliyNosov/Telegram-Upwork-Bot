@@ -1,54 +1,8 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "lastDigestSentDate": "2026-12-15",
-  "totalScanned": 45,
-  "matchedFilters": 6,
-  "byKeyword": {
-    "wordpress developer": 5,
-    "woocommerce": 1
-  },
-  "topJobs": [
-    {
-      "title": "Senior Web Designer, Destination & Tourism Websites (WordPress), for State Tourism RFP",
-      "budget": "$24-$52/hr",
-      "score": 5300,
-      "url": "https://www.upwork.com/jobs/~022132822193282877483",
-      "addedAt": "2026-12-15T13:00:24.575Z"
-    },
-    {
-      "title": "Build a Compliant RUO Peptide Storefront (Wholesale & Volume Pricing)",
-      "budget": "$20-$50/hr",
-      "score": 5147,
-      "url": "https://www.upwork.com/jobs/~022132832546128700563",
-      "addedAt": "2026-12-15T13:42:19.231Z"
-    },
-    {
-      "title": "Web Developer for WordPress",
-      "budget": "$20-$30/hr",
-      "score": 3100,
-      "url": "https://www.upwork.com/jobs/~022132759967165847008",
-      "addedAt": "2026-12-15T08:52:21.793Z"
-    },
-    {
-      "title": "WordPress Developer for Custom Gutenberg Blocks (React, PHP, Tailwind) Website",
-      "budget": "Fixed-price",
-      "score": 150,
-      "url": "https://www.upwork.com/jobs/~022132807550354775099",
-      "addedAt": "2026-12-15T12:04:18.085Z"
-    },
-    {
-      "title": "WordPress and Elementor Trainer",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022132611569202834980",
-      "addedAt": "2026-12-14T23:04:19.649Z"
-    },
-    {
-      "title": "Industrial Product Distribution Website Completion",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022132858301923908667",
-      "addedAt": "2026-12-15T15:24:18.969Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
