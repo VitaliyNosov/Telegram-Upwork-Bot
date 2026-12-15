@@ -1,5 +1,37 @@
 [
   {
+    "id": "2132759967165847008",
+    "ciphertext": "~022132759967165847008",
+    "title": "Web Developer for WordPress",
+    "description": "We need a web developer to support quick website updates and one-pager projects. The work includes making fast changes, improving site performance, and helping with simple page builds. You should be comfortable working independently, communicating clearly, and delivering reliable results on short timelines. This is a part-time role for someone who can handle ongoing website maintenance and small development tasks efficiently. We need someone who can turnaround quick projects and be very responsive!!!",
+    "isHourly": true,
+    "hourlyBudgetMin": 20,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$20 - $30/hr",
+    "client": {
+      "country": "Canada",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 23,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "web-programming",
+      "html5",
+      "web-design",
+      "wordpress-website",
+      "website"
+    ],
+    "score": 3100,
+    "coverLetter": "Hi!\n\nI can help you with quick WordPress updates, performance tweaks, and fast-turnaround one-pager builds. I specialize in clean code, rapid bug resolution, and ongoing maintenance, making it easy to delegate tasks and get reliable results on short timelines. \n\nWhether it's implementing fast layout changes or optimizing site speed to meet Core Web Vitals, I work independently and keep communication clear and responsive. For instance, I recently developed and optimized sites like https://www.seeintl.org/, ensuring high performance and a smooth user experience. \n\nAre you looking to get started on a specific task right away, or do you have a backlog of updates we can tackle first? Let's chat!",
+    "publishedDateTime": "2026-12-15T08:49:38+0000",
+    "addedAt": "2026-12-15T08:52:22.939Z",
+    "url": "https://www.upwork.com/jobs/~022132759967165847008",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022132759967165847008/apply/"
+  },
+  {
     "id": "2132611569202834980",
     "ciphertext": "~022132611569202834980",
     "title": "WordPress and Elementor Trainer",

@@ -1,12 +1,19 @@
 {
   "date": "2026-12-15",
   "lastDigestSentDate": "2026-12-14",
-  "totalScanned": 10,
-  "matchedFilters": 1,
+  "totalScanned": 11,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
+    {
+      "title": "Web Developer for WordPress",
+      "budget": "$20-$30/hr",
+      "score": 3100,
+      "url": "https://www.upwork.com/jobs/~022132759967165847008",
+      "addedAt": "2026-12-15T08:52:21.793Z"
+    },
     {
       "title": "WordPress and Elementor Trainer",
       "budget": "Fixed-price",
