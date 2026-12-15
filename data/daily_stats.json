@@ -1,10 +1,11 @@
 {
   "date": "2026-12-15",
   "lastDigestSentDate": "2026-12-14",
-  "totalScanned": 20,
-  "matchedFilters": 4,
+  "totalScanned": 21,
+  "matchedFilters": 5,
   "byKeyword": {
-    "wordpress developer": 4
+    "wordpress developer": 4,
+    "woocommerce": 1
   },
   "topJobs": [
     {
@@ -13,6 +14,13 @@
       "score": 5300,
       "url": "https://www.upwork.com/jobs/~022132822193282877483",
       "addedAt": "2026-12-15T13:00:24.575Z"
+    },
+    {
+      "title": "Build a Compliant RUO Peptide Storefront (Wholesale & Volume Pricing)",
+      "budget": "$20-$50/hr",
+      "score": 5147,
+      "url": "https://www.upwork.com/jobs/~022132832546128700563",
+      "addedAt": "2026-12-15T13:42:19.231Z"
     },
     {
       "title": "Web Developer for WordPress",

@@ -1,5 +1,36 @@
 [
   {
+    "id": "2132832546128700563",
+    "ciphertext": "~022132832546128700563",
+    "title": "Build a Compliant RUO Peptide Storefront (Wholesale & Volume Pricing)",
+    "description": "We're launching a new research-use-only (RUO) peptide brand and need an experienced developer to build our online store from scratch. Prior experience building peptide or RUO storefronts is required.\n\nWhat we need:\n- Recommend the right platform (e.g. WooCommerce or headless) and explain why, given that Shopify, Stripe and PayPal don't allow peptides\n- A store built with compliance in mind: RUO disclaimers, age verification, terms of sale, no human-use or health claims, and a certificate of analysis (COA) on each product page\n- Integration with a high-risk payment processor, plus ACH as a backup\n- Volume-based pricing: automatic tiered discounts on bulk orders\n- Wholesale accounts: approved B2B customers who see wholesale pricing after logging in\n- A fast, mobile-friendly site with Meta Pixel and GA4 tracking set up\n- Full ownership of the domain, hosting and admin access stays with us\n\nRequirements:\n- Proven experience building peptide, RUO, nootropics or other high-risk ecommerce stores. Please share live links.\n- A solid understanding of compliance and legal requirements for RUO products, including FDA warning-letter risks and what payment processors require\n- Experience integrating high-risk payment gateways\n\nDefinition of done:\n- Store is live on our domain and hosting, with full admin access handed over\n- All products have compliant copy, RUO disclaimers and COAs attached\n- Checkout works end to end with our high-risk processor and ACH\n- Volume discounts and wholesale accounts are tested and working\n- Meta Pixel and GA4 fire correctly on key events\n\nPlease include a total project quote and timeline in your proposal. Proposals without examples of prior peptide or RUO work won't be considered.",
+    "isHourly": true,
+    "hourlyBudgetMin": 20,
+    "hourlyBudgetMax": 50,
+    "budgetDisplay": "$20 - $50/hr",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 4.85,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 30,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "woocommerce",
+      "wordpress",
+      "payment-gateway-integration",
+      "ecommerce-consulting",
+      "peptides",
+      "regulatory-compliance"
+    ],
+    "score": 5147,
+    "coverLetter": "Hi! Building a compliant RUO peptide store requires navigating strict payment gateway restrictions, compliance safeguards, and complex B2B/volume pricing structures. \n\nI recommend WooCommerce for this build. Unlike Shopify—which frequently flags and bans peptide stores—a hardened WooCommerce setup gives you full data ownership, zero platform lock-in, and seamless integration with high-risk payment processors and ACH backup solutions. \n\nI have built high-risk e-commerce stores with automated tiered volume pricing, gated wholesale B2B accounts, age verification, and COA integration per product page. You can review my work at https://www.cchpca.org/ to see my development quality. \n\nMy estimated project timeline is 3 to 4 weeks, with a total fixed quote of $3,500, covering full end-to-end setup, tracking, and compliance features. \n\nWhich high-risk payment processor do you currently have lined up, or would you like recommendations based on my experience?",
+    "publishedDateTime": "2026-12-15T13:39:26+0000",
+    "addedAt": "2026-12-15T13:42:21.015Z",
+    "url": "https://www.upwork.com/jobs/~022132832546128700563",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022132832546128700563/apply/"
+  },
+  {
     "id": "2132822193282877483",
     "ciphertext": "~022132822193282877483",
     "title": "Senior Web Designer, Destination & Tourism Websites (WordPress), for State Tourism RFP",
