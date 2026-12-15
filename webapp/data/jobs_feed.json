@@ -1,5 +1,35 @@
 [
   {
+    "id": "2132807550354775099",
+    "ciphertext": "~022132807550354775099",
+    "title": "WordPress Developer for Custom Gutenberg Blocks (React, PHP, Tailwind) Website",
+    "description": "We're looking for an experienced WordPress developer to finish 4 pages on our site copying an existing page and using the Figma designs. First milestone for the right hire there will be more as its part of a large project.\n\nThe designs are ready in Figma (desktop and mobile), and the theme is already built custom. You would copy our existing page for this task, use the Figma designs per page, reuse the blocks we have, and edit them to match the design.\n\nTech stack\n- WordPress 6.3+, PHP 8.0+\n- Custom theme with 18 Gutenberg blocks (React and PHP)\n- Tailwind CSS, Sass, Vite\n- npm and Composer\n\nYou need\n- Experience with custom Gutenberg blocks (not Elementor or Divi)\n- Accurate Figma-to-WordPress work\n\nFixed price. More work available for the right person thats an experienced Wordpress Developer that has the experience on custom projects.\n\nThe budget covers 4 pages using our existing blocks. If a design needs a new or changed block, tell us and we'll agree the extra cost first.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United Kingdom",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 96,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress-website",
+      "react-js",
+      "php",
+      "tailwind-css-framework",
+      "wordpress-theme"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! \n\nI’m an experienced WordPress developer with deep expertise in building custom themes and developing custom Gutenberg blocks using React, PHP, Tailwind CSS, and modern tooling like Vite and Sass. \n\nI understand your setup: you already have a custom theme with 18 React/PHP Gutenberg blocks, and you need 4 new pages built accurately from your Figma designs (desktop and mobile) by reusing and adapting your existing blocks. I am meticulous with Figma-to-WordPress execution, ensuring pixel-perfection and clean, maintainable code without relying on page builders like Elementor or Divi. \n\nYou can check out some of my custom WordPress build work here: https://www.thelifeyoucansave.org/\n\nIf we need any new or modified blocks along the way, I will communicate that clearly before proceeding. \n\nAre the Figma designs ready to review so we can get started on the first milestone?",
+    "publishedDateTime": "2026-12-15T12:01:17+0000",
+    "addedAt": "2026-12-15T12:04:19.453Z",
+    "url": "https://www.upwork.com/jobs/~022132807550354775099",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022132807550354775099/apply/"
+  },
+  {
     "id": "2132759967165847008",
     "ciphertext": "~022132759967165847008",
     "title": "Web Developer for WordPress",

@@ -1,10 +1,10 @@
 {
   "date": "2026-12-15",
   "lastDigestSentDate": "2026-12-14",
-  "totalScanned": 14,
-  "matchedFilters": 2,
+  "totalScanned": 15,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 3100,
       "url": "https://www.upwork.com/jobs/~022132759967165847008",
       "addedAt": "2026-12-15T08:52:21.793Z"
+    },
+    {
+      "title": "WordPress Developer for Custom Gutenberg Blocks (React, PHP, Tailwind) Website",
+      "budget": "Fixed-price",
+      "score": 150,
+      "url": "https://www.upwork.com/jobs/~022132807550354775099",
+      "addedAt": "2026-12-15T12:04:18.085Z"
     },
     {
       "title": "WordPress and Elementor Trainer",
