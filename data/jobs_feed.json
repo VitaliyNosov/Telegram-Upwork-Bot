@@ -1,5 +1,34 @@
 [
   {
+    "id": "2133238776182474795",
+    "ciphertext": "~022133238776182474795",
+    "title": "Canva or Figma to Elementor Pro conversion",
+    "description": "Convert existing canva (or figma) into elementor pro template (header, footer and sectioned out home page). \n\nUsing AI simply does not work.  UIChemy is sloppy and misses things.  Using Angi from within Elementor also doesn't work and misses things.\n\nwe're looking for PIXEL PERFECT (or at least perfectly scaled) elementor pro version of our canva design.  This is for home page only, but if approved, then we would have you do the other 5 pages (for additional budget, to be discussed).\n\nI've added yellow boxes to prevent client from being contacted and to protect their privacy. DO NOT CONTACT THE CLIENT. only contact me through upwork. thank you.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.96,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 107,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "graphic-design",
+      "elementor",
+      "figma",
+      "web-design"
+    ],
+    "score": 99,
+    "coverLetter": "Hi! I understand exactly why you’re frustrated with AI-generated conversions and automated tools—they lack the precision required for a high-quality, responsive layout. I specialize in pixel-perfect Elementor Pro builds that translate design files into clean, functional code without the bloat of auto-generated tools.\n\nI have extensive experience converting Figma designs into custom Elementor templates, ensuring that headers, footers, and complex sections scale perfectly across all devices. You can see an example of my clean, professional front-end development work here: https://www.thelifeyoucansave.org/. \n\nI focus on building sites that are easy for you to manage while maintaining the exact visual integrity of your design. If you're ready for a hand-coded, high-fidelity implementation that actually works, I’d love to handle this homepage for you. Are you available for a quick chat to go over the design file?",
+    "publishedDateTime": "2026-12-16T16:32:15+0000",
+    "addedAt": "2026-12-16T16:34:31.108Z",
+    "url": "https://www.upwork.com/jobs/~022133238776182474795",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022133238776182474795/apply/"
+  },
+  {
     "id": "2133208570705813308",
     "ciphertext": "~022133208570705813308",
     "title": "Professional WordPress Build for Physician-Led Wellness Clinic",
