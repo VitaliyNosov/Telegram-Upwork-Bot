@@ -1,10 +1,11 @@
 {
   "date": "2026-12-17",
   "lastDigestSentDate": "2026-12-16",
-  "totalScanned": 2,
-  "matchedFilters": 1,
+  "totalScanned": 3,
+  "matchedFilters": 2,
   "byKeyword": {
-    "woocommerce": 1
+    "woocommerce": 1,
+    "wordpress developer": 1
   },
   "topJobs": [
     {
@@ -13,6 +14,13 @@
       "score": 147,
       "url": "https://www.upwork.com/jobs/~022133328118055481425",
       "addedAt": "2026-12-16T22:30:26.280Z"
+    },
+    {
+      "title": "Web Developer for Website Updates",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022133341641687907821",
+      "addedAt": "2026-12-16T23:24:26.517Z"
     }
   ]
 }
