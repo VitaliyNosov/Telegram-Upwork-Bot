@@ -1,53 +1,8 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "lastDigestSentDate": "2026-12-16",
-  "totalScanned": 36,
-  "matchedFilters": 6,
-  "byKeyword": {
-    "wordpress developer": 6
-  },
-  "topJobs": [
-    {
-      "title": "Urgent - Tablepress tables not showing on mobile view",
-      "budget": "$18-$40/hr",
-      "score": 4099,
-      "url": "https://www.upwork.com/jobs/~022133189438606577843",
-      "addedAt": "2026-12-16T13:18:20.492Z"
-    },
-    {
-      "title": "Searching for collaborative Wordpress developer",
-      "budget": "$15-$35/hr",
-      "score": 3650,
-      "url": "https://www.upwork.com/jobs/~022133271565946248251",
-      "addedAt": "2026-12-16T18:46:19.995Z"
-    },
-    {
-      "title": "Web Designer for Website Aesthetics",
-      "budget": "$15-$30/hr",
-      "score": 3097,
-      "url": "https://www.upwork.com/jobs/~022133178708358636691",
-      "addedAt": "2026-12-16T12:36:21.527Z"
-    },
-    {
-      "title": "Professional WordPress Build for Physician-Led Wellness Clinic",
-      "budget": "Fixed-price",
-      "score": 150,
-      "url": "https://www.upwork.com/jobs/~022133208570705813308",
-      "addedAt": "2026-12-16T14:34:33.103Z"
-    },
-    {
-      "title": "Canva or Figma to Elementor Pro conversion",
-      "budget": "Fixed-price",
-      "score": 99,
-      "url": "https://www.upwork.com/jobs/~022133238776182474795",
-      "addedAt": "2026-12-16T16:34:17.951Z"
-    },
-    {
-      "title": "Portuguese Language Website/Landing Page Developer",
-      "budget": "Fixed-price",
-      "score": 99,
-      "url": "https://www.upwork.com/jobs/~022133239777795579708",
-      "addedAt": "2026-12-16T16:38:18.287Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
