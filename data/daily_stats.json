@@ -1,10 +1,10 @@
 {
   "date": "2026-12-16",
   "lastDigestSentDate": "2026-12-15",
-  "totalScanned": 24,
-  "matchedFilters": 4,
+  "totalScanned": 25,
+  "matchedFilters": 5,
   "byKeyword": {
-    "wordpress developer": 4
+    "wordpress developer": 5
   },
   "topJobs": [
     {
@@ -34,6 +34,13 @@
       "score": 99,
       "url": "https://www.upwork.com/jobs/~022133238776182474795",
       "addedAt": "2026-12-16T16:34:17.951Z"
+    },
+    {
+      "title": "Portuguese Language Website/Landing Page Developer",
+      "budget": "Fixed-price",
+      "score": 99,
+      "url": "https://www.upwork.com/jobs/~022133239777795579708",
+      "addedAt": "2026-12-16T16:38:18.287Z"
     }
   ]
 }

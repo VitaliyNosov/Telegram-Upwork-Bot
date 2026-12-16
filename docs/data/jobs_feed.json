@@ -1,5 +1,29 @@
 [
   {
+    "id": "2133239777795579708",
+    "ciphertext": "~022133239777795579708",
+    "title": "Portuguese Language Website/Landing Page Developer",
+    "description": "We need a website developer who can build a simple site in the Portuguese language that merges the content in two of our existing sites.  Once completed, the site can be ported to host on our host in Brazil. I'm not looking for an elaborate website, so I have a price in mind.  Extensive use of AI as a developer is okay with me.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.97,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 273,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [],
+    "score": 99,
+    "coverLetter": "Hi! \n\nI can help you build your Portuguese landing page by consolidating your two existing sites into a clean, simple setup, and prepare it for a seamless migration to your Brazilian host. \n\nWhile my core stack is WordPress and PHP, I regularly build and migrate streamlined, content-focused sites across various hosting environments. Since you mentioned merging existing content, I can quickly pull and restructure the text, ensure a smooth Portuguese localization, and optimize the structure so it's lightweight and easy to manage. \n\nFor a sense of my work on multi-page content sites and clean builds, you can take a look at https://www.thelifeyoucansave.org/. \n\nWhat is your target budget for this project, and when are you looking to have it completed?\n\nBest,\nDeveloper",
+    "publishedDateTime": "2026-12-16T16:36:15+0000",
+    "addedAt": "2026-12-16T16:38:19.289Z",
+    "url": "https://www.upwork.com/jobs/~022133239777795579708",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022133239777795579708/apply/"
+  },
+  {
     "id": "2133238776182474795",
     "ciphertext": "~022133238776182474795",
     "title": "Canva or Figma to Elementor Pro conversion",
