@@ -1,12 +1,19 @@
 {
   "date": "2026-12-16",
   "lastDigestSentDate": "2026-12-15",
-  "totalScanned": 16,
-  "matchedFilters": 1,
+  "totalScanned": 17,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
+    {
+      "title": "Urgent - Tablepress tables not showing on mobile view",
+      "budget": "$18-$40/hr",
+      "score": 4099,
+      "url": "https://www.upwork.com/jobs/~022133189438606577843",
+      "addedAt": "2026-12-16T13:18:20.492Z"
+    },
     {
       "title": "Web Designer for Website Aesthetics",
       "budget": "$15-$30/hr",
