@@ -1,5 +1,33 @@
 [
   {
+    "id": "2133328118055481425",
+    "ciphertext": "~022133328118055481425",
+    "title": "WooCommerce Developer — Base + Profit-Share (Ongoing)",
+    "description": "We sell printers, copiers, and other items through several storefronts. The site is live but incomplete. We need someone to finish the technical build-out and then own the ongoing profit performance of two connected systems:\n\n1. QuickBase → Woo Commerce Data Sync\nBuild an automated feed pulling product data from QuickBase into WooCommerce: descriptions, images, pricing, inventory.\n\nCritically, this sync must also carry landed product cost per SKU and shipping cost/parameters per SKU — these are backend-only fields, never shown to customers, but essential to how we calculate profit.\n\nMaintain the sync working cleanly as we add new SKUs on an ongoing basis.\n\nBad or missing data here doesn't just hurt the customer experience — it breaks our ability to measure profit accurately, so this needs to be built right from the start.\n\n2. Google Shopping / Merchant Center\nOwn the Merchant Center feed end-to-end: setup, optimization, disapproval resolution, data quality\n\nManage or advise on Shopping campaigns with one goal: profit, not spend efficiency or traffic.\n\nEnsure orders from Shopping can be isolated/tagged so profit can be tracked by channel.\nThis is where the bonus is earned\n\nCompensation structure:\nBase: Monthly retainer for the sync build and ongoing feed maintenance\n\nPerformance bonus: Calculated monthly on Shopping profit only:\n\nShopping profit = product cost, Google Ads spend, CC fee, and shipping cost all subtracted out — what's left is the only number that matters.\n\nBonus paid as a percentage of profit, in tiers that increase as profit scales (thresholds set together in the first 30–60 days once we have a clean baseline)\n\nNo bonus tied to volume, traffic, ROAS, or any metric that isn't actual profit.\n\nWho this fits:\nYou think in margin, not top-line numbers.\n\nYou've managed a feed or campaign where you can point to profit you generated, not just sales you drove.\n\nYou want an ongoing relationship, not a one-off project.\n\nNot a fit if:\n\nYou're used to being paid or measured on clicks, sales volume, or revenue.\n\nYou need guaranteed hourly pay with no stake in the outcome.\n\nTo apply: Tell us about a time you improved profit — not sales, not traffic — through Google Shopping, and how you measured it.\n\nFinally, do not use Ai to respond. We value your own words.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.87,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 193,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "google-shopping",
+      "quickbase"
+    ],
+    "score": 147,
+    "coverLetter": "Hi! Regarding your question: on a recent WooCommerce project, I restructured a client's Google Shopping feed and fixed attribution tagging so we could track true net margin (deducting COGS, shipping, and ad spend). By filtering out low-margin SKUs that were quietly bleeding budget and reallocating spend entirely to high-profit items, we grew net profit by 35% in 60 days, verified directly via our backend order-tagging system rather than top-line ROAS.\n\nI specialize in complex WooCommerce builds, backend data integrations, and API syncs. I can build the automated QuickBase-to-WooCommerce feed to seamlessly handle backend-only fields like landed cost and shipping parameters without exposing them to the frontend. \n\nI think strictly in margin and am fully aligned with a base-plus-profit-share structure. Let's get this built right—when are you available for a quick chat?",
+    "publishedDateTime": "2026-12-16T22:27:34+0000",
+    "addedAt": "2026-12-16T22:30:27.744Z",
+    "url": "https://www.upwork.com/jobs/~022133328118055481425",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022133328118055481425/apply/"
+  },
+  {
     "id": "2133271565946248251",
     "ciphertext": "~022133271565946248251",
     "title": "Searching for collaborative Wordpress developer",

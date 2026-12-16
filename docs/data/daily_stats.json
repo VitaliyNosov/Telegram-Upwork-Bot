@@ -1,8 +1,18 @@
 {
   "date": "2026-12-17",
   "lastDigestSentDate": "2026-12-16",
-  "totalScanned": 0,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 1,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "woocommerce": 1
+  },
+  "topJobs": [
+    {
+      "title": "WooCommerce Developer — Base + Profit-Share (Ongoing)",
+      "budget": "Fixed-price",
+      "score": 147,
+      "url": "https://www.upwork.com/jobs/~022133328118055481425",
+      "addedAt": "2026-12-16T22:30:26.280Z"
+    }
+  ]
 }
