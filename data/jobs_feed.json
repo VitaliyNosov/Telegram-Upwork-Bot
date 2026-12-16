@@ -1,5 +1,39 @@
 [
   {
+    "id": "2133208570705813308",
+    "ciphertext": "~022133208570705813308",
+    "title": "Professional WordPress Build for Physician-Led Wellness Clinic",
+    "description": "We need an experienced WordPress developer/designer to build a professional website for a single-location physician-led medical wellness clinic.\n\nWe will provide all content. The site must follow a detailed SEO & AEO structure guide, include proper schema, and transfer cleanly to our own server.\n\nProject Overview:\nBuild a fast, responsive, secure WordPress site covering regenerative pain care, medical aesthetics, hormone therapy, medical weight loss, peptide therapy, and IV/wellness services.\n\nKey requirements:\nTitle Tags and H1s reference the clinic’s single location only\nProper heading structure with natural placement of provided keywords\nFAQ sections on relevant pages\nFull JSON-LD schema (MedicalClinic, MedicalProcedure, FAQPage)\nClean, professional medical-clinic design\nStandard WordPress install that exports and migrates easily\n\nDesign Deliverables:\nSite map for required service pages\nWireframes or layout concepts for key templates\nHigh-fidelity mockups (desktop + mobile) for homepage and main pages\nDesign system notes (colors, typography, spacing)\nFinal design implemented in WordPress\nFigma files (preferred); Adobe XD or Photoshop acceptable\n\nDeliverables:\nFully functional responsive WordPress site (homepage, contact, all service pages, provider bios)\nCorrect Title Tags, H1s, and heading structure\nFAQ sections and complete JSON-LD schema\nDesign mockups and source files\nFull export package ready for migration\nAdmin credentials, documentation, and basic editing guidance\nSupport for final transfer to our hosting\nFull ownership of all code and design files\n\nRequirements:\nClear written English and good communication\nPortfolio of professional WordPress sites (medical or service businesses preferred)\nMilestone-based work with escrow\nExperience with clean client-owned hosting handoffs\nIn your proposal please include:\nRelevant portfolio links\nApproach to SEO structure and schema\nEstimated timeline\nFixed-price or hourly preference",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 2,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "website",
+      "figma",
+      "all-in-one-seo-pack",
+      "wp-rocket",
+      "elementor",
+      "css",
+      "wordpress",
+      "html",
+      "web-design"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! I have extensive experience building professional, high-performance WordPress sites for service-based businesses, including organizations like cchpca.org and seeintl.org, which require the same level of trust and precision as a medical wellness clinic.\n\nI specialize in translating Figma designs into clean, responsive WordPress builds using Elementor. For your project, I will implement a robust SEO structure—ensuring H1/Title tag alignment and proper hierarchy—and integrate full JSON-LD schema (MedicalClinic, MedicalProcedure, FAQPage) to maximize your local search visibility. I prioritize clean code and standard configurations, ensuring your site is lightweight, secure, and ready for a seamless migration to your hosting.\n\nI prefer a fixed-price arrangement for this build. Could you share the Figma link so I can review the page count and provide an accurate timeline?",
+    "publishedDateTime": "2026-12-16T14:32:21+0000",
+    "addedAt": "2026-12-16T14:34:35.967Z",
+    "url": "https://www.upwork.com/jobs/~022133208570705813308",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022133208570705813308/apply/"
+  },
+  {
     "id": "2133189438606577843",
     "ciphertext": "~022133189438606577843",
     "title": "Urgent - Tablepress tables not showing on mobile view",
