@@ -1,5 +1,39 @@
 [
   {
+    "id": "2133271565946248251",
+    "ciphertext": "~022133271565946248251",
+    "title": "Searching for collaborative Wordpress developer",
+    "description": "We are looking for a collaborative Wordpress wiz who can implement our site re-design.\n\nYou will receive sample page designs for each area of the site, and you will create the site with wordpress and appropriate plug ins if necessary. We currently use Elementor and are happy with it but need a redesign as well as additional functionality (client sign in, mass imports of products and files, etc)",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 35,
+    "budgetDisplay": "$15 - $35/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 2,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "website-redesign",
+      "website-optimization",
+      "desktop-applications",
+      "e-commerce-website",
+      "wordpress",
+      "web-programming",
+      "css",
+      "html",
+      "php"
+    ],
+    "score": 3650,
+    "coverLetter": "Hi! \n\nI’d love to help you bring your new site redesign to life. Since you are already using Elementor and looking to add advanced functionality like client sign-ins and mass data imports, I can step in as your collaborative WordPress wiz to build clean, high-performing pages that match your designs precisely. \n\nI specialize in custom WordPress and WooCommerce development, complex plugin integrations, and full site builds using Elementor. Whether it's setting up secure user portals, handling bulk product/file migrations, or ensuring the site stays fast and responsive, I have the exact technical stack (PHP, MySQL, CSS/HTML, and advanced Elementor workflows) to handle it smoothly. \n\nYou can check out some of my recent WordPress work here: https://www.thelifeyoucansave.org/\n\nLet’s chat about your sample designs and timeline—when are you looking to kick this off?",
+    "publishedDateTime": "2026-12-16T18:42:34+0000",
+    "addedAt": "2026-12-16T18:46:30.622Z",
+    "url": "https://www.upwork.com/jobs/~022133271565946248251",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022133271565946248251/apply/"
+  },
+  {
     "id": "2133239777795579708",
     "ciphertext": "~022133239777795579708",
     "title": "Portuguese Language Website/Landing Page Developer",
