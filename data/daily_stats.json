@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
   "lastDigestSentDate": "2026-12-17",
-  "totalScanned": 33,
-  "matchedFilters": 9,
+  "totalScanned": 34,
+  "matchedFilters": 10,
   "byKeyword": {
     "woocommerce": 2,
-    "wordpress developer": 7
+    "wordpress developer": 8
   },
   "topJobs": [
     {
@@ -70,6 +70,13 @@
       "score": 98,
       "url": "https://www.upwork.com/jobs/~022133666259172486415",
       "addedAt": "2026-12-17T20:54:28.903Z"
+    },
+    {
+      "title": "Website Developer Needed – Minor Website Updates & Rebranding for Mountain Resort",
+      "budget": "Fixed-price",
+      "score": 97,
+      "url": "https://www.upwork.com/jobs/~022133671306574040021",
+      "addedAt": "2026-12-17T21:12:29.388Z"
     }
   ]
 }
