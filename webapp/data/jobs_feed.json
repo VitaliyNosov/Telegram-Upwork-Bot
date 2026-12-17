@@ -1,5 +1,33 @@
 [
   {
+    "id": "2133614154915737933",
+    "ciphertext": "~022133614154915737933",
+    "title": "Redesign of contractors wordpress website",
+    "description": "Need WordPress developer to redesign a website for a general contractor",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.99,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 454,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-design",
+      "web-programming"
+    ],
+    "score": 150,
+    "coverLetter": "Hi!\n\nI can help you completely redesign your general contractor WordPress website to give it a modern, professional look that builds trust with clients and showcases your past projects effectively. \n\nWith extensive experience in custom WordPress development, theme customization, and translating designs into clean, high-performing websites, I’ll ensure your new site is fast, fully responsive, and easy for you to manage. You can see an example of my recent work with clean, impactful layouts here: https://www.seeintl.org/\n\nDo you already have a design (like Figma) ready for the redesign, or will we need to plan the layout together from scratch? Let's chat about your vision!",
+    "publishedDateTime": "2026-12-17T17:23:52+0000",
+    "addedAt": "2026-12-17T17:28:25.792Z",
+    "url": "https://www.upwork.com/jobs/~022133614154915737933",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022133614154915737933/apply/"
+  },
+  {
     "id": "2133607285124631509",
     "ciphertext": "~022133607285124631509",
     "title": "SEO Engineer with wordpress development/app experience",
