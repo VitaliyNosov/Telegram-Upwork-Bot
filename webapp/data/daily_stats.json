@@ -1,13 +1,20 @@
 {
   "date": "2026-12-17",
   "lastDigestSentDate": "2026-12-16",
-  "totalScanned": 4,
-  "matchedFilters": 2,
+  "totalScanned": 5,
+  "matchedFilters": 3,
   "byKeyword": {
     "woocommerce": 1,
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
+    {
+      "title": "WooCommerce / Elementor UX-UI Expert Needed to Improve Conversion Rate Above +5%",
+      "budget": "$20-$40/hr",
+      "score": 4149,
+      "url": "https://www.upwork.com/jobs/~022133372148760284195",
+      "addedAt": "2026-12-17T01:24:16.316Z"
+    },
     {
       "title": "WooCommerce Developer — Base + Profit-Share (Ongoing)",
       "budget": "Fixed-price",
