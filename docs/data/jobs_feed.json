@@ -1,5 +1,34 @@
 [
   {
+    "id": "2133692317053644047",
+    "ciphertext": "~022133692317053644047",
+    "title": "Web Developer for Google Console Issues",
+    "description": "I need a web developer to help resolve issues on a website I built using AI. The work involves troubleshooting problems, improving site performance, and ensuring the site functions correctly. Experience working with Google Console and similar tools is important. I’m looking for someone who can resolve the indicated issues and implement fixes.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 4.61,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 11,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "google-maps-api",
+      "google-search-console",
+      "wordpress",
+      "web-programming"
+    ],
+    "score": 92,
+    "coverLetter": "Hi!\n\nResolving Google Search Console errors and performance issues on an AI-generated WordPress site is right in my wheelhouse. I frequently help clients clean up structural, technical, and indexing errors flagged in GSC while optimizing overall site speed and stability. \n\nBeyond fixing Search Console issues, I specialize in deep WordPress troubleshooting, custom coding, and Core Web Vitals optimization to ensure your site functions cleanly under the hood. For instance, I recently optimized and resolved technical bottlenecks for sites like https://www.snopud.com/, ensuring seamless performance and rock-solid reliability.\n\nCould you share a few details about the specific errors or warnings currently showing up in your Google Search Console? I can take a quick look and let you know how we can get them sorted out.",
+    "publishedDateTime": "2026-12-17T22:34:28+0000",
+    "addedAt": "2026-12-17T22:36:31.683Z",
+    "url": "https://www.upwork.com/jobs/~022133692317053644047",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022133692317053644047/apply/"
+  },
+  {
     "id": "2133671306574040021",
     "ciphertext": "~022133671306574040021",
     "title": "Website Developer Needed – Minor Website Updates & Rebranding for Mountain Resort",

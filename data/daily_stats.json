@@ -1,8 +1,18 @@
 {
   "date": "2026-12-18",
   "lastDigestSentDate": "2026-12-17",
-  "totalScanned": 1,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 2,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Web Developer for Google Console Issues",
+      "budget": "Fixed-price",
+      "score": 92,
+      "url": "https://www.upwork.com/jobs/~022133692317053644047",
+      "addedAt": "2026-12-17T22:36:30.142Z"
+    }
+  ]
 }
