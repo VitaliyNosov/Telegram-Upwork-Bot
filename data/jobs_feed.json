@@ -1,5 +1,36 @@
 [
   {
+    "id": "2133711761533006157",
+    "ciphertext": "~022133711761533006157",
+    "title": "WordPress Web Development, Maintenance & Communications Agency Partner (Ongoing)",
+    "description": "Lamison Morningside Group LLC (LMG), a management-consulting firm, is looking for an experienced WordPress web development and communications agency (or a WordPress agency teamed with a communications/PR partner) to be our delivery partner for a client organization in the child and family wellbeing sector. LMG holds the client relationship.\n\nA short written teaming agreement will be signed before any work begins. Work and payment begin only if the client gives the go-ahead. We will not ask for free work, and we do not charge any fees. Please do not ask us to name the client in your application. Pricing will be finalized from your quote; the rate shown on this post is a placeholder only.\n\nScope (ongoing, billed hourly under an annual work plan)\nWebsite development and maintenance for two content-rich WordPress websites:\n- Ongoing WordPress maintenance, core/plugin/theme updates, security patching, malware scanning, backups and recovery, and incident response.\n- Custom WordPress development using PHP, HTML, CSS, JavaScript, databases, APIs, and third-party integrations.\n- Accessibility (WCAG 2.1 AA), technical SEO, analytics, UX/UI improvements, performance optimization, and QA.\n- Support hours 9:00 a.m. to 5:00 p.m. US Eastern Time, Monday to Friday; critical issues (outage or suspected security incident) answered within 4 hours; noncritical requests within 48 hours.\nGeneral communications and PR support:\n- Strategic counsel, messaging, content development, writing and editing, storytelling, brand support, media relations, and communications plans for campaigns, initiatives, and events.\n- At least monthly check-ins, a prioritized backlog, and a shared work plan.\n\nMust-haves (please confirm in your proposal)\n- More than 5 years supporting complex, content-rich WordPress websites.\n- 5 or more years developing and maintaining WordPress sites with PHP, HTML, CSS, JavaScript, databases, APIs, and integrations.\n- 5 or more years providing strategic communications and public relations (messaging, writing, editing, media relations, storytelling, content development).\n- Up to three comparable engagements with client references.\n- All work product is owned by the client; no portfolio use without written approval.\n\nWhat we need from applicants\n- A short summary of your agency, team roles, and years of experience in each area above.\n- Two or three comparable engagements and references (client type, years served, and a contact name to be shared later on Upwork).\n- Indicative hourly rates by role (e.g., WordPress developer, accessibility/SEO specialist, communications strategist, writer/editor, project manager), any annual rate escalation, and any after-hours or urgent rates.\n\nAcceptance criteria (definition of done for the quote stage): written confirmation of the must-haves, role-based hourly rates, and two or three references.\n\nPlease answer the screening questions in your proposal. Do not include phone numbers, email addresses, or links to outside sites, and please keep all communication on Upwork until a contract is in place.",
+    "isHourly": true,
+    "hourlyBudgetMin": 30,
+    "hourlyBudgetMax": 75,
+    "budgetDisplay": "$30 - $75/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 19,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "accessibility",
+      "public-relations",
+      "communication-strategy",
+      "content-writing"
+    ],
+    "score": 7650,
+    "coverLetter": "Hi! I confirm that I meet all the must-haves for this ongoing delivery partnership, including 5+ years of experience supporting complex WordPress sites, handling custom PHP/JS development, and ensuring WCAG 2.1 AA accessibility and security. \n\nFor large-scale, content-rich WordPress builds, you can review my work on sites like https://www.snopud.com/, which required robust maintenance, performance optimization, and custom functionality. \n\nHere are my indicative hourly rates for the annual work plan:\n- Senior WordPress Developer: $XX/hr\n- Accessibility & SEO Specialist: $XX/hr\n- Project Manager: $XX/hr\n*(Urgent 4-hour critical incident response is included within standard availability).*\n\nFor comparable engagements, I have supported long-term maintenance and custom development for complex nonprofit and public-sector organizations over the last 6+ years (references available upon request). \n\nWould you like to connect on Upwork to discuss the teaming agreement and review the client's workflow?",
+    "publishedDateTime": "2026-12-17T23:51:44+0000",
+    "addedAt": "2026-12-17T23:54:36.928Z",
+    "url": "https://www.upwork.com/jobs/~022133711761533006157",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022133711761533006157/apply/"
+  },
+  {
     "id": "2133692317053644047",
     "ciphertext": "~022133692317053644047",
     "title": "Web Developer for Google Console Issues",

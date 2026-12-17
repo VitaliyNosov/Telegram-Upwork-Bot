@@ -1,12 +1,19 @@
 {
   "date": "2026-12-18",
   "lastDigestSentDate": "2026-12-17",
-  "totalScanned": 4,
-  "matchedFilters": 1,
+  "totalScanned": 5,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
+    {
+      "title": "WordPress Web Development, Maintenance & Communications Agency Partner (Ongoing)",
+      "budget": "$30-$75/hr",
+      "score": 7650,
+      "url": "https://www.upwork.com/jobs/~022133711761533006157",
+      "addedAt": "2026-12-17T23:54:35.817Z"
+    },
     {
       "title": "Web Developer for Google Console Issues",
       "budget": "Fixed-price",
