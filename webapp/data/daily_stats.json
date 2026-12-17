@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
   "lastDigestSentDate": "2026-12-17",
-  "totalScanned": 32,
-  "matchedFilters": 8,
+  "totalScanned": 33,
+  "matchedFilters": 9,
   "byKeyword": {
     "woocommerce": 2,
-    "wordpress developer": 6
+    "wordpress developer": 7
   },
   "topJobs": [
     {
@@ -14,6 +14,13 @@
       "score": 4149,
       "url": "https://www.upwork.com/jobs/~022133372148760284195",
       "addedAt": "2026-12-17T01:24:16.316Z"
+    },
+    {
+      "title": "WordPress Elementor Developer – Site Refresh, Global Styles & Reusable Components",
+      "budget": "$20-$40/hr",
+      "score": 4100,
+      "url": "https://www.upwork.com/jobs/~022133670066828766479",
+      "addedAt": "2026-12-17T21:08:21.703Z"
     },
     {
       "title": "Redesign of contractors wordpress website",

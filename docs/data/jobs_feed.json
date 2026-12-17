@@ -1,5 +1,35 @@
 [
   {
+    "id": "2133670066828766479",
+    "ciphertext": "~022133670066828766479",
+    "title": "WordPress Elementor Developer – Site Refresh, Global Styles & Reusable Components",
+    "description": "We are looking for an experienced WordPress and Elementor developer to refresh an existing B2B website.\n\nWe have approved desktop and mobile homepage designs. We do not need design services.\n\n**Project scope**\n\n- Review the existing WordPress and Elementor setup.\n- Create a staging site for development and testing.\n- Build the new homepage, header, navigation and footer.\n- Set up global fonts, colors, buttons, spacing and responsive settings.\n- Create a library of reusable Elementor components and sections.\n- Apply the new design standards to existing interior pages, retaining existing content and adjusting layouts where necessary.\n- Preserve existing pages, blog posts, images, URLs, SEO settings, forms and tracking.\n- Test the website on desktop, tablet and mobile.\n- Deploy the updated website.\n\n**Important development requirements**\n\nOur marketing team needs to be able to create new pages and sections without manually setting fonts, font sizes, colors, padding or margins each time.\n\nFor example, when adding a new card, we should only need to change the text, image and link. All styling should come from the global settings or reusable component.\n\nWe also want to be able to update shared component styles in one place rather than editing each page individually.\n\nPlease use native Elementor functionality wherever possible. Avoid unnecessary plugins and custom code.\n\nPlease begin your proposal with the name of the Elementor feature you would use to create reusable sections with individually editable content and centrally managed styling.\n\n**Project structure**\n\nThis is a larger website refresh project with potential for ongoing development work in 2027.\n\nSelected candidates will be invited to complete a small, paid test project to demonstrate their approach to global styles and reusable Elementor components.\n\nFollowing the test, we will select a developer to complete the full website refresh. The selected developer will be asked to provide a fixed-price quote and implementation timeline.\n\n**Timeline**\n\nOur target launch date is January 1, 2027. You must be available to start immediately. Please confirm your availability over the holiday period.\n\n**Required experience**\n\n- WordPress and Elementor\n- Global styles and reusable components\n- Existing website updates and migrations\n- CSS and responsive development\n- Strong written and spoken English\n\nPlease share examples of Elementor websites you have developed and explain how you would set up reusable components and global styles on our existing website.",
+    "isHourly": true,
+    "hourlyBudgetMin": 20,
+    "hourlyBudgetMax": 40,
+    "budgetDisplay": "$20 - $40/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.98,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 21,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "website-migration",
+      "wordpress-website",
+      "elementor",
+      "css",
+      "responsive-design"
+    ],
+    "score": 4100,
+    "coverLetter": "Global Widgets.\n\nHi! I can help you refresh your B2B website using native Elementor functionality—setting up robust global styles and reusable Global Widgets so your marketing team can easily update shared component styles in one place and spin up new pages without manual styling. \n\nAs an experienced WordPress developer, I specialize in clean Elementor builds, staging environment workflows, and seamless migrations that preserve all SEO settings, URLs, and tracking. I focus entirely on native features to keep sites lightweight and maintainable, avoiding unnecessary bloat. You can view examples of my recent work at https://www.thelifeyoucansave.org/.\n\nI am fully available to start immediately over the holiday period and look forward to completing the paid test project to demonstrate my approach. \n\nAre you ready to set up the staging environment and share the homepage designs so we can get started?",
+    "publishedDateTime": "2026-12-17T21:06:02+0000",
+    "addedAt": "2026-12-17T21:08:27.454Z",
+    "url": "https://www.upwork.com/jobs/~022133670066828766479",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022133670066828766479/apply/"
+  },
+  {
     "id": "2133666259172486415",
     "ciphertext": "~022133666259172486415",
     "title": "E-commerce Website Developer with AI Visualisation and Installation Booking System",
