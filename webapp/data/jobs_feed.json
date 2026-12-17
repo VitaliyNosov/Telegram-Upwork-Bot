@@ -1,5 +1,37 @@
 [
   {
+    "id": "2133666259172486415",
+    "ciphertext": "~022133666259172486415",
+    "title": "E-commerce Website Developer with AI Visualisation and Installation Booking System",
+    "description": "I am looking for an experienced website developer to design and build a professional e-commerce website for a new Irish business offering products alongside a professional home installation service.\nWebsite requirements\nWebsite design – Modern, professional, user-friendly design with clear branding.\nProduct catalogue – Product categories, filtering, variations, specifications and pricing.\nAI visualisation tool – Customers can upload a photograph of their room and realistically visualise selected products in their own home before purchasing.\nE-commerce functionality – Shopping cart, secure payments and guest checkout.\nInstallation booking system – Customers can select products, add installation, view availability and book appointments.\nCustomer management – Automated order confirmations, booking confirmations and appointment reminders.\nAdministration dashboard – Easy management of products, stock, pricing, orders and installation bookings.\nSEO and marketing – Google Analytics, Google Ads and Meta advertising integration.\nMobile optimisation – Fast-loading, responsive website across all devices.\nOngoing support – Website maintenance, security, updates and training.\nFreelancer requirements\nPrevious experience developing e-commerce websites.\nDemonstrable experience with AI product visualisation tools.\nExperience integrating appointment booking systems.\nAbility to recommend the most suitable platform and technology.\nStrong communication skills.\nBudget\n€1,000–€3,000, depending on experience, functionality and proposed solution.\nPlease provide examples of previous work, estimated development costs, delivery timescale and any ongoing monthly costs, particularly relating to the AI visualisation tool.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Ireland",
+      "totalFeedback": 4.89,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 6,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "design-enhancement",
+      "e-commerce-website",
+      "stripe",
+      "paypal",
+      "wordpress",
+      "web-programming",
+      "web-design"
+    ],
+    "score": 98,
+    "coverLetter": "Hi! \n\nBuilding an Irish e-commerce platform that combines product sales, a home installation booking calendar, and an AI room-visualisation tool is a fantastic project. \n\nWith extensive experience building custom WooCommerce stores and integrating complex workflows—like Stripe/PayPal checkouts, automated booking systems, and API integrations—I can build a high-performing, mobile-optimised site tailored to your exact needs. While AI visualisation tools typically rely on specialized API integrations (such as Roomvo or custom WebGL/AI endpoints), I can help you select the most cost-effective solution to keep monthly overhead low. \n\nFor a scope like this, my estimated development cost is around €2,200–€2,800, with a delivery timeline of 4–5 weeks. You can view some of my recent e-commerce and complex site builds here: https://www.seeintl.org/\n\nWould you be open to a quick chat to discuss the specific product variations and booking requirements you have in mind?",
+    "publishedDateTime": "2026-12-17T20:50:56+0000",
+    "addedAt": "2026-12-17T20:54:35.936Z",
+    "url": "https://www.upwork.com/jobs/~022133666259172486415",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022133666259172486415/apply/"
+  },
+  {
     "id": "2133658088506493987",
     "ciphertext": "~022133658088506493987",
     "title": "WordPress + WooCommerce Redesign: New PHP 8-Compatible Theme (Elementor)",

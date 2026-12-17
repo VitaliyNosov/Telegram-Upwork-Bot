@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
   "lastDigestSentDate": "2026-12-17",
-  "totalScanned": 31,
-  "matchedFilters": 7,
+  "totalScanned": 32,
+  "matchedFilters": 8,
   "byKeyword": {
     "woocommerce": 2,
-    "wordpress developer": 5
+    "wordpress developer": 6
   },
   "topJobs": [
     {
@@ -56,6 +56,13 @@
       "score": 98,
       "url": "https://www.upwork.com/jobs/~022133607285124631509",
       "addedAt": "2026-12-17T17:00:28.594Z"
+    },
+    {
+      "title": "E-commerce Website Developer with AI Visualisation and Installation Booking System",
+      "budget": "Fixed-price",
+      "score": 98,
+      "url": "https://www.upwork.com/jobs/~022133666259172486415",
+      "addedAt": "2026-12-17T20:54:28.903Z"
     }
   ]
 }
