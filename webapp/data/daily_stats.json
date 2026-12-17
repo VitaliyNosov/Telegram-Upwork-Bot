@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
   "lastDigestSentDate": "2026-12-16",
-  "totalScanned": 26,
-  "matchedFilters": 3,
+  "totalScanned": 27,
+  "matchedFilters": 4,
   "byKeyword": {
     "woocommerce": 1,
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
     {
@@ -28,6 +28,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022133341641687907821",
       "addedAt": "2026-12-16T23:24:26.517Z"
+    },
+    {
+      "title": "SEO Engineer with wordpress development/app experience",
+      "budget": "Fixed-price",
+      "score": 98,
+      "url": "https://www.upwork.com/jobs/~022133607285124631509",
+      "addedAt": "2026-12-17T17:00:28.594Z"
     }
   ]
 }
