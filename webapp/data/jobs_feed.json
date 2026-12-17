@@ -1,5 +1,42 @@
 [
   {
+    "id": "2133616875253926869",
+    "ciphertext": "~022133616875253926869",
+    "title": "E-Commerce & Merchandise Manager",
+    "description": "We’re seeking an experienced, creative, and highly motivated E-Commerce & Merchandise Manager to oversee our online merchandise store, event merchandise operations, and website management as we expand our national entertainment and touring portfolio. This role will help grow our merchandise business, improve customer experience, and support event-based sales initiatives. The ideal candidate is organized, proactive, and comfortable managing multiple priorities in a fast-paced environment.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 5,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "seo",
+      "internet-marketing",
+      "web-programming",
+      "social-media-marketing",
+      "shopify",
+      "inventory-management",
+      "customer-service",
+      "product-management",
+      "graphic-design",
+      "email-communication",
+      "facebook",
+      "woocommerce"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! Managing a high-growth merchandise portfolio requires a technical foundation that ensures your site never buckles under traffic spikes or inventory updates. I specialize in both WooCommerce and Shopify, providing the exact technical backend support you need to scale your store and streamline event-based sales.\n\nBeyond just managing the storefront, I have deep experience in site performance and WooCommerce checkout optimization, ensuring your customers have a frictionless buying experience. You can see how I’ve handled complex, high-traffic builds for organizations like https://www.daysforgirls.org/, where reliable uptime and clean navigation were critical to their mission. \n\nI’m comfortable handling the technical heavy lifting—from payment integrations to site speed—so you can focus on the creative side of your merchandise strategy. Are you currently using a specific platform for your inventory management that we’ll need to integrate with the store?",
+    "publishedDateTime": "2026-12-17T17:35:00+0000",
+    "addedAt": "2026-12-17T17:38:29.854Z",
+    "url": "https://www.upwork.com/jobs/~022133616875253926869",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022133616875253926869/apply/"
+  },
+  {
     "id": "2133614154915737933",
     "ciphertext": "~022133614154915737933",
     "title": "Redesign of contractors wordpress website",
