@@ -1,5 +1,33 @@
 [
   {
+    "id": "2133658088506493987",
+    "ciphertext": "~022133658088506493987",
+    "title": "WordPress + WooCommerce Redesign: New PHP 8-Compatible Theme (Elementor)",
+    "description": "We need an experienced WordPress/WooCommerce developer to redesign our online store, www.PerfectSleepPad.com, and move it to a modern, PHP 8-compatible theme. Our current theme is old and does not support newer PHP versions.\n\nScope of work:\n1. Website Audit & Backup: Review the existing theme, plugins, custom functionality and hosting environment. Create a complete website and database backup.\n2. Modern Website Redesign: Redesign all existing website pages with a clean, premium and modern look, improving layouts, typography, navigation and user experience.\n3. New Theme Installation: Install and configure a lightweight, PHP 8-compatible WordPress theme with Elementor compatibility.\n4. Full Page Rebuilding: Rebuild all existing pages, headers, footers, menus and sections with a consistent, professional design while retaining the existing website content and branding.\n5. WooCommerce Functionality: Ensure all existing products, variations, shopping cart, checkout, payment gateways, shipping and USD/CAD currency functionality continue working correctly.\n6. PHP 8 Compatibility: Test the website on PHP 8.3 or the latest suitable supported version and resolve theme, plugin and custom-code compatibility issues.\n7. Performance & SEO: Optimize loading speed, mobile responsiveness and preserve existing URLs, SEO metadata and important search engine settings.\n8. Final Testing & Launch: Test all pages and functionality on staging before moving the approved website to the live server.\n\nThe live website must not be disrupted, and no content or SEO rankings should be lost.\n\nPlease include in your proposal:\n- Examples of previous work (links to WordPress/WooCommerce redesigns or theme migrations you have done)\n- Your total cost for the full scope\n- Your estimated timeline\n- The theme you would recommend and how you would approach the upgrade",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Canada",
+      "totalFeedback": 4.83,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 26,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "woocommerce",
+      "elementor"
+    ],
+    "score": 147,
+    "coverLetter": "Hi! I can help you safely redesign PerfectSleepPad.com, migrate it to a modern PHP 8-compatible theme using Elementor, and ensure zero downtime or SEO loss. \n\nFor a store like yours, I typically recommend a lightweight, high-performance base like Hello Elementor combined with robust WooCommerce practices. My approach starts with a full staging clone to audit plugins, rewrite outdated PHP/custom code, and carefully rebuild your layouts, checkout flows, variations, and USD/CAD currencies without disrupting live sales. \n\nHere is a relevant WooCommerce redesign from my portfolio: https://www.thelifeyoucansave.org/\n\nTo give you an accurate fixed cost and timeline, I'd love to review your current plugin stack and custom functionality first. \n\nEstimated Timeline: 2-3 weeks\nTotal Cost: Let's discuss your exact catalog size in chat so I can provide a precise quote.\n\nAre you available this week for a quick chat about the current plugin setup?",
+    "publishedDateTime": "2026-12-17T20:18:28+0000",
+    "addedAt": "2026-12-17T20:20:25.214Z",
+    "url": "https://www.upwork.com/jobs/~022133658088506493987",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022133658088506493987/apply/"
+  },
+  {
     "id": "2133616875253926869",
     "ciphertext": "~022133616875253926869",
     "title": "E-Commerce & Merchandise Manager",

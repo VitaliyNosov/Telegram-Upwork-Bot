@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
   "lastDigestSentDate": "2026-12-17",
-  "totalScanned": 30,
-  "matchedFilters": 6,
+  "totalScanned": 31,
+  "matchedFilters": 7,
   "byKeyword": {
     "woocommerce": 2,
-    "wordpress developer": 4
+    "wordpress developer": 5
   },
   "topJobs": [
     {
@@ -28,6 +28,13 @@
       "score": 147,
       "url": "https://www.upwork.com/jobs/~022133328118055481425",
       "addedAt": "2026-12-16T22:30:26.280Z"
+    },
+    {
+      "title": "WordPress + WooCommerce Redesign: New PHP 8-Compatible Theme (Elementor)",
+      "budget": "Fixed-price",
+      "score": 147,
+      "url": "https://www.upwork.com/jobs/~022133658088506493987",
+      "addedAt": "2026-12-17T20:20:23.482Z"
     },
     {
       "title": "Web Developer for Website Updates",
