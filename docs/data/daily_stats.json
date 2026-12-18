@@ -1,10 +1,10 @@
 {
   "date": "2026-12-18",
   "lastDigestSentDate": "2026-12-17",
-  "totalScanned": 26,
-  "matchedFilters": 4,
+  "totalScanned": 27,
+  "matchedFilters": 5,
   "byKeyword": {
-    "wordpress developer": 3,
+    "wordpress developer": 4,
     "woocommerce": 1
   },
   "topJobs": [
@@ -21,6 +21,13 @@
       "score": 3250,
       "url": "https://www.upwork.com/jobs/~022133816012993163597",
       "addedAt": "2026-12-18T09:48:26.484Z"
+    },
+    {
+      "title": "WordPress Website Designer – Premium Boutique Advisory Firm",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022133996290243894912",
+      "addedAt": "2026-12-18T18:46:23.957Z"
     },
     {
       "title": "Web Developer for Google Console Issues",
