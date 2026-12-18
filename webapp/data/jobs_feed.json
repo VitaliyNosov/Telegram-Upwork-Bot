@@ -1,5 +1,39 @@
 [
   {
+    "id": "2134059556820091947",
+    "ciphertext": "~022134059556820091947",
+    "title": "Experienced WordPress Developer",
+    "description": "We are an established residential real estate group in Southern California seeking an experienced WordPress developer to implement a comprehensive technical SEO and Generative Engine Optimization (GEO) corrective strategy on our existing website.\n\nWe have already hired a GEO consultant who completed a detailed website audit and provided two comprehensive action plans covering technical SEO and on-page optimization. These include implementation instructions, recommended code snippets, page copy, metadata, structured data and acceptance criteria. The detailed documents will be shared with qualified candidates.\n\nOur existing website environment includes:\n- WordPress\n- Elementor\n- Astra\n- Rank Math\n- LiteSpeed Cache\n- Hostinger hosting and CDN\n- Gravity Forms\n- Custom MLS property listing integration\nSeveral complex recommendations related to our custom MLS integration have already been completed by our original website developer. The remaining work primarily involves website performance, technical SEO, structured data and on-page content implementation.\n\nThe technical scope includes:\n- Improving Core Web Vitals and mobile page performance.\n- Optimizing CSS, JavaScript, fonts, video and third-party script loading.\n- Diagnosing and resolving caching issues.\n- Implementing and refining JSON-LD schema and structured data without conflicting with existing Rank Math functionality.\n- Correcting WordPress author identity and business entity relationships.\n- Updating the llms.txt file.\n- Addressing internal linking, redirects and other technical SEO issues.\n- Testing plugin compatibility and preserving existing website functionality.\nThe on-page scope includes:\n- Updating approximately 12–15 existing website pages, including the homepage, About page, team pages, city-specific real estate pages, testimonials and contact page.\n- Implementing approved content, headings, SEO titles, meta descriptions and FAQs.\n- Updating global Elementor templates, navigation and footer content.\n- Improving internal linking, external citations and image alt text.\n- Correcting existing layout and template inconsistencies.\nMost of the recommended content and implementation guidance will be provided.\n\nWe are looking for a hands-on developer, not an SEO consultant, general content editor or someone who works exclusively with Elementor page builders. The ideal candidate must be comfortable with both advanced WordPress development and routine on-page content implementation.\n\nRequired experience includes advanced WordPress development, Elementor, Rank Math, technical SEO, Core Web Vitals optimization, PHP, JavaScript, CSS, HTML and custom JSON-LD schema implementation. Experience with LiteSpeed Cache, Hostinger, Gravity Forms and custom WordPress integrations is highly desirable. Previous experience with real estate websites and MLS/IDX integrations is a plus.\n\nWe anticipate approaching the project in phases, initially focusing on the highest-priority technical and on-page improvements. We welcome your professional assessment of the recommendations, particularly opportunities to simplify implementation or eliminate work that may provide minimal benefit.\n\nAll changes must be appropriately backed up and tested, preferably in a staging environment, to ensure there is no disruption to our existing website design, MLS integration, property search functionality, lead generation forms, analytics or advertising conversion tracking.\n\nThis is not a website redesign, rebuild, additional comprehensive SEO audit or ongoing SEO management engagement.\n\nWhen applying, please address the following:\n1. Describe your experience with Elementor, Rank Math and LiteSpeed Cache, particularly when used together on an existing WordPress website.\n2. Provide two examples of relevant technical SEO or WordPress performance optimization projects you have completed, including measurable improvements where available.\n3. Describe your experience implementing custom structured data and resolving conflicts with existing SEO plugins.\n4. Explain how you approach performance optimization without disrupting lead generation forms, analytics or custom integrations.\n5. Confirm whether you personally handle both advanced WordPress development and on-page Elementor implementation.\n6. Provide your hourly rate and current availability.\nQualified candidates will receive both corrective strategy documents and be asked to provide a recommended initial scope of work, estimated hours and anticipated completion timeline.\n\nOur preference is to establish a relationship with one reliable freelancer who can work through the recommendations in phases. We value clear communication, efficiency, attention to detail, sound technical judgment and the ability to work independently with minimal oversight.\n\nThere may also be opportunities for ongoing website development and maintenance following the successful completion of this project.",
+    "isHourly": true,
+    "hourlyBudgetMin": 25,
+    "hourlyBudgetMax": 50,
+    "budgetDisplay": "$25 - $50/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.98,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 26,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "seo",
+      "wordpress",
+      "php",
+      "elementor",
+      "javascript",
+      "on-page-seo",
+      "website-optimization",
+      "wordpress-website",
+      "technical-seo"
+    ],
+    "score": 5150,
+    "coverLetter": "Hi! Here are the direct answers to your screening questions for your Southern California real estate WordPress project:\n\n1. I regularly work with Elementor, Rank Math, and LiteSpeed Cache together, optimizing script loading, database overhead, and object caching without breaking page builder layouts.\n2. For performance and technical SEO work, you can review https://www.snopud.com/ and https://www.cchpca.org/, where I improved Core Web Vitals and structured data implementation.\n3. I frequently implement custom JSON-LD schema (including entity relationships and local business markup) while disabling overlapping default settings in Rank Math to prevent validation errors.\n4. I optimize performance safely by staging changes, deferring non-critical assets incrementally, and testing Gravity Forms, tracking pixels, and MLS integrations before pushing live.\n5. Yes, I personally handle both advanced WordPress/PHP development and hands-on Elementor implementation.\n6. My hourly rate is $45/hr, and I am available to start immediately.\n\nI'd love to review your technical SEO and GEO action plans to provide a phased scope and timeline. When are you looking to kick this off?",
+    "publishedDateTime": "2026-12-18T22:53:45+0000",
+    "addedAt": "2026-12-18T22:56:29.914Z",
+    "url": "https://www.upwork.com/jobs/~022134059556820091947",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022134059556820091947/apply/"
+  },
+  {
     "id": "2133996290243894912",
     "ciphertext": "~022133996290243894912",
     "title": "WordPress Website Designer – Premium Boutique Advisory Firm",

@@ -1,8 +1,18 @@
 {
   "date": "2026-12-19",
   "lastDigestSentDate": "2026-12-18",
-  "totalScanned": 0,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 1,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Experienced WordPress Developer",
+      "budget": "$25-$50/hr",
+      "score": 5150,
+      "url": "https://www.upwork.com/jobs/~022134059556820091947",
+      "addedAt": "2026-12-18T22:56:28.391Z"
+    }
+  ]
 }
