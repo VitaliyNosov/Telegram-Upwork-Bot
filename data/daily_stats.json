@@ -1,47 +1,8 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "lastDigestSentDate": "2026-12-18",
-  "totalScanned": 33,
-  "matchedFilters": 5,
-  "byKeyword": {
-    "wordpress developer": 4,
-    "woocommerce": 1
-  },
-  "topJobs": [
-    {
-      "title": "WordPress Web Development, Maintenance & Communications Agency Partner (Ongoing)",
-      "budget": "$30-$75/hr",
-      "score": 7650,
-      "url": "https://www.upwork.com/jobs/~022133711761533006157",
-      "addedAt": "2026-12-17T23:54:35.817Z"
-    },
-    {
-      "title": "Luxury E-Commerce Web Design & Development",
-      "budget": "$14-$32/hr",
-      "score": 3250,
-      "url": "https://www.upwork.com/jobs/~022133816012993163597",
-      "addedAt": "2026-12-18T09:48:26.484Z"
-    },
-    {
-      "title": "WordPress Website Designer – Premium Boutique Advisory Firm",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022133996290243894912",
-      "addedAt": "2026-12-18T18:46:23.957Z"
-    },
-    {
-      "title": "Web Developer for Google Console Issues",
-      "budget": "Fixed-price",
-      "score": 92,
-      "url": "https://www.upwork.com/jobs/~022133692317053644047",
-      "addedAt": "2026-12-17T22:36:30.142Z"
-    },
-    {
-      "title": "WordPress Website Design Refresh",
-      "budget": "Fixed-price",
-      "score": 0,
-      "url": "https://www.upwork.com/jobs/~022133727318396472355",
-      "addedAt": "2026-12-18T00:54:32.466Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
