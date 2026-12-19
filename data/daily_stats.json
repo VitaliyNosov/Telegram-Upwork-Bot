@@ -1,10 +1,10 @@
 {
   "date": "2026-12-19",
   "lastDigestSentDate": "2026-12-18",
-  "totalScanned": 4,
-  "matchedFilters": 1,
+  "totalScanned": 5,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 5150,
       "url": "https://www.upwork.com/jobs/~022134059556820091947",
       "addedAt": "2026-12-18T22:56:28.391Z"
+    },
+    {
+      "title": "SEO Specialist & Web Designer for Architecture Firm",
+      "budget": "Fixed-price",
+      "score": 99,
+      "url": "https://www.upwork.com/jobs/~022134167613056389626",
+      "addedAt": "2026-12-19T06:06:28.228Z"
     }
   ]
 }
