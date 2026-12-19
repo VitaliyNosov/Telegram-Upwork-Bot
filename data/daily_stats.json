@@ -1,10 +1,10 @@
 {
   "date": "2026-12-19",
   "lastDigestSentDate": "2026-12-18",
-  "totalScanned": 6,
-  "matchedFilters": 2,
+  "totalScanned": 7,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 5150,
       "url": "https://www.upwork.com/jobs/~022134059556820091947",
       "addedAt": "2026-12-18T22:56:28.391Z"
+    },
+    {
+      "title": "Designer/Developer for Virtual Education Summit Website",
+      "budget": "$20-$50/hr",
+      "score": 5100,
+      "url": "https://www.upwork.com/jobs/~022134208424091825632",
+      "addedAt": "2026-12-19T08:48:29.054Z"
     },
     {
       "title": "SEO Specialist & Web Designer for Architecture Firm",
