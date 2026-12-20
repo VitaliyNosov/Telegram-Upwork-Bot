@@ -1,5 +1,33 @@
 [
   {
+    "id": "2134595184817164761",
+    "ciphertext": "~022134595184817164761",
+    "title": "CRO audit for a WooCommerce store: ranked list of changes (fixed price)",
+    "description": "We run a WooCommerce store that sells research peptides (lab use only, adults 21+). Please only apply if you are comfortable with that product category.\n\nMost of our visitors shop on phones. We want an expert to review the store and tell us what is stopping visitors from buying, and what to change first.\n\nWHAT YOU WILL GET FROM US\n- View-only access to Microsoft Clarity (heatmaps and session recordings) and Google Analytics 4\n- Our monthly orders, average order size and top products\n- A test account on our test site\n- A short NDA is required before we share access.\n\nWHAT WE WANT BACK\n- A ranked list of changes. For each one: the page, what to change, why (backed by something you saw in Clarity, GA4 or the site itself), expected impact (high / medium / low) and effort (high / medium / low)\n- Separate notes for phone and desktop\n- A walkthrough video of 15 minutes or less\n- One 30-minute call to go through the list\n\nWHAT WE DO NOT WANT\n- Generic checklists (\"add trust badges\", \"add urgency\") that are not tied to our pages and our data\n- Changes to payment or checkout code. Recommend them, and we will build them.\n\nBUDGET AND TIMELINE\nFixed price, budget roughly $800-2,500 depending on depth. About 2 weeks.\n\nTO APPLY, TELL US\n1. 2-3 past audits or case studies, ideally for WooCommerce or Shopify stores\n2. One thing you would look at first on a store where most traffic is on phones\n3. Your fixed price and timeline",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.95,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 205,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "conversion-rate-optimization",
+      "woocommerce",
+      "google-analytics"
+    ],
+    "score": 149,
+    "coverLetter": "Hi! I am completely comfortable with your product category and ready to help you turn mobile traffic into buyers. \n\n1. While my core background is in WordPress/WooCommerce development and site optimization (you can review a similar high-performance build like https://www.thelifeyoucansave.org/), I regularly audit e-commerce funnels using GA4 and heatmaps to eliminate friction. \n2. For mobile-heavy traffic, I look immediately at the above-the-fold layout and tap targets on product pages—specifically checking if the \"Add to Cart\" CTA requires excessive scrolling or if sticky mobile navigation is missing.\n3. My fixed price is $1,200, and I can deliver the audit, ranked impact/effort list, video walkthrough, and follow-up call within your 2-week timeline. \n\nAre you ready to share the NDA so we can review the Clarity and GA4 data?",
+    "publishedDateTime": "2026-12-20T10:23:52+0000",
+    "addedAt": "2026-12-20T10:26:31.651Z",
+    "url": "https://www.upwork.com/jobs/~022134595184817164761",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022134595184817164761/apply/"
+  },
+  {
     "id": "2134474948567419326",
     "ciphertext": "~022134474948567419326",
     "title": "Thrive Themes:  digital product website rebuild with Thrive Architect & Apprentice.",
