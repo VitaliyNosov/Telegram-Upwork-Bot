@@ -1,8 +1,18 @@
 {
   "date": "2026-12-20",
   "lastDigestSentDate": "2026-12-19",
-  "totalScanned": 0,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 1,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Thrive Themes:  digital product website rebuild with Thrive Architect & Apprentice.",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022134474948567419326",
+      "addedAt": "2026-12-20T02:26:29.494Z"
+    }
+  ]
 }
