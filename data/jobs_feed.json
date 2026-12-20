@@ -1,5 +1,34 @@
 [
   {
+    "id": "2134761160026433668",
+    "ciphertext": "~022134761160026433668",
+    "title": "Website Rebuild Developer Needed",
+    "description": "We need a developer to rebuild an existing website and improve its overall structure and performance. The project includes updating the site layout, improving navigation, and ensuring the final version is clean, functional, and easy to maintain. You should be comfortable working with an existing site, identifying areas for improvement, and delivering a polished rebuild that supports long-term growth. Please share relevant examples of similar website rebuild projects and your approach to improving site usability and performance.",
+    "isHourly": true,
+    "hourlyBudgetMin": 12,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$12 - $30/hr",
+    "client": {
+      "country": "New Zealand",
+      "totalFeedback": 4.95,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 4,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-programming",
+      "php",
+      "web-design",
+      "html5"
+    ],
+    "score": 3099,
+    "coverLetter": "Hi!\n\nRebuilding an existing website while improving structure, navigation, and performance is right in my wheelhouse. I specialize in clean WordPress development and site rebuilds that modernize the look and feel while making the backend easy to maintain for long-term growth. \n\nFor projects like this, my approach starts with auditing the current setup to identify bottlenecks, clunky navigation, and performance issues. From there, I build a polished, high-performing version optimized for speed (Core Web Vitals) and usability. You can see an example of my work and clean code execution on complex builds here: https://www.thelifeyoucansave.org/.\n\nAre you currently happy with your existing tech stack (e.g., WordPress), or are you open to exploring other platforms for the rebuild? Let’s chat about your goals.",
+    "publishedDateTime": "2026-12-20T21:21:38+0000",
+    "addedAt": "2026-12-20T21:24:29.551Z",
+    "url": "https://www.upwork.com/jobs/~022134761160026433668",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022134761160026433668/apply/"
+  },
+  {
     "id": "2134745415483478489",
     "ciphertext": "~022134745415483478489",
     "title": "Website Designer & Developer – Multiple Simple Business Websites",
