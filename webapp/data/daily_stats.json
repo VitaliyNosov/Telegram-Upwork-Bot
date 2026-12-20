@@ -1,10 +1,10 @@
 {
   "date": "2026-12-20",
   "lastDigestSentDate": "2026-12-20",
-  "totalScanned": 22,
-  "matchedFilters": 2,
+  "totalScanned": 23,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 1,
+    "wordpress developer": 2,
     "woocommerce": 1
   },
   "topJobs": [
@@ -21,6 +21,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022134474948567419326",
       "addedAt": "2026-12-20T02:26:29.494Z"
+    },
+    {
+      "title": "Website Designer & Developer – Multiple Simple Business Websites",
+      "budget": "Fixed-price",
+      "score": 96,
+      "url": "https://www.upwork.com/jobs/~022134745415483478489",
+      "addedAt": "2026-12-20T20:22:28.477Z"
     }
   ]
 }
