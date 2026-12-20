@@ -1,40 +1,8 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "lastDigestSentDate": "2026-12-20",
-  "totalScanned": 25,
-  "matchedFilters": 4,
-  "byKeyword": {
-    "wordpress developer": 3,
-    "woocommerce": 1
-  },
-  "topJobs": [
-    {
-      "title": "Website Rebuild Developer Needed",
-      "budget": "$12-$30/hr",
-      "score": 3099,
-      "url": "https://www.upwork.com/jobs/~022134761160026433668",
-      "addedAt": "2026-12-20T21:24:28.665Z"
-    },
-    {
-      "title": "CRO audit for a WooCommerce store: ranked list of changes (fixed price)",
-      "budget": "Fixed-price",
-      "score": 149,
-      "url": "https://www.upwork.com/jobs/~022134595184817164761",
-      "addedAt": "2026-12-20T10:26:30.202Z"
-    },
-    {
-      "title": "Thrive Themes:  digital product website rebuild with Thrive Architect & Apprentice.",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022134474948567419326",
-      "addedAt": "2026-12-20T02:26:29.494Z"
-    },
-    {
-      "title": "Website Designer & Developer – Multiple Simple Business Websites",
-      "budget": "Fixed-price",
-      "score": 96,
-      "url": "https://www.upwork.com/jobs/~022134745415483478489",
-      "addedAt": "2026-12-20T20:22:28.477Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
