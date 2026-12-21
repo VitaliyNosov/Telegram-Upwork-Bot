@@ -1,5 +1,34 @@
 [
   {
+    "id": "2135161800582226129",
+    "ciphertext": "~022135161800582226129",
+    "title": "Web Developer Needed for New Page & Updates",
+    "description": "We need a web developer to create a new page and make minor updates to an existing website. The work includes building a clean, responsive page, improving layout and navigation, and updating content where needed. You should be comfortable working with existing site structure and delivering a polished final result. Please share relevant examples of similar work and your availability for a short-term project.",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$15 - $30/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 20,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-programming",
+      "wordpress",
+      "web-design",
+      "css"
+    ],
+    "score": 3100,
+    "coverLetter": "Hi! \n\nI can help you quickly build your new page and handle the updates to your existing website while keeping the structure clean and fully responsive. \n\nWith extensive experience in WordPress, custom layouts, and CSS/web programming, I frequently help clients add new sections, improve navigation, and polish site designs without disrupting existing content. You can see an example of my recent WordPress development work here: https://www.thelifeyoucansave.org/. \n\nI have immediate availability for this short-term project and can get started right away. When would be a good time to review the site details and content for the new page?",
+    "publishedDateTime": "2026-12-21T23:53:37+0000",
+    "addedAt": "2026-12-21T23:58:33.360Z",
+    "url": "https://www.upwork.com/jobs/~022135161800582226129",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022135161800582226129/apply/"
+  },
+  {
     "id": "2135152068067871756",
     "ciphertext": "~022135152068067871756",
     "title": "WordPress Avada Theme Update",
