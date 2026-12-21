@@ -1,5 +1,35 @@
 [
   {
+    "id": "2134992358730191321",
+    "ciphertext": "~022134992358730191321",
+    "title": "Wordpress 7.1.4 page design - Evolve Plus theme by Theme4Press - Embed MS Copilot Studio Agent",
+    "description": "We are looking for assistance redesigning the existing Nanos Research website (www.nanos.co), specifically our  Library landing page (WordPress page ID 25904). Our website runs on WordPress version 7.1.4, as previously identified, and uses the Evolve Plus theme by Theme4Press. We have an approved visual design that we would like implemented using custom HTML and CSS, including a redesigned hero section, search interface, research topic buttons, feature descriptions, and subscription information. We also need to embed our existing Microsoft Copilot Studio agent into the page, providing visitors with an interactive AI-powered research experience. The redesign must be responsive across desktop and mobile devices, integrate with our existing MemberPress subscription system, and be strictly limited to this page without affecting the website's existing theme, functionality, or other pages.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Canada",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 3,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "website-customization",
+      "web-design",
+      "wordpress",
+      "html",
+      "website"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! I can help you redesign your Nanos Research Library landing page using your approved visual design, implement the custom HTML/CSS, and seamlessly embed your Microsoft Copilot Studio agent. \n\nWith extensive experience in WordPress theme customization, custom page builds, and membership systems like MemberPress, I will ensure the new layout is fully responsive across all devices. Crucially, I'll isolate all changes strictly to page ID 25904 to keep your Evolve Plus theme, existing functionality, and the rest of your site completely untouched. \n\nYou can view some of my recent WordPress work here: https://www.thelifeyoucansave.org/\n\nCould you share the approved design files (Figma or screenshots) and the MS Copilot embed snippet so I can review them?",
+    "publishedDateTime": "2026-12-21T12:41:51+0000",
+    "addedAt": "2026-12-21T12:44:29.554Z",
+    "url": "https://www.upwork.com/jobs/~022134992358730191321",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022134992358730191321/apply/"
+  },
+  {
     "id": "2134981840238594494",
     "ciphertext": "~022134981840238594494",
     "title": "Create WordPress Site from HTML Design",

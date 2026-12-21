@@ -1,10 +1,10 @@
 {
   "date": "2026-12-21",
   "lastDigestSentDate": "2026-12-20",
-  "totalScanned": 19,
-  "matchedFilters": 2,
+  "totalScanned": 20,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
     {
@@ -20,6 +20,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022134773023376400593",
       "addedAt": "2026-12-20T22:12:23.430Z"
+    },
+    {
+      "title": "Wordpress 7.1.4 page design - Evolve Plus theme by Theme4Press - Embed MS Copilot Studio Agent",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022134992358730191321",
+      "addedAt": "2026-12-21T12:44:28.477Z"
     }
   ]
 }
