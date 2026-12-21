@@ -1,5 +1,32 @@
 [
   {
+    "id": "2135147717588962316",
+    "ciphertext": "~022135147717588962316",
+    "title": "Senior WordPress Developer for Site Migration, Launch & Ongoing Support",
+    "description": "We need an experienced Senior WordPress Developer to take over a nearly finished WordPress site, migrate it from a staging server to our own managed hosting, handle the launch, and stay on for ongoing support.\nThe Site:\nCustom WordPress build (~700 local SEO pages across multiple states/regions, no e-commerce).\nCurrently complete on a staging server; we are transitioning from our original developer and want a reliable long-term partner.\nImmediate Scope:\nMigrate the full site (files + database) to our managed WordPress hosting (PHP 8.1+, SSL).\nAudit plugins/themes and help swap any third-party agency licenses to our own.\nFinal QA (mobile/desktop responsiveness, links, forms, speed/Core Web Vitals).\nVerify technical SEO (sitemaps, canonicals, schema, GTM/GA4) and execute DNS cutover.\nOngoing Scope:\nHourly maintenance, updates, and future regional page rollouts.\nRequirements:\nProven experience migrating and launching large WordPress local SEO sites (500+ pages).\nPlain-English communicator who works directly in our hosting environment.\nIndividual freelancers only (no agencies).\nTo Apply:\nShare an example of a 500+ page WordPress site you've migrated/launched.\nWhich managed WordPress host do you recommend for a site this size?\nWhat is your estimated timeline and quote for the migration, QA, and launch?",
+    "isHourly": true,
+    "hourlyBudgetMin": 20,
+    "hourlyBudgetMax": 50,
+    "budgetDisplay": "$20 - $50/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.97,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 52,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming"
+    ],
+    "score": 5149,
+    "coverLetter": "Hi! For a large local SEO site of ~700 pages, I typically recommend WP Engine or Kinsta for their robust server-level caching, staging environments, and ability to handle database queries efficiently during high-traffic crawls. \n\nAs a senior WordPress developer, I specialize in complex site migrations, technical audits, and performance optimization. I have successfully migrated and launched large-scale WordPress sites—for instance, managing the infrastructure and performance for sites like https://www.snopud.com/. \n\nMy immediate scope timeline for the migration, license audits, technical SEO verification (sitemaps, schema, GTM), final QA, and DNS cutover is typically 3 to 4 days, with a transparent hourly rate for ongoing support and future regional rollouts. \n\nWould you like to hop on a quick chat to go over your managed hosting details and kick off the staging audit?",
+    "publishedDateTime": "2026-12-21T22:57:50+0000",
+    "addedAt": "2026-12-21T23:00:33.995Z",
+    "url": "https://www.upwork.com/jobs/~022135147717588962316",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022135147717588962316/apply/"
+  },
+  {
     "id": "2135078877202270654",
     "ciphertext": "~022135078877202270654",
     "title": "Website Designer and Manager for Retail",
