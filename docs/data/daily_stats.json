@@ -1,10 +1,10 @@
 {
   "date": "2026-12-21",
   "lastDigestSentDate": "2026-12-20",
-  "totalScanned": 27,
-  "matchedFilters": 4,
+  "totalScanned": 29,
+  "matchedFilters": 5,
   "byKeyword": {
-    "wordpress developer": 4
+    "wordpress developer": 5
   },
   "topJobs": [
     {
@@ -34,6 +34,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022134992358730191321",
       "addedAt": "2026-12-21T12:44:28.477Z"
+    },
+    {
+      "title": "WP technical & design support Fixed monthly",
+      "budget": "Fixed-price",
+      "score": 99,
+      "url": "https://www.upwork.com/jobs/~022135050810022253017",
+      "addedAt": "2026-12-21T16:36:26.978Z"
     }
   ]
 }
