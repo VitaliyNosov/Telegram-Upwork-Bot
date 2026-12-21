@@ -1,5 +1,34 @@
 [
   {
+    "id": "2135078877202270654",
+    "ciphertext": "~022135078877202270654",
+    "title": "Website Designer and Manager for Retail",
+    "description": "We need a freelancer to design and manage a retail golf website for our business. The work includes creating a clean, user-friendly layout, organizing product pages, and helping maintain the site over time. You should be comfortable handling updates, improving navigation, and supporting ongoing website needs. Experience with retail or e-commerce projects is a plus. This is a part-time role with room for long-term collaboration.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 4.9,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 11,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-design",
+      "web-programming",
+      "wordpress",
+      "html"
+    ],
+    "score": 98,
+    "coverLetter": "Hi!\n\nI’d love to help you design, organize, and manage your retail golf website. Building clean, user-friendly e-commerce layouts and managing ongoing site updates is right in my wheelhouse. \n\nWith extensive experience in WordPress and WooCommerce, I specialize in structuring high-converting product pages, streamlining site navigation, and setting up reliable e-commerce systems tailored for retail brands. I also focus on long-term maintenance, ensuring your site stays fast, secure, and fully optimized as your business grows. You can check out one of my recent e-commerce and retail-adjacent builds here: https://waapple.org/.\n\nAre you currently using WooCommerce for the store, or open to recommendations on the best setup for your retail golf products? Let's chat about your vision for the site.",
+    "publishedDateTime": "2026-12-21T18:24:09+0000",
+    "addedAt": "2026-12-21T18:28:30.529Z",
+    "url": "https://www.upwork.com/jobs/~022135078877202270654",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022135078877202270654/apply/"
+  },
+  {
     "id": "2135050810022253017",
     "ciphertext": "~022135050810022253017",
     "title": "WP technical & design support Fixed monthly",
