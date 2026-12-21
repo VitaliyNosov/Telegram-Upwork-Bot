@@ -1,10 +1,10 @@
 {
   "date": "2026-12-22",
   "lastDigestSentDate": "2026-12-21",
-  "totalScanned": 4,
-  "matchedFilters": 1,
+  "totalScanned": 5,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 5149,
       "url": "https://www.upwork.com/jobs/~022135147717588962316",
       "addedAt": "2026-12-21T23:00:32.038Z"
+    },
+    {
+      "title": "Website Development and Maintenance",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022135149419631871019",
+      "addedAt": "2026-12-21T23:08:29.329Z"
     }
   ]
 }

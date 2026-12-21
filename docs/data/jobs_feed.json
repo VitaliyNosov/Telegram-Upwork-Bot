@@ -1,5 +1,37 @@
 [
   {
+    "id": "2135149419631871019",
+    "ciphertext": "~022135149419631871019",
+    "title": "Website Development and Maintenance",
+    "description": "The developer will design, build, and launch a mobile-friendly website for Third Coast NIL, a name, image, and likeness (NIL) agency. The website will introduce the agency and its founders, explain its services in plain language, and give visitors two clear ways to connect. Athletes and their families can inquire about representation, and brands can contact the agency about athlete partnerships and sponsorship opportunities.\n\nThe project will include the following deliverables.\n\n* Site structure and design. Develop a sitemap and page designs for Home, About, Athletes & Families, Brand Partnerships, and Contact. Establish a consistent visual style using Third Coast NIL’s approved branding and photography.\n* Content and inquiries. Organize and publish agency-approved copy, founder bios, and images. Build separate inquiry forms for athletes and brands, route submissions to the appropriate agency email address, and provide visitors with confirmation after submission.\n* Website development. Build the site on a content management system that allows Third Coast NIL staff to update text, photos, and services. Include social media links, basic search engine optimization, spam protection, and analytics to track visits and completed inquiries.\n* Testing and launch. Test the site across mobile and desktop browsers, check accessibility and page speed, and verify that both inquiry forms deliver submissions. Connect the approved site to the agency’s domain and launch after Third Coast NIL’s sign-off.\n* Handoff and support. Provide administrator access, editable design files, and a brief training session. The proposal should specify the number of design revision rounds, the post-launch support period, and any recurring hosting, licensing, or maintenance fees.\n\nThird Coast NIL will provide brand assets, founder information, approved service descriptions, and final content approval. The developer’s proposal should include a project fee and a timeline covering design approval, site review, and launch.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 8,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "high-fidelity-design",
+      "icon-design",
+      "theme-customization",
+      "adaptive-web-design",
+      "web-programming",
+      "wordpress",
+      "web-design"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nI’d love to help you design, build, and launch a mobile-friendly, high-converting website for Third Coast NIL. \n\nWith extensive experience in custom WordPress development, theme customization, and responsive design, I specialize in turning branding assets and copy into clean, fast, and easy-to-manage sites. I can seamlessly set up your Home, About, Athletes, Brands, and Contact pages, complete with custom inquiry forms, anti-spam protection, tailored form routing, analytics, and basic SEO. For a great example of my clean, professional layout work, you can take a look at https://www.thelifeyoucansave.org/.\n\nMy standard process includes 2 rounds of design revisions, full mobile/desktop testing, a training session for your staff upon handoff, and 30 days of post-launch support. \n\nTo give you an accurate timeline and project fee, do you already have brand guidelines and copy ready, or will those be finalized during the initial design phase? Let's chat!",
+    "publishedDateTime": "2026-12-21T23:04:30+0000",
+    "addedAt": "2026-12-21T23:08:30.941Z",
+    "url": "https://www.upwork.com/jobs/~022135149419631871019",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022135149419631871019/apply/"
+  },
+  {
     "id": "2135147717588962316",
     "ciphertext": "~022135147717588962316",
     "title": "Senior WordPress Developer for Site Migration, Launch & Ongoing Support",
