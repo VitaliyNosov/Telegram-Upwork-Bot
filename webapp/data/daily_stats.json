@@ -1,53 +1,8 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "lastDigestSentDate": "2026-12-21",
-  "totalScanned": 48,
-  "matchedFilters": 6,
-  "byKeyword": {
-    "wordpress developer": 6
-  },
-  "topJobs": [
-    {
-      "title": "Website Migration Specialist - HubSpot to WordPress",
-      "budget": "$20-$30/hr",
-      "score": 3100,
-      "url": "https://www.upwork.com/jobs/~022135014362064558595",
-      "addedAt": "2026-12-21T14:10:28.995Z"
-    },
-    {
-      "title": "Create WordPress Site from HTML Design",
-      "budget": "$10-$25/hr",
-      "score": 2597,
-      "url": "https://www.upwork.com/jobs/~022134981840238594494",
-      "addedAt": "2026-12-21T12:02:27.217Z"
-    },
-    {
-      "title": "Website Designer for Interior Design Firm (Clean, High-End, Portfolio-Focused)",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022134773023376400593",
-      "addedAt": "2026-12-20T22:12:23.430Z"
-    },
-    {
-      "title": "Wordpress 7.1.4 page design - Evolve Plus theme by Theme4Press - Embed MS Copilot Studio Agent",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022134992358730191321",
-      "addedAt": "2026-12-21T12:44:28.477Z"
-    },
-    {
-      "title": "WP technical & design support Fixed monthly",
-      "budget": "Fixed-price",
-      "score": 99,
-      "url": "https://www.upwork.com/jobs/~022135050810022253017",
-      "addedAt": "2026-12-21T16:36:26.978Z"
-    },
-    {
-      "title": "Website Designer and Manager for Retail",
-      "budget": "Fixed-price",
-      "score": 98,
-      "url": "https://www.upwork.com/jobs/~022135078877202270654",
-      "addedAt": "2026-12-21T18:28:29.566Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
