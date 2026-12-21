@@ -1,5 +1,36 @@
 [
   {
+    "id": "2135014362064558595",
+    "ciphertext": "~022135014362064558595",
+    "title": "Website Migration Specialist - HubSpot to WordPress",
+    "description": "We are a B2B healthcare software company seeking a website migration specialist to support the consolidation of two websites following an acquisition. Our goal is to selectively migrate high-value content from HubSpot CMS to an existing WordPress website while preserving SEO equity and minimizing disruption to organic traffic and lead generation.\n\nOur internal marketing team has completed the initial website analysis and content prioritization. We are primarily seeking hands-on execution support rather than strategic consulting or website redesign.\n\nScope of Work:\n\nReview a prioritized inventory of approximately 222 URLs.\nMigrate approximately 70–120 content assets, including blog posts, webinar landing pages, downloadable resources, and select commercial pages.\nPreserve SEO metadata, images, page structure, and internal links.\nIdentify opportunities to automate or streamline content migration.\nAudit existing URL redirects and develop a redirect map.\nConduct pre-launch QA and support post-launch troubleshooting.\n\nRequired Experience:\n\nHubSpot CMS and WordPress website migrations\nTechnical and on-page SEO\nBulk content migration and import tools\nURL mapping and 301 redirects\nWebsite testing and quality assurance\n\nProject Timeline:\nEarly January through mid-February 2027, with a target launch date of February 10. Approximately 100–140 hours, subject to final scope.\nOur internal marketing and IT resources will be available to support the project.\nWhen applying, please include examples of similar migration projects, your recommended approach to efficiently migrating content while preserving SEO value, your hourly rate, and your January availability.",
+    "isHourly": true,
+    "hourlyBudgetMin": 20,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$20 - $30/hr",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 12,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "hubspot",
+      "web-programming",
+      "web-design",
+      "website",
+      "seo-based-website"
+    ],
+    "score": 3100,
+    "coverLetter": "Hi! I can help you seamlessly execute this HubSpot-to-WordPress migration while rigorously protecting your SEO equity, organic traffic, and lead gen. \n\nWith deep expertise in both HubSpot CMS and WordPress, I routinely handle complex migrations and URL mapping. For a batch of 70–120 assets, my approach is to leverage automated import tools and custom scripts where possible to transfer content structures, metadata, and media cleanly, followed by a meticulous 301 redirect map to prevent any broken links or ranking drops. I’ll ensure clean execution alongside your internal marketing team to meet your February 10 launch target.\n\nYou can see examples of my WordPress work at https://www.cchpca.org/ and https://www.snopud.com/. \n\nI am fully available starting in early January (approx. 100–140 hours scope). My hourly rate is $45/hr. \n\nAre you looking to use a specific migration plugin, or would you prefer a custom import script approach for the 70–120 assets?",
+    "publishedDateTime": "2026-12-21T14:07:48+0000",
+    "addedAt": "2026-12-21T14:10:31.191Z",
+    "url": "https://www.upwork.com/jobs/~022135014362064558595",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022135014362064558595/apply/"
+  },
+  {
     "id": "2134992358730191321",
     "ciphertext": "~022134992358730191321",
     "title": "Wordpress 7.1.4 page design - Evolve Plus theme by Theme4Press - Embed MS Copilot Studio Agent",
