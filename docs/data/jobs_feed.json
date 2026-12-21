@@ -1,5 +1,34 @@
 [
   {
+    "id": "2135152068067871756",
+    "ciphertext": "~022135152068067871756",
+    "title": "WordPress Avada Theme Update",
+    "description": "We are looking for an experienced WordPress developer to update our business website safely.\n\nThe job\n\nUpdate an outdated Avada theme (Avada, Avada Builder, Avada Core) and related plugins to their current versions.\n\nWork on our existing staging site first. A previous developer started and left it with an unresolved issue (a caching/server error linked to WP Rocket, plus temporary debug code to remove)\n\nSet up WP Rocket on our own new licence (we'll purchase it), keeping the current caching settings\nTest key pages and our Gravity Forms order form, including notification emails\n\nOnce approved, apply the update to the live site at an agreed time, outside Melbourne business hours, then retest\n\nPassword-protect the staging site when finished\n\n2–3 small additional tasks, to be confirmed\n\nMust haves\n\nProven experience updating Avada, ideally from older versions\n\nExperience with WP Rocket, cPanel, Wordfence and Gravity Forms\n\nFull backup before any change, and a clear rollback plan\n\nA short written summary at the end of what was changed\n\nPlease include in your proposal\n\nA fixed-price quote\n\nYour earliest start date and estimated completion. Starting in early January is fine.\n\nOne example of a similar Avada update you've done.\n\nHow you would handle it if the live update breaks something.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Australia",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 15,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "css",
+      "web-programming"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! \n\nI can safely handle your Avada theme and plugin updates, clean up the WP Rocket caching/server error and leftover debug code on your staging site, configure your new WP Rocket license, and rigorously test your Gravity Forms and emails. \n\nWith extensive experience handling complex WordPress core, theme, and plugin updates—including Avada migrations and resolving plugin conflicts—I always start with a full backup and establish a clear rollback plan. If any unexpected issue arises on the live site during our scheduled off-hours window, I will immediately revert using the backup, diagnose the conflict in a safe environment, and reapply the fix seamlessly.\n\n**Fixed-price quote:** [Insert Quote]\n**Earliest start date & completion:** Early January, estimated [X] days to complete.\n**Relevant work example:** https://www.thelifeyoucansave.org/ (similar complex WordPress structure and custom styling maintenance).\n\nWhen would you like to get started in January?",
+    "publishedDateTime": "2026-12-21T23:15:01+0000",
+    "addedAt": "2026-12-21T23:18:30.570Z",
+    "url": "https://www.upwork.com/jobs/~022135152068067871756",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022135152068067871756/apply/"
+  },
+  {
     "id": "2135149419631871019",
     "ciphertext": "~022135149419631871019",
     "title": "Website Development and Maintenance",
