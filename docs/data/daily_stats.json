@@ -1,12 +1,19 @@
 {
   "date": "2026-12-21",
   "lastDigestSentDate": "2026-12-20",
-  "totalScanned": 16,
-  "matchedFilters": 1,
+  "totalScanned": 17,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
+    {
+      "title": "Create WordPress Site from HTML Design",
+      "budget": "$10-$25/hr",
+      "score": 2597,
+      "url": "https://www.upwork.com/jobs/~022134981840238594494",
+      "addedAt": "2026-12-21T12:02:27.217Z"
+    },
     {
       "title": "Website Designer for Interior Design Firm (Clean, High-End, Portfolio-Focused)",
       "budget": "Fixed-price",

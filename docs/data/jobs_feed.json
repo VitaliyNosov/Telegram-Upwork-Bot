@@ -1,5 +1,34 @@
 [
   {
+    "id": "2134981840238594494",
+    "ciphertext": "~022134981840238594494",
+    "title": "Create WordPress Site from HTML Design",
+    "description": "We need a freelancer to build a WordPress website based on an existing Claude HTML design we have already created. The work includes converting the provided design into a functional WordPress site, setting up the homepage and key pages, and ensuring the site is responsive and works well across devices. You should be comfortable translating a static HTML layout into a live WordPress site and making sure the final result matches the original design closely.",
+    "isHourly": true,
+    "hourlyBudgetMin": 10,
+    "hourlyBudgetMax": 25,
+    "budgetDisplay": "$10 - $25/hr",
+    "client": {
+      "country": "Netherlands",
+      "totalFeedback": 4.85,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 65,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "html",
+      "wordpress",
+      "html5",
+      "css"
+    ],
+    "score": 2597,
+    "coverLetter": "Hi!\n\nI can help you seamlessly convert your Claude HTML design into a fully functional, pixel-perfect WordPress website. \n\nWith extensive experience building custom WordPress sites from static designs, I will ensure your homepage and key pages match your layout precisely while remaining fully responsive across all devices. Whether you prefer a custom-coded theme or a flexible page builder setup like Gutenberg and ACF for easy future updates, I've got you covered. \n\nYou can review my recent WordPress work on similar custom builds here: https://waapple.org/\n\nCould you share the HTML/CSS files so I can review the design and provide an accurate timeline?",
+    "publishedDateTime": "2026-12-21T11:58:33+0000",
+    "addedAt": "2026-12-21T12:02:28.264Z",
+    "url": "https://www.upwork.com/jobs/~022134981840238594494",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022134981840238594494/apply/"
+  },
+  {
     "id": "2134773023376400593",
     "ciphertext": "~022134773023376400593",
     "title": "Website Designer for Interior Design Firm (Clean, High-End, Portfolio-Focused)",
