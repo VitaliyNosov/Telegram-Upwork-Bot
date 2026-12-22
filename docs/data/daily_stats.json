@@ -1,10 +1,10 @@
 {
   "date": "2026-12-22",
   "lastDigestSentDate": "2026-12-21",
-  "totalScanned": 34,
-  "matchedFilters": 8,
+  "totalScanned": 35,
+  "matchedFilters": 9,
   "byKeyword": {
-    "wordpress developer": 8
+    "wordpress developer": 9
   },
   "topJobs": [
     {
@@ -34,6 +34,13 @@
       "score": 150,
       "url": "https://www.upwork.com/jobs/~022135220057036284113",
       "addedAt": "2026-12-22T03:46:29.163Z"
+    },
+    {
+      "title": "Website Designer & WordPress Developer for an SEO Marketing Agency",
+      "budget": "Fixed-price",
+      "score": 150,
+      "url": "https://www.upwork.com/jobs/~022135383276573295939",
+      "addedAt": "2026-12-22T14:36:30.156Z"
     },
     {
       "title": "Website Development and Maintenance",

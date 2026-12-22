@@ -1,5 +1,33 @@
 [
   {
+    "id": "2135383276573295939",
+    "ciphertext": "~022135383276573295939",
+    "title": "Website Designer & WordPress Developer for an SEO Marketing Agency",
+    "description": "We are looking for an experienced web designer and developer to create a modern, professional, conversion-focused website for our SEO marketing agency.\n\nWe need someone who can handle the entire project, from initial design and user experience to development, testing and launch.\n\nThe website will be a single-page website in English, targeting business owners and marketing decision-makers looking for professional SEO services.\n\n**1. Website Structure**\n\nThe website should include the following sections:\n\n- Header with navigation and a call-to-action button\n- Hero section with a strong value proposition\n- Our Services (Technical SEO, On-Page SEO, Keyword Research and Content Strategy)\n- Case Studies with measurable results and data visualization\n- Our Process\n- About Us and Our Team\n- Client Testimonials\n- Frequently Asked Questions\n- Request an SEO Audit form\n- Footer with contact information and legal links\n\n**2. Design Requirements**\n\n- Custom, modern and professional design\n- Clean layout with strong visual hierarchy\n- High-quality typography and consistent branding\n- Custom graphics, icons and data visualizations where appropriate\n- Subtle animations and interactive elements\n- Fully responsive desktop, tablet and mobile layouts\n- Conversion-focused user experience\n- Original Figma design approved before development\n\nWe want the website to communicate expertise, credibility and trust. Please avoid generic agency templates and excessive stock photography.\n\n**3. Technical Requirements**\n\n- WordPress development\n- Easy content management without coding\n- Fast loading speed and optimized images\n- Cross-browser compatibility\n- Basic technical and on-page SEO optimization\n- Proper heading structure, meta tags, canonical URLs and image alt attributes\n- Google Analytics 4 and Google Tag Manager integration\n- Conversion tracking for successful form submissions\n- Contact form with email notifications, validation and spam protection\n- SSL configuration and deployment to our hosting\n\n**4. What We Will Provide**\n\n- Company logo and branding materials\n- Draft website content\n- Case studies and approved client results\n- Domain and hosting\n- Access to the required analytics tools\n\nWe expect you to help refine the content structure and suggest improvements to the user experience.\n\n**5. Deliverables**\n\n- Editable Figma source files\n- Fully functional WordPress website\n- Desktop and mobile versions\n- All original design assets and source files\n- Two rounds of design revisions\n- One round of development revisions\n- Website deployment and testing\n- Full administrative access\n- Short video explaining how to update the website\n- 14 days of post-launch bug fixes\n\nAll custom work must be transferred to us upon final payment. Any third-party licenses, subscriptions or additional costs must be disclosed and approved in advance.\n\n**6. Budget and Timeline**\n\nFixed-price budget — $600\n\nExpected delivery — 10 business days\n\n**7. How to Apply**\n\nPlease include the following in your proposal:\n\n1. Three examples of live websites you have personally designed and developed, preferably for marketing agencies or B2B service companies.\n2. A brief explanation of your contribution to each project.\n3. Your recommended WordPress development approach and why.\n4. Your estimated delivery timeline.\n5. Confirmation of your fixed price and any additional costs.\n\nWe will prioritize candidates with strong design skills, attention to detail and a solid understanding of conversion optimization.\n\nPlease review the attached project brief before submitting your proposal.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 3,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "wordpress-theme",
+      "figma"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! Here are my answers to your requirements for your SEO agency website:\n\n1. **Portfolio Examples:**\n- https://about.offerup.com/ (Designed and developed for a major B2B/tech audience focused on conversion and modern UI)\n- https://www.cchpca.org/ (Built for a professional service organization with a heavy focus on clear layout and data visualization)\n- https://www.seeintl.org/ (Clean, responsive layout with custom design elements and fast loading performance)\n*My contribution:* Handled the entire end-to-end scope, from initial Figma design to custom WordPress development.\n\n2. **WordPress Development Approach:** I recommend a lightweight, custom Gutenberg block approach or ACF-powered flexible content. This avoids bloated page builders, ensures lightning-fast Core Web Vitals (crucial for an SEO agency!), and gives your team an intuitive, code-free backend experience.\n\n3. **Timeline:** 10 business days.\n\n4. **Pricing:** Confirmed fixed price of $600 with no hidden costs.\n\nLet's jump into chat to discuss your branding and map out the Figma wireframes!",
+    "publishedDateTime": "2026-12-22T14:33:44+0000",
+    "addedAt": "2026-12-22T14:36:38.802Z",
+    "url": "https://www.upwork.com/jobs/~022135383276573295939",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022135383276573295939/apply/"
+  },
+  {
     "id": "2135238397846872273",
     "ciphertext": "~022135238397846872273",
     "title": "WordPress Block Theme Designer & Organic Traffic Growth Specialist (Japan Travel Site)",
