@@ -1,5 +1,35 @@
 [
   {
+    "id": "2135220057036284113",
+    "ciphertext": "~022135220057036284113",
+    "title": "WordPress Developer & Technical SEO Specialist",
+    "description": "We are seeking an experienced WordPress developer and technical SEO specialist to optimize an existing appliance repair website. Scope includes fixing technical SEO issues, broken links, redirects, indexing, metadata, headings, schema, and internal linking; reviewing and correcting 84 blog posts; rewriting and optimizing 16 city pages, 10 service pages, and one additional service landing page; creating two new service pages; correcting duplicate content, headers, footers, and mobile responsiveness; verifying booking integration, contact forms, and navigation; optimizing speed, images, Elementor, Astra, and AIOSEO settings; and verifying GA4 conversion tracking and Google Search Console. Deliverables include a detailed completion report and final website audit. This is a fixed-price project with one funded milestone payable upon completion and approval of all agreed tasks.\nApplicants must provide a fixed total project price, completion deadline, relevant experience, and an optional separate monthly fee for ongoing SEO management, including organic rankings, Google Maps optimization and measurable performance objectives.\nAll identified issues within the agreed scope must be corrected, tested, and verified, with no outstanding tasks at project completion",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 6,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "elementor",
+      "technical-seo",
+      "on-page-seo",
+      "local-seo",
+      "google-search-console"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! \n\nI can help you completely overhaul your appliance repair website, fixing all technical SEO errors, broken redirects, schema, indexing issues, and content optimization across your service and blog pages. \n\nAs a WordPress developer with deep experience in Elementor, Astra, AIOSEO, and Core Web Vitals optimization, I regularly fix layout shifts, mobile responsiveness issues, and speed bottlenecks while ensuring lead-generation tools like booking widgets and GA4 conversion tracking work flawlessly. For a similar WordPress build and optimization project, you can review my work at https://www.snopud.com/.\n\n**Project Estimate:**\n- **Total Fixed Price:** [Insert your price]\n- **Completion Deadline:** [Insert number] days\n\nFor ongoing SEO management—including Google Maps optimization and organic ranking growth—I can provide a monthly retainer of [Insert monthly fee] upon request. \n\nLet's chat about your current Google Search Console warnings so we can map out a timeline.",
+    "publishedDateTime": "2026-12-22T03:45:14+0000",
+    "addedAt": "2026-12-22T03:46:36.032Z",
+    "url": "https://www.upwork.com/jobs/~022135220057036284113",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022135220057036284113/apply/"
+  },
+  {
     "id": "2135216882583914942",
     "ciphertext": "~022135216882583914942",
     "title": "WooCommerce Shopping Page Developer",
