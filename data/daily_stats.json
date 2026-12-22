@@ -1,10 +1,10 @@
 {
   "date": "2026-12-22",
   "lastDigestSentDate": "2026-12-21",
-  "totalScanned": 22,
-  "matchedFilters": 7,
+  "totalScanned": 23,
+  "matchedFilters": 8,
   "byKeyword": {
-    "wordpress developer": 7
+    "wordpress developer": 8
   },
   "topJobs": [
     {
@@ -55,6 +55,13 @@
       "score": 0,
       "url": "https://www.upwork.com/jobs/~022135177221591472643",
       "addedAt": "2026-12-22T00:58:28.349Z"
+    },
+    {
+      "title": "WordPress Block Theme Designer & Organic Traffic Growth Specialist (Japan Travel Site)",
+      "budget": "Fixed-price",
+      "score": 0,
+      "url": "https://www.upwork.com/jobs/~022135238397846872273",
+      "addedAt": "2026-12-22T05:00:29.012Z"
     }
   ]
 }
