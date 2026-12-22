@@ -1,5 +1,34 @@
 [
   {
+    "id": "2135409523638535491",
+    "ciphertext": "~022135409523638535491",
+    "title": "Build Yoga and Wellness Website",
+    "description": "I need a freelancer to build a yoga and wellness website using Offering Tree. I would like someone who is familiar with wellness websites.  The site should be clean, professional, and easy to navigate, with clear sections for services, classes, and contact information. I’m looking for someone who can create a polished online presence that reflects the brand and supports customer engagement. Please share examples of similar projects and your approach to building a functional, user-friendly website at a reasonable price. Thank you.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 3,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-design",
+      "web-programming",
+      "wordpress",
+      "graphic-design"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nI’d love to help you build a clean, professional, and user-friendly website for your yoga and wellness brand. While my core expertise is in WordPress and custom CMS development, I am quick to adapt to platforms like Offering Tree and deeply understand how to design wellness sites that prioritize smooth class booking, clear service pages, and effortless client engagement. \n\nMy approach focuses on creating a polished, minimalist layout that reflects a calming brand identity while keeping navigation intuitive for your clients. For example, I recently built [https://www.thelifeyoucansave.org/](https://www.thelifeyoucansave.org/), focusing on clean structure, accessibility, and high engagement. \n\nDo you already have your branding assets and class schedules ready, or would you need help organizing the layout flow from scratch? Let's chat about bringing your vision to life!",
+    "publishedDateTime": "2026-12-22T16:18:04+0000",
+    "addedAt": "2026-12-22T16:22:27.632Z",
+    "url": "https://www.upwork.com/jobs/~022135409523638535491",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022135409523638535491/apply/"
+  },
+  {
     "id": "2135408056701057020",
     "ciphertext": "~022135408056701057020",
     "title": "Create/Develop/Migrate a Divi 4 page to be a Divi 5 page",

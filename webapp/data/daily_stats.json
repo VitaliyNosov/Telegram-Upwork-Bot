@@ -1,10 +1,10 @@
 {
   "date": "2026-12-22",
   "lastDigestSentDate": "2026-12-21",
-  "totalScanned": 38,
-  "matchedFilters": 10,
+  "totalScanned": 39,
+  "matchedFilters": 11,
   "byKeyword": {
-    "wordpress developer": 10
+    "wordpress developer": 11
   },
   "topJobs": [
     {
@@ -48,6 +48,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022135149419631871019",
       "addedAt": "2026-12-21T23:08:29.329Z"
+    },
+    {
+      "title": "Build Yoga and Wellness Website",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022135409523638535491",
+      "addedAt": "2026-12-22T16:22:26.427Z"
     },
     {
       "title": "Create/Develop/Migrate a Divi 4 page to be a Divi 5 page",
