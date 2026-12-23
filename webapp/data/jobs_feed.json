@@ -1,5 +1,35 @@
 [
   {
+    "id": "2135737815767722821",
+    "ciphertext": "~022135737815767722821",
+    "title": "Web Designer & Developer for Boutique Classic Automotive Dealership",
+    "description": "We are a boutique automotive dealership specializing in classic Land Rovers, vintage 4x4s and collectible vehicles.\n\nWe are seeking an experienced web designer and developer to create a sophisticated but minimalist website with a strong emphasis on automotive photography.\n\nProject scope:\n\n* Homepage\n* Vehicle inventory and individual listing pages\n* Available and sold vehicle galleries\n* Vehicle sourcing and consignment services\n* About us page\n* Contact and appointment inquiry forms\n* Mobile-responsive design\n* Basic SEO optimization\n* User-friendly content management system for independently managing vehicle listings\n\nWe are looking for someone with strong design sensibility, attention to detail and the ability to deliver a polished website within a relatively short timeframe.\n\nPlease include relevant portfolio examples, your recommended platform, estimated project cost and anticipated delivery timeline.\n\nBranding materials and additional project details will be shared with shortlisted candidates.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 10,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-design",
+      "wordpress",
+      "web-programming",
+      "shopify",
+      "html"
+    ],
+    "score": 0,
+    "coverLetter": "Hi! For a boutique classic automotive dealership, a sophisticated, minimalist design that lets high-end photography take center stage is crucial. \n\nI recommend **WordPress** paired with Advanced Custom Fields (ACF) for this build. It gives you a robust, lightning-fast, and incredibly user-friendly backend to easily manage your vehicle inventory, sort available versus sold galleries, and handle custom consignment inquiries without relying on a developer for daily updates. \n\nWith extensive experience building custom WordPress sites and a strong eye for clean, modern layouts, I can deliver a polished, mobile-responsive experience on a tight turnaround. You can view a sample of my clean, image-driven work here: https://about.offerup.com/\n\nI’d love to discuss your vision, budget, and timeline in more detail. When would you be available for a quick chat?",
+    "publishedDateTime": "2026-12-23T14:02:32+0000",
+    "addedAt": "2026-12-23T14:04:29.978Z",
+    "url": "https://www.upwork.com/jobs/~022135737815767722821",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022135737815767722821/apply/"
+  },
+  {
     "id": "2135555944198974277",
     "ciphertext": "~022135555944198974277",
     "title": "Seeking a Visionary Web Designer to Create an Iconic, World-Class Website",
