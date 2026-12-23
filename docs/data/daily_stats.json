@@ -1,8 +1,18 @@
 {
   "date": "2026-12-23",
   "lastDigestSentDate": "2026-12-22",
-  "totalScanned": 4,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 5,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Seeking a Visionary Web Designer to Create an Iconic, World-Class Website",
+      "budget": "Fixed-price",
+      "score": 96,
+      "url": "https://www.upwork.com/jobs/~022135555944198974277",
+      "addedAt": "2026-12-23T02:02:27.756Z"
+    }
+  ]
 }
