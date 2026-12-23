@@ -1,10 +1,10 @@
 {
   "date": "2026-12-23",
   "lastDigestSentDate": "2026-12-23",
-  "totalScanned": 26,
-  "matchedFilters": 4,
+  "totalScanned": 27,
+  "matchedFilters": 5,
   "byKeyword": {
-    "wordpress developer": 4
+    "wordpress developer": 5
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 4099,
       "url": "https://www.upwork.com/jobs/~022135782643287034607",
       "addedAt": "2026-12-23T17:04:30.673Z"
+    },
+    {
+      "title": "WordPress Developer to Build Two New Sites in Divi 5 (Replacing Divi 4 Sites)",
+      "budget": "Fixed-price",
+      "score": 144,
+      "url": "https://www.upwork.com/jobs/~022135830683720977276",
+      "addedAt": "2026-12-23T20:14:30.324Z"
     },
     {
       "title": "Website developer for local business sites, ongoing work",

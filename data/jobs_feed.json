@@ -1,5 +1,35 @@
 [
   {
+    "id": "2135830683720977276",
+    "ciphertext": "~022135830683720977276",
+    "title": "WordPress Developer to Build Two New Sites in Divi 5 (Replacing Divi 4 Sites)",
+    "description": "We run two related WordPress sites in the amicable divorce space. Both use Divi 4 and are hosted on Hostinger. We need one developer to build new versions of both, using the content we already have. This is a fresh build, not a conversion of the old layouts.\n\nSITE 1: PEACEFULDIVORCEBUSINESS.COM\nRecruits paralegals, mediators and attorneys into a licensed provider network. 17 pages plus a blog.\n- New design for Home, Costs and Get Started. Other pages use shared templates\n- OnceHub booking calendar embedded on Get Started\n\nSITE 2: DWDIGNITY.COM\nHelps couples find a provider for an out-of-court divorce. About 21 pages, including provider profiles, and roughly 270 blog posts.\n- New design for Home and Find a Provider. Other pages use shared templates\n- One reusable provider profile template with a single H1\n- Blog posts moved into one clean post template. We will mark duplicates to remove\n\nBOTH SITES\n- Built on staging with a full backup first. Nothing goes live until we approve it\n- Mobile-first, accessible (WCAG 2.1 AA as the target) and fast\n- Keep current URLs. Add a 301 redirect for any that change\n- Keep existing GA4, Google Tag Manager and Meta Pixel tracking working, with no duplicate tags\n- Track form submissions, booking clicks and Find a Provider clicks as GA4 events\n- Keep Mailchimp signup and eBook forms working\n- Global styles non-technical staff can edit, plus a recorded walkthrough of 15 minutes or less\n\nWE PROVIDE\nLogo, brand colors, final copy, images, page list, audit findings and access. You will work in your own user accounts. We own all licenses, logins and files. Please do not edit legal, pricing or earnings wording. Flag concerns to us instead.\n\nNOT INCLUDED\nNew copy, logo design, blog rewriting, SEO retainers, ecommerce or domain transfers.\n\nTIMELINE\nStart the week of January 5, 2027. both sites live by end of January\n\nTO APPLY\nStart your proposal with the word \"Staging\" and answer these:\n1. Links to two WordPress sites you built, at least one in Divi 4 or 5.\n2. How would you move about 270 posts out of Divi 4 without leaving broken code or losing URLs?\n3. Would you use Divi 5 or Elementor here? Give your reason and any price difference.\n4. As a separate option, your price to migrate Site 2 to Divi 5 with its current design instead of building it new.\n\nNO AGENCIES PLEASE!",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.69,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 23,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "divi",
+      "website-redesign",
+      "website-migration",
+      "elementor"
+    ],
+    "score": 144,
+    "coverLetter": "Staging! Hi, I'm ready to start the week of January 5 to rebuild both sites cleanly on a staging environment. \n\n1. Here are two recent WordPress builds from my portfolio: https://www.snopud.com/ and https://www.cchpca.org/ (built with Divi).\n2. To move the ~270 posts without broken shortcodes or lost URLs, I would strip out legacy Divi shortcode bloat using clean database queries or migration tools, map exact slugs, and implement strict 301 redirects for any structural changes.\n3. I would use Divi 5 (matching your prompt and requirements) since it offers massive performance improvements over Divi 4 without needing Elementor. No price difference.\n4. Separate option for Site 2 migration with its current design: [Insert your price here].\n\nWith my strong background in Divi layout repair, speed optimization, and secure migrations, I'll ensure mobile-first WCAG 2.1 AA compliance, intact tracking (GA4/GTM/Pixel), and easy-to-edit global styles with a video walkthrough. \n\nLet's chat about getting these live by the end of January!",
+    "publishedDateTime": "2026-12-23T20:11:39+0000",
+    "addedAt": "2026-12-23T20:14:31.842Z",
+    "url": "https://www.upwork.com/jobs/~022135830683720977276",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022135830683720977276/apply/"
+  },
+  {
     "id": "2135782643287034607",
     "ciphertext": "~022135782643287034607",
     "title": "WordPress Local Service Sites, Repeatable Builds (Ongoing Work)",
