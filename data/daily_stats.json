@@ -1,53 +1,8 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "lastDigestSentDate": "2026-12-23",
-  "totalScanned": 29,
-  "matchedFilters": 6,
-  "byKeyword": {
-    "wordpress developer": 6
-  },
-  "topJobs": [
-    {
-      "title": "WordPress Local Service Sites, Repeatable Builds (Ongoing Work)",
-      "budget": "$18-$40/hr",
-      "score": 4099,
-      "url": "https://www.upwork.com/jobs/~022135782643287034607",
-      "addedAt": "2026-12-23T17:04:30.673Z"
-    },
-    {
-      "title": "WordPress Developer to Build Two New Sites in Divi 5 (Replacing Divi 4 Sites)",
-      "budget": "Fixed-price",
-      "score": 144,
-      "url": "https://www.upwork.com/jobs/~022135830683720977276",
-      "addedAt": "2026-12-23T20:14:30.324Z"
-    },
-    {
-      "title": "Website developer for local business sites, ongoing work",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022135751932052081532",
-      "addedAt": "2026-12-23T15:02:29.614Z"
-    },
-    {
-      "title": "WordPress website refresh",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022135838379785709609",
-      "addedAt": "2026-12-23T20:46:28.718Z"
-    },
-    {
-      "title": "Seeking a Visionary Web Designer to Create an Iconic, World-Class Website",
-      "budget": "Fixed-price",
-      "score": 96,
-      "url": "https://www.upwork.com/jobs/~022135555944198974277",
-      "addedAt": "2026-12-23T02:02:27.756Z"
-    },
-    {
-      "title": "Web Designer & Developer for Boutique Classic Automotive Dealership",
-      "budget": "Fixed-price",
-      "score": 0,
-      "url": "https://www.upwork.com/jobs/~022135737815767722821",
-      "addedAt": "2026-12-23T14:04:28.442Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
