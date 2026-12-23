@@ -1,12 +1,19 @@
 {
   "date": "2026-12-23",
   "lastDigestSentDate": "2026-12-22",
-  "totalScanned": 20,
-  "matchedFilters": 2,
+  "totalScanned": 21,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
+    {
+      "title": "Website developer for local business sites, ongoing work",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022135751932052081532",
+      "addedAt": "2026-12-23T15:02:29.614Z"
+    },
     {
       "title": "Seeking a Visionary Web Designer to Create an Iconic, World-Class Website",
       "budget": "Fixed-price",
