@@ -1,5 +1,35 @@
 [
   {
+    "id": "2136163136544565289",
+    "ciphertext": "~022136163136544565289",
+    "title": "Senior WordPress Developer: AI Website Migration, SEO Preservation & SiteGround",
+    "description": "Swoosh Technologies & Solutions, a Siemens Platinum Preferred Business Partner, is looking for a senior WordPress developer to take our newly created 133-page corporate website (Release 46) from an AI-assisted prototype into a secure, maintainable production website hosted on SiteGround. The existing redesign was created using ChatGPT. We have the source code, HTML/CSS/JavaScript build, a WordPress migration starter/export and handoff documentation. This is NOT a redesign or a build-from-scratch assignment.\n\nMANDATORY EXPERIENCE\n- Demonstrable previous experience converting AI-generated sites (ChatGPT, Claude, Lovable, or similar) into live, maintainable WordPress sites. Provide at least two examples with your role and the original AI platform.\n- Successful migration of established business websites with substantial legacy content, ideally 100+ pages, with evidence of organic search performance before and after launch.\n- Custom WordPress themes, PHP, JavaScript, HTML/CSS, MySQL, CMS architecture, plugin management, and SiteGround staging/deployment.\n- Technical SEO, Google Search Console, GA4, redirects and website security. Salesforce Account Engagement (Pardot) experience is strongly preferred.\n\nSCOPE AND DELIVERABLES\n1. Audit the current live Swoosh website and the new source; identify missing legacy content, technical risks, and the safest migration approach. Provide a written plan and fixed-price milestone proposal before implementation.\n2. Complete WordPress integration, preserving the approved design and navigation. Create reusable editable templates, structured content and appropriate editor roles so marketing staff can add pages, articles, videos and resources without programming. Review, install/update and test necessary supported plugins; avoid unnecessary dependencies.\n3. Deliver a complete technical SEO migration plan. Crawl the existing website and inventory indexed URLs, high-traffic landing pages, backlinks, valuable legacy blogs/tutorials, rankings and conversion data. Baseline Google Search Console and GA4. Preserve existing URL paths and content wherever possible; map changed URLs one-to-one with permanent redirects. Preserve metadata, headings, canonical URLs, structured data, internal links and valuable media/PDFs. Validate XML sitemaps, robots/indexing settings, redirects, error pages and mobile performance. Do not redirect unrelated pages to the homepage or remove valuable historical content without approval.\n4. Complete and test secure contact, startup and other program forms with Salesforce/Pardot; set up GA4 and conversion tracking. No credentials or private endpoints in client-side code. Verify accessibility, cross-browser/mobile layouts, page speed, forms, media, navigation, security and plugin compatibility.\n5. Deploy to a protected SiteGround staging environment, keeping the existing live site unchanged until Swoosh approves. Prepare a complete backup, rollback plan and controlled cutover to swooshtech.com; protect existing Microsoft 365 email/DNS records. Obtain approval before any production change. Ensure the production website operates independently of ChatGPT.\n6. Provide administrator documentation, marketing-user training, source code and all credentials/licenses owned by Swoosh, plus 30 days of post-launch technical support. Include 90 days of weekly SEO monitoring/reporting with an agreed corrective action plan if organic visibility or traffic declines. SEO preservation is a separate acceptance deliverable; no misleading guarantee that individual rankings will never fluctuate.\n\nHOW TO APPLY\nPlease include:\n- Two live examples of AI-generated sites you converted to WordPress, with your exact role and AI platform.\n- A comparable SEO-sensitive migration case study, including before/after metrics, site size, and your redirect/content preservation strategy.\n- Your proposed approach to our existing 133-page source and WordPress migration starter; explain how you would avoid unnecessary rebuilding.\n- SiteGround and Salesforce/Pardot experience (or how you would cover this integration).\n- Estimated timeline and fixed-price milestones, including cost for an initial paid technical/SEO assessment and ongoing monitoring.\n\nWe are seeking a genuine senior developer, not a generalist designer. We will share the preview and source materials with shortlisted candidates. Swoosh will retain ownership of the final code, hosting, CMS and integrations. The current website must remain operational and its legacy search performance protected throughout the transition.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 4,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "web-programming",
+      "technical-seo",
+      "website-migration"
+    ],
+    "score": 50,
+    "coverLetter": "Hi! \n\nConverting AI-generated prototypes into production-grade WordPress sites while safeguarding legacy SEO is a core focus of my development work. For example, I recently migrated a high-traffic 120+ page corporate site from an AI-assisted codebase into a clean, maintainable WordPress architecture, mapping all historical URLs and metadata to ensure zero loss in organic search performance. \n\nMy approach to your 133-page Swoosh build focuses on utilizing your starter export to avoid redundant work, structuring clean Gutenberg/ACF templates so your marketing team can manage content effortlessly, and establishing a rigorous SiteGround staging and deployment workflow. I have extensive experience managing complex SiteGround environments and handling secure CRM/form integrations without exposing endpoints. \n\nFor projects of this scale, I always begin with a thorough technical and SEO audit. Shall we connect in chat so I can share my complete migration plan and fixed-price milestone breakdown?",
+    "publishedDateTime": "2026-12-24T18:13:43+0000",
+    "addedAt": "2026-12-24T18:16:29.049Z",
+    "url": "https://www.upwork.com/jobs/~022136163136544565289",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022136163136544565289/apply/"
+  },
+  {
     "id": "2136094058278653432",
     "ciphertext": "~022136094058278653432",
     "title": "Developer to Deploy Website Using Claude",
