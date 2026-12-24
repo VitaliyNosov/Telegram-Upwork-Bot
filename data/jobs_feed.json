@@ -1,5 +1,34 @@
 [
   {
+    "id": "2135922487806143301",
+    "ciphertext": "~022135922487806143301",
+    "title": "WordPress/WooCommerce Developer for Large Catalog Import",
+    "description": "We need an experienced WordPress and WooCommerce developer to import approximately 4,000 products with 700,000 SKUs from an Excel spreadsheet into our existing e-commerce site. The work includes reviewing and organizing the data, setting up products, variations, attributes, pricing, and filters, and designing a scalable database structure that supports this catalog size without slowing performance. You should also make product data easy to manage from the WordPress backend, including future bulk updates, and ensure proper integration with our existing Amazon AWS infrastructure. Before launch, you will test the import in a staging environment for accuracy, search performance, and site speed, and provide clear documentation for ongoing maintenance.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 5,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "woocommerce",
+      "php",
+      "wp-ecommerce"
+    ],
+    "score": 50,
+    "coverLetter": "Hi! Handling a massive catalog of 4,000 products and 700,000 SKUs requires serious database optimization to ensure your site doesn't crawl to a halt. \n\nI specialize in high-traffic WooCommerce performance optimization and complex database architecture. I can help you clean and structure your Excel data, correctly map variations and attributes, and implement a scalable database schema designed specifically for heavy loads. Crucially, I have experience working with AWS infrastructure and will ensure your staging environment is thoroughly tested for search performance and speed before anything touches production. \n\nYou can review my recent WordPress work at https://www.snopud.com/, which required managing extensive data and performance optimization. \n\nWhat format is the current Excel data in, and are you currently using AWS RDS for the database backend? Let's connect to map out the import strategy.",
+    "publishedDateTime": "2026-12-24T02:28:28+0000",
+    "addedAt": "2026-12-24T02:32:30.972Z",
+    "url": "https://www.upwork.com/jobs/~022135922487806143301",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022135922487806143301/apply/"
+  },
+  {
     "id": "2135905496016882972",
     "ciphertext": "~022135905496016882972",
     "title": "WordPress and Elementor Pro Developer Needed",
