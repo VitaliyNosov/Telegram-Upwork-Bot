@@ -1,46 +1,8 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "lastDigestSentDate": "2026-12-24",
-  "totalScanned": 25,
-  "matchedFilters": 5,
-  "byKeyword": {
-    "wordpress developer": 5
-  },
-  "topJobs": [
-    {
-      "title": "Website Developer D2C",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022135887421978830889",
-      "addedAt": "2026-12-23T23:58:29.175Z"
-    },
-    {
-      "title": "Developer to Deploy Website Using Claude",
-      "budget": "Fixed-price",
-      "score": 96,
-      "url": "https://www.upwork.com/jobs/~022136094058278653432",
-      "addedAt": "2026-12-24T13:42:40.230Z"
-    },
-    {
-      "title": "WordPress and Elementor Pro Developer Needed",
-      "budget": "Fixed-price",
-      "score": 93,
-      "url": "https://www.upwork.com/jobs/~022135905496016882972",
-      "addedAt": "2026-12-24T01:10:29.302Z"
-    },
-    {
-      "title": "WordPress/WooCommerce Developer for Large Catalog Import",
-      "budget": "Fixed-price",
-      "score": 50,
-      "url": "https://www.upwork.com/jobs/~022135922487806143301",
-      "addedAt": "2026-12-24T02:32:27.995Z"
-    },
-    {
-      "title": "Senior WordPress Developer: AI Website Migration, SEO Preservation & SiteGround",
-      "budget": "Fixed-price",
-      "score": 50,
-      "url": "https://www.upwork.com/jobs/~022136163136544565289",
-      "addedAt": "2026-12-24T18:16:27.939Z"
-    }
-  ]
+  "totalScanned": 1,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
