@@ -1,10 +1,10 @@
 {
   "date": "2026-12-24",
   "lastDigestSentDate": "2026-12-23",
-  "totalScanned": 4,
-  "matchedFilters": 1,
+  "totalScanned": 5,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022135887421978830889",
       "addedAt": "2026-12-23T23:58:29.175Z"
+    },
+    {
+      "title": "WordPress and Elementor Pro Developer Needed",
+      "budget": "Fixed-price",
+      "score": 93,
+      "url": "https://www.upwork.com/jobs/~022135905496016882972",
+      "addedAt": "2026-12-24T01:10:29.302Z"
     }
   ]
 }

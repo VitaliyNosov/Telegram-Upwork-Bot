@@ -1,5 +1,32 @@
 [
   {
+    "id": "2135905496016882972",
+    "ciphertext": "~022135905496016882972",
+    "title": "WordPress and Elementor Pro Developer Needed",
+    "description": "Project Overview\nWe are looking for an experienced WordPress and Elementor Pro developer to build a dynamic, geo-targeted project review system on our existing WordPress website. When we publish a new client project review blog post, the site needs to automatically format local SEO elements, display a neighborhood map on the post, add the review card to a homepage carousel, and drop a corresponding pin onto an interactive homepage map.\n\nScope of Work & Deliverables\n1. Advanced Custom Fields (ACF) Setup\nConfigure ACF on standard WordPress Posts (or a dedicated review category/post type) with custom fields for project_city, project_state (default: NV), project_zip, and a Google Map/address location field to power automated map pinning.\n\n2. Elementor Pro Single Post Template\nBuild a clean, responsive Single Post template in Elementor Theme Builder matching our existing brand styling.\nStructure the layout to support our content sections (Project Summary, About BSSI/Client Review Quote, and Call to Action).\nConnect dynamic ACF tags to auto-generate geo-targeted image captions (e.g., \"Completed project in [City], NV [ZIP]\").\nEmbed Elementor’s Google Maps widget dynamically linked to project_zip so each post displays a map pin for that project's neighborhood.\n\n3. Homepage Loop Carousel (Elementor Pro)\nDesign a custom Loop Item template featuring the post's featured image, dynamic location tags, a review snippet, and a link to the full post.\nConfigure an Elementor Pro Loop Carousel widget on the homepage to showcase these client reviews cleanly across desktop, tablet, and mobile.\n\n4. Automated Multi-Pin Map Integration\nInstall and configure WP Go Maps Pro (or an equivalent ACF-compatible mapping plugin) directly above the homepage Loop Carousel.\nConnect the map's data source to our WordPress posts and ACF location fields so that publishing a new review post automatically generates a clickable map pin with an info window (title, photo, excerpt, and link).\nAssist with connecting our Google Maps API keys if needed.\n\n5. Testing & Handoff\nPublish 2 test posts to verify that dynamic captions, single-post maps, homepage carousel cards, and multi-pin map markers update automatically without manual map editing.\n\nProvide a brief 5-minute Loom video or written checklist showing our team how to publish a new review post using the custom fields.\n\n\nRequired Qualifications\nProven portfolio building custom templates with Elementor Pro Theme Builder and Loop Builder.\nHands-on experience pairing Advanced Custom Fields (ACF) with Elementor Dynamic Tags.\nExperience integrating dynamic multi-pin maps (such as WP Go Maps Pro) and configuring Google Maps APIs.\nStrong understanding of mobile responsiveness, clean CSS, and fast page-load best practices.\n\nBudget & Timeline\nEstimated Effort: 6–10 hours\nTarget Budget: $750  (fixed-price)\nTimeline: Complete within 1 week of kickoff.\n\nHow to Apply\nPlease include:\nLinks to 1–2 WordPress websites where you built custom Elementor Loop templates using ACF dynamic fields.\nConfirmation of whether you have worked with WP Go Maps Pro (or similar ACF-to-map plugins) and Google Maps API setup.\n\nYour estimated turnaround time and fixed-price quote (please note whether plugin licenses are included or if we should purchase them directly).\n\n\nEstimated Time Breakdown\nACF Setup & Data Structure (1–1.5 hours): Installing ACF, creating the custom fields (project_city, project_state, project_zip, plus a Google Map/coordinate field for the multi-pin map), and setting post-type rules.\n\nSingle Post Template in Elementor (2–3 hours): Building the blog post layout in Theme Builder, connecting dynamic tags for the H1, body sections, auto-generated image captions, and the single-pin neighborhood map.\n\nHomepage Loop Item & Carousel (1.5–2 hours): Designing the custom Loop Item card (featured image, dynamic location tags, review snippet) and configuring the responsive Loop Carousel widget on the homepage.\n\nAutomated Multi-Pin Map Integration (1.5–2.5 hours): Setting up WP Go Maps Pro, linking it to your ACF location fields, styling the map/info windows, and embedding it above the homepage carousel.\n\nTesting & Mobile Optimization (1 hour): Publishing 1–2 dummy posts to verify that dynamic captions, auto-pinning, and mobile layouts work seamlessly.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.63,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 19,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "elementor"
+    ],
+    "score": 93,
+    "coverLetter": "Hi! Yes, I have extensive experience working with WP Go Maps Pro, Google Maps API setup, and pairing Advanced Custom Fields (ACF) with Elementor Pro's Theme Builder and Loop Carousel. \n\nYour requirement to automate a geo-targeted review system is right in my wheelhouse. I frequently build advanced custom post structures using ACF and connect them dynamically to Elementor templates, ensuring that everything from single-post neighborhood maps to homepage multi-pin maps and loop carousels updates automatically upon publishing. You can see examples of my custom WordPress work here: https://www.thelifeyoucansave.org/ and https://www.seeintl.org/.\n\nFor this scope, I can complete the setup, testing, and Loom handoff video within your 1-week timeline. My fixed-price quote is $750. Please note that client-provided plugin licenses (such as WP Go Maps Pro and Elementor Pro) should be supplied by your team, or I can purchase them on your behalf as an additional line item. \n\nWhen would you like to kick this off?",
+    "publishedDateTime": "2026-12-24T01:08:53+0000",
+    "addedAt": "2026-12-24T01:10:31.101Z",
+    "url": "https://www.upwork.com/jobs/~022135905496016882972",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022135905496016882972/apply/"
+  },
+  {
     "id": "2135887421978830889",
     "ciphertext": "~022135887421978830889",
     "title": "Website Developer D2C",
