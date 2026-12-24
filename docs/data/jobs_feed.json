@@ -1,5 +1,34 @@
 [
   {
+    "id": "2136094058278653432",
+    "ciphertext": "~022136094058278653432",
+    "title": "Developer to Deploy Website Using Claude",
+    "description": "I need a developer to walk me through deploying a website using Claude. The work includes setting up the deployment process, helping with any configuration steps, and guiding me through the setup so I can understand how everything works. I’m looking for someone who can explain things clearly and support me through the process step by step.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.82,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 81,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "web-programming",
+      "html"
+    ],
+    "score": 96,
+    "coverLetter": "Hi! I can help you deploy your website using Claude and guide you through every step of the setup, configuration, and deployment process so you fully understand how it works. \n\nWith extensive experience in WordPress, PHP, and web development (including managing server environments and deployments using tools like Git and WP-CLI), I specialize in breaking down technical workflows into clear, easy-to-follow steps. Whether we are setting up environments, handling configuration files, or executing the deployment pipeline, I'll make sure you feel completely confident managing the process yourself.\n\nYou can check out some of my recent production deployments and builds like https://www.thelifeyoucansave.org/ to see the quality of work I deliver.\n\nWhat hosting environment or tech stack are we deploying to? Let’s chat to get started!",
+    "publishedDateTime": "2026-12-24T13:38:09+0000",
+    "addedAt": "2026-12-24T13:42:43.915Z",
+    "url": "https://www.upwork.com/jobs/~022136094058278653432",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022136094058278653432/apply/"
+  },
+  {
     "id": "2135922487806143301",
     "ciphertext": "~022135922487806143301",
     "title": "WordPress/WooCommerce Developer for Large Catalog Import",
