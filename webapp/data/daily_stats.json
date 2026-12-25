@@ -1,10 +1,10 @@
 {
   "date": "2026-12-25",
   "lastDigestSentDate": "2026-12-25",
-  "totalScanned": 17,
-  "matchedFilters": 1,
+  "totalScanned": 18,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 3100,
       "url": "https://www.upwork.com/jobs/~022136546484371286179",
       "addedAt": "2026-12-25T19:39:06.974Z"
+    },
+    {
+      "title": "New coaching wordpress website",
+      "budget": "Fixed-price",
+      "score": 149,
+      "url": "https://www.upwork.com/jobs/~022136568628030859305",
+      "addedAt": "2026-12-25T21:07:07.430Z"
     }
   ]
 }

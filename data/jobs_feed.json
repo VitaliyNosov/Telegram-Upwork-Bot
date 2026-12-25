@@ -1,5 +1,31 @@
 [
   {
+    "id": "2136568628030859305",
+    "ciphertext": "~022136568628030859305",
+    "title": "New coaching wordpress website",
+    "description": "I need a new WordPress website built for a client. We have the URL. She will send me the photos, logo and content and page list. It needs a WooCommerce shop too. I need a quick clean design and I can show you the branding, etc.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Australia",
+      "totalFeedback": 4.95,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 283,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress-website"
+    ],
+    "score": 149,
+    "coverLetter": "Hi! \n\nI can help you build this new coaching website and integrate a clean, fully functional WooCommerce shop based on your client's branding, logo, and content. \n\nWith extensive experience in custom WordPress development and WooCommerce setups, I focus on delivering sleek, professional sites quickly and efficiently. I'll ensure the layout looks great, performs well, and handles products and checkouts seamlessly. You can review some of my recent WordPress work here: https://about.offerup.com/\n\nLet's chat about the branding details and your timeline. Do you already have a preferred page structure in mind, or would you like me to help map it out once we review the content?\n\nBest,\nWordPress Developer",
+    "publishedDateTime": "2026-12-25T21:03:53+0000",
+    "addedAt": "2026-12-25T21:07:11.404Z",
+    "url": "https://www.upwork.com/jobs/~022136568628030859305",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022136568628030859305/apply/"
+  },
+  {
     "id": "2136546484371286179",
     "ciphertext": "~022136546484371286179",
     "title": "WordPress Website Updates – Minor Design & Content Changes",
