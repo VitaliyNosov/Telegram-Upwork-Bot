@@ -1,25 +1,8 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "lastDigestSentDate": "2026-12-25",
-  "totalScanned": 18,
-  "matchedFilters": 2,
-  "byKeyword": {
-    "wordpress developer": 2
-  },
-  "topJobs": [
-    {
-      "title": "WordPress Website Updates – Minor Design & Content Changes",
-      "budget": "$15-$30/hr",
-      "score": 3100,
-      "url": "https://www.upwork.com/jobs/~022136546484371286179",
-      "addedAt": "2026-12-25T19:39:06.974Z"
-    },
-    {
-      "title": "New coaching wordpress website",
-      "budget": "Fixed-price",
-      "score": 149,
-      "url": "https://www.upwork.com/jobs/~022136568628030859305",
-      "addedAt": "2026-12-25T21:07:07.430Z"
-    }
-  ]
+  "totalScanned": 1,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
