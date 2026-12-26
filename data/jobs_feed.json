@@ -1,5 +1,34 @@
 [
   {
+    "id": "2136643138950008092",
+    "ciphertext": "~022136643138950008092",
+    "title": "Custom Concert Ticketing Checkout System",
+    "description": "Need a custom checkout system for midsize venues with custom seating maps. The solution should support ticket sales, seat selection, and order management, and integrate with Square or an existing POS system. The platform should be easy to use for both staff and customers, with clear order tracking and reporting. Looking for a reliable freelancer who can build a scalable solution and help ensure a smooth ticketing experience for events.",
+    "isHourly": true,
+    "hourlyBudgetMin": 12,
+    "hourlyBudgetMax": 28,
+    "budgetDisplay": "$12 - $28/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.67,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 33,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "php",
+      "javascript",
+      "mysql",
+      "wordpress"
+    ],
+    "score": 2893,
+    "coverLetter": "Hi! Building a scalable custom ticketing and seat-selection checkout for midsize venues is right in my wheelhouse. \n\nWith extensive experience in WordPress, PHP, MySQL, and custom API integrations (including payment gateways like Square), I can build a seamless, user-friendly system for both your customers and staff. Whether it's managing interactive seating maps, processing ticket sales, or setting up robust order tracking and reporting, I focus on writing clean, high-performance code that ensures a smooth checkout experience under high traffic. \n\nYou can check out some of my complex WordPress and custom development work here: https://www.snopud.com/\n\nAre you leaning toward building this natively in WordPress with custom plugins/ACF, or utilizing a specific headless approach to integrate with your existing POS? Let’s chat about the best architecture for your venues.",
+    "publishedDateTime": "2026-12-26T01:59:58+0000",
+    "addedAt": "2026-12-26T02:03:11.965Z",
+    "url": "https://www.upwork.com/jobs/~022136643138950008092",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022136643138950008092/apply/"
+  },
+  {
     "id": "2136568628030859305",
     "ciphertext": "~022136568628030859305",
     "title": "New coaching wordpress website",

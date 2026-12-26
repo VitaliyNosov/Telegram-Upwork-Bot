@@ -1,8 +1,18 @@
 {
   "date": "2026-12-26",
   "lastDigestSentDate": "2026-12-25",
-  "totalScanned": 5,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 6,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Custom Concert Ticketing Checkout System",
+      "budget": "$12-$28/hr",
+      "score": 2893,
+      "url": "https://www.upwork.com/jobs/~022136643138950008092",
+      "addedAt": "2026-12-26T02:03:08.214Z"
+    }
+  ]
 }
