@@ -1,10 +1,10 @@
 {
   "date": "2026-12-26",
   "lastDigestSentDate": "2026-12-25",
-  "totalScanned": 17,
-  "matchedFilters": 1,
+  "totalScanned": 18,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 2893,
       "url": "https://www.upwork.com/jobs/~022136643138950008092",
       "addedAt": "2026-12-26T02:03:08.214Z"
+    },
+    {
+      "title": "Website Developer for Consulting Business",
+      "budget": "Fixed-price",
+      "score": 0,
+      "url": "https://www.upwork.com/jobs/~022136885692734597283",
+      "addedAt": "2026-12-26T18:05:37.801Z"
     }
   ]
 }

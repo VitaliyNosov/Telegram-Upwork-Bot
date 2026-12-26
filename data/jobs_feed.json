@@ -1,5 +1,33 @@
 [
   {
+    "id": "2136885692734597283",
+    "ciphertext": "~022136885692734597283",
+    "title": "Website Developer for Consulting Business",
+    "description": "Hello everyone,\n\nI’m looking for an experienced website developer to design and launch a professional website for a clinical research consulting company.\n\nRequirements include:\n- A modern corporate website of approximately 6–8 pages\n- WordPress or Squarespace development\n- Branding and visual identity refinement\n- Mobile-friendly, responsive design\n- On-page SEO and basic AI search visibility optimization\n- Google Analytics and Search Console integration\n- Contact and business inquiry forms\n- Full website ownership and administrative access upon completion\n\nThe domain, website content, proposed structure, corporate brochure, and initial branding concept are already prepared.\n\nExperience with healthcare, life sciences, or professional consulting websites is preferred.\n\nIf interested, please share your portfolio, an estimated fixed-price quote, your expected timeline, and any recurring hosting or maintenance charges.\n\nI’m looking for quality work at a competitive price, with the potential for an ongoing professional relationship.\n\nThank you!",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 3,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-programming",
+      "web-design",
+      "html5"
+    ],
+    "score": 0,
+    "coverLetter": "Hi! I specialize in building professional, high-performance WordPress sites for consulting and research organizations, and I would love to help launch your clinical research platform.\n\nGiven that you have your branding and content ready, I can focus on a clean, responsive development process that prioritizes site speed and SEO. I have significant experience building professional sites for organizations like The Life You Can Save (https://www.thelifeyoucansave.org/), where I focused on clear information architecture and mobile responsiveness—perfect for the corporate look you need. I will ensure all technical integrations like Google Analytics and Search Console are set up correctly from day one.\n\nFor a 6–8 page site, I estimate a timeline of [Insert Number] weeks with a fixed price of $[Insert Price]. I do not charge recurring hosting fees, as I believe in full client ownership.\n\nAre you available for a brief chat to discuss your design preferences?",
+    "publishedDateTime": "2026-12-26T18:03:49+0000",
+    "addedAt": "2026-12-26T18:05:40.045Z",
+    "url": "https://www.upwork.com/jobs/~022136885692734597283",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022136885692734597283/apply/"
+  },
+  {
     "id": "2136643138950008092",
     "ciphertext": "~022136643138950008092",
     "title": "Custom Concert Ticketing Checkout System",
