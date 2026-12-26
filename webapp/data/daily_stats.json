@@ -1,39 +1,8 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "lastDigestSentDate": "2026-12-26",
-  "totalScanned": 23,
-  "matchedFilters": 4,
-  "byKeyword": {
-    "wordpress developer": 4
-  },
-  "topJobs": [
-    {
-      "title": "Custom Concert Ticketing Checkout System",
-      "budget": "$12-$28/hr",
-      "score": 2893,
-      "url": "https://www.upwork.com/jobs/~022136643138950008092",
-      "addedAt": "2026-12-26T02:03:08.214Z"
-    },
-    {
-      "title": "EXPERT WANTED : Accounting Firm WP Elementor Edits",
-      "budget": "Fixed-price",
-      "score": 91,
-      "url": "https://www.upwork.com/jobs/~022136908729188363077",
-      "addedAt": "2026-12-26T19:39:19.087Z"
-    },
-    {
-      "title": "Build a Unique E-Commerce Website for Peptides",
-      "budget": "Fixed-price",
-      "score": 50,
-      "url": "https://www.upwork.com/jobs/~022136935905054025769",
-      "addedAt": "2026-12-26T21:27:09.391Z"
-    },
-    {
-      "title": "Website Developer for Consulting Business",
-      "budget": "Fixed-price",
-      "score": 0,
-      "url": "https://www.upwork.com/jobs/~022136885692734597283",
-      "addedAt": "2026-12-26T18:05:37.801Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
