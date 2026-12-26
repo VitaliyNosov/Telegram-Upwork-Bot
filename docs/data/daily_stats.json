@@ -1,10 +1,10 @@
 {
   "date": "2026-12-26",
   "lastDigestSentDate": "2026-12-25",
-  "totalScanned": 20,
-  "matchedFilters": 2,
+  "totalScanned": 21,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 2893,
       "url": "https://www.upwork.com/jobs/~022136643138950008092",
       "addedAt": "2026-12-26T02:03:08.214Z"
+    },
+    {
+      "title": "EXPERT WANTED : Accounting Firm WP Elementor Edits",
+      "budget": "Fixed-price",
+      "score": 91,
+      "url": "https://www.upwork.com/jobs/~022136908729188363077",
+      "addedAt": "2026-12-26T19:39:19.087Z"
     },
     {
       "title": "Website Developer for Consulting Business",
