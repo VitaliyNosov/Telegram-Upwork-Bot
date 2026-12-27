@@ -1,10 +1,10 @@
 {
   "date": "2026-12-27",
   "lastDigestSentDate": "2026-12-26",
-  "totalScanned": 7,
-  "matchedFilters": 2,
+  "totalScanned": 8,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
     {
@@ -20,6 +20,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022137117779513272483",
       "addedAt": "2026-12-27T09:29:10.079Z"
+    },
+    {
+      "title": "Website Development (Pack Opening)",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022137132513139887388",
+      "addedAt": "2026-12-27T10:27:08.515Z"
     }
   ]
 }
