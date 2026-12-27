@@ -1,10 +1,10 @@
 {
   "date": "2026-12-27",
   "lastDigestSentDate": "2026-12-26",
-  "totalScanned": 5,
-  "matchedFilters": 1,
+  "totalScanned": 6,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 150,
       "url": "https://www.upwork.com/jobs/~022136994040426915881",
       "addedAt": "2026-12-27T01:15:09.820Z"
+    },
+    {
+      "title": "WordPress & Elementor Developer- $400 Per Website - Ongoing Projects",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022137117779513272483",
+      "addedAt": "2026-12-27T09:29:10.079Z"
     }
   ]
 }
