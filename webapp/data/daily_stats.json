@@ -1,8 +1,18 @@
 {
   "date": "2026-12-28",
   "lastDigestSentDate": "2026-12-27",
-  "totalScanned": 0,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 1,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "WordPress Website Redesign & SEO Optimization – Established Florida Service Company",
+      "budget": "$10-$40/hr",
+      "score": 4100,
+      "url": "https://www.upwork.com/jobs/~022137318256821766895",
+      "addedAt": "2026-12-27T22:45:06.994Z"
+    }
+  ]
 }
