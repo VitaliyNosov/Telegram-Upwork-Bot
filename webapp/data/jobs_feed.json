@@ -1,5 +1,33 @@
 [
   {
+    "id": "2137246017016565020",
+    "ciphertext": "~022137246017016565020",
+    "title": "Website designer for a UK corporate and contractor accommodation business",
+    "description": "We are rebuilding a UK contractor and corporate accommodation website and want a high-calibre designer-developer who has built booking or enquiry sites for hospitality, serviced apartments or B2B services.\n\nThe site must win business bookings from contracts managers, power-station operators and firms bringing workers in from abroad. It needs a clean, professional white design, a quote and enquiry flow for company bookings, policy and FAQ pages, and strong mobile performance. We will supply the content and brand colours.\n\nDeliverables:\n- A responsive multi-page website (home, about, why choose us, FAQs, guest arrival, contact, policy pages, audience pages).\n- A quote request form for companies booking multiple rooms, plus a waiting-list option.\n- Fast, accessible, mobile-first build that we can edit and host ourselves.\n- Your suggestions for features that win direct bookings.\n\nPlease include links to two live sites you built and say what you would improve on a typical accommodation site. Generic replies will be ignored; we read every proposal for evidence of real experience.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United Kingdom",
+      "totalFeedback": 4.97,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 138,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-design",
+      "wordpress",
+      "responsive-design"
+    ],
+    "score": 99,
+    "coverLetter": "Hi! A typical accommodation or serviced apartment site often suffers from clunky booking forms and poor mobile quote flows—what I would improve is streamlining the multi-room enquiry process into an instant, frictionless B2B quote journey that converts contracts managers immediately. \n\nI’m a WordPress developer with extensive experience building responsive, high-performance sites tailored for hospitality and corporate services. I can deliver a clean, professional, mobile-first build complete with a customized multi-room quote request form, waiting-list functionality, and an easily manageable backend so your team can update content effortlessly. \n\nTwo live sites I've built:\n- https://www.seeintl.org/\n- https://www.cchpca.org/\n\nTo boost direct B2B bookings, I’d also recommend implementing conditional logic on the enquiry form to capture length-of-stay and worker headcount dynamically. \n\nWhen are you looking to kick off the rebuild?",
+    "publishedDateTime": "2026-12-27T17:55:35+0000",
+    "addedAt": "2026-12-27T17:57:09.482Z",
+    "url": "https://www.upwork.com/jobs/~022137246017016565020",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022137246017016565020/apply/"
+  },
+  {
     "id": "2137212549459185144",
     "ciphertext": "~022137212549459185144",
     "title": "WordPress sales page",
