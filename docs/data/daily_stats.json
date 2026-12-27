@@ -1,10 +1,10 @@
 {
   "date": "2026-12-27",
   "lastDigestSentDate": "2026-12-26",
-  "totalScanned": 14,
-  "matchedFilters": 4,
+  "totalScanned": 15,
+  "matchedFilters": 5,
   "byKeyword": {
-    "wordpress developer": 4
+    "wordpress developer": 5
   },
   "topJobs": [
     {
@@ -27,6 +27,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022137132513139887388",
       "addedAt": "2026-12-27T10:27:08.515Z"
+    },
+    {
+      "title": "WordPress sales page",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022137212549459185144",
+      "addedAt": "2026-12-27T15:45:11.180Z"
     },
     {
       "title": "SEO-Optimized Website for Parking Company",

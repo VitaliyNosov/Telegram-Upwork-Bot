@@ -1,5 +1,34 @@
 [
   {
+    "id": "2137212549459185144",
+    "ciphertext": "~022137212549459185144",
+    "title": "WordPress sales page",
+    "description": "Thank you for taking a look.\n\nWe are looking for someone experienced in WordPress sales pages. \n\nThat is the #1 requirement. You will need to provide samples of your WordPress sales pages to be considered. \n\nA sales page is the primary way our clients will transact business with us and we cannot emphasize how important it is that we have the right person.\n\nThe page needs to show three service packages, each with a fixed price. A fourth option will be for them to buy 30min blocks of time for a fixed price, in this case, they can buy multiples of those.\n\nDesign of the page must be persuasive and strongly emphasize (visually) the 3rd option which is the premium service. \n\nReply with your WordPress sales pages, your price, and your opinion as to why our main page loads so slow: www.freetimemastermind.com\n\nThank you.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.99,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 90,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "landing-pages",
+      "web-design",
+      "web-programming"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! Regarding www.freetimemastermind.com, the main reason it loads slowly is likely unoptimized images, bloated page builder assets, and a lack of proper server-side caching and database query optimization—all things I fix regularly. \n\nI specialize in high-converting WordPress sales and landing pages, complete with custom pricing tables, tiered service packages, and quantity selectors for time blocks. I make sure the layout visually highlights your target option—like your 3rd tier—using persuasive design principles and clean, fast-loading code. \n\nYou can see an example of my work here: https://www.thelifeyoucansave.org/\n\nMy price for building this optimized sales page is $450, completed within 3 days. \n\nWhen would be a good time to discuss the details?",
+    "publishedDateTime": "2026-12-27T15:42:42+0000",
+    "addedAt": "2026-12-27T15:45:15.174Z",
+    "url": "https://www.upwork.com/jobs/~022137212549459185144",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022137212549459185144/apply/"
+  },
+  {
     "id": "2137171336770484158",
     "ciphertext": "~022137171336770484158",
     "title": "SEO-Optimized Website for Parking Company",
