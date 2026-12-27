@@ -1,53 +1,8 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "lastDigestSentDate": "2026-12-27",
-  "totalScanned": 22,
-  "matchedFilters": 6,
-  "byKeyword": {
-    "wordpress developer": 6
-  },
-  "topJobs": [
-    {
-      "title": "WordPress Developer for Stripe Integration",
-      "budget": "Fixed-price",
-      "score": 150,
-      "url": "https://www.upwork.com/jobs/~022136994040426915881",
-      "addedAt": "2026-12-27T01:15:09.820Z"
-    },
-    {
-      "title": "WordPress & Elementor Developer- $400 Per Website - Ongoing Projects",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022137117779513272483",
-      "addedAt": "2026-12-27T09:29:10.079Z"
-    },
-    {
-      "title": "Website Development (Pack Opening)",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022137132513139887388",
-      "addedAt": "2026-12-27T10:27:08.515Z"
-    },
-    {
-      "title": "WordPress sales page",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022137212549459185144",
-      "addedAt": "2026-12-27T15:45:11.180Z"
-    },
-    {
-      "title": "Website designer for a UK corporate and contractor accommodation business",
-      "budget": "Fixed-price",
-      "score": 99,
-      "url": "https://www.upwork.com/jobs/~022137246017016565020",
-      "addedAt": "2026-12-27T17:57:08.026Z"
-    },
-    {
-      "title": "SEO-Optimized Website for Parking Company",
-      "budget": "Fixed-price",
-      "score": 0,
-      "url": "https://www.upwork.com/jobs/~022137171336770484158",
-      "addedAt": "2026-12-27T13:01:08.793Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
