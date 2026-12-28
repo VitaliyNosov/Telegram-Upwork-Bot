@@ -1,5 +1,34 @@
 [
   {
+    "id": "2137663425312585662",
+    "ciphertext": "~022137663425312585662",
+    "title": "WordPress Maintenance Specialist for WP Engine",
+    "description": "We are seeking a careful WordPress specialist to take responsibility for technical maintenance of an established scoliosis practice website hosted on WP Engine:\n\nThis is a paid 60-day maintenance trial, with a total fixed fee of $400 in two $200 milestones. It is not a redesign, a new website build or an SEO/advertising engagement. Heather, our office manager, will coordinate office-side checks and report issues. You will handle the agreed technical maintenance and documentation personally.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.92,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 52,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "web-programming",
+      "html"
+    ],
+    "score": 98,
+    "coverLetter": "Hi! \n\nI would love to help you maintain your scoliosis practice website and ensure everything runs smoothly on WP Engine. \n\nWith extensive experience in ongoing WordPress maintenance, database optimization, and performance troubleshooting, I handle updates, security hardening, and proactive debugging without breaking layouts or functionality. I frequently work with WP Engine environments and know how to keep critical practice sites fast, secure, and fully operational so your office manager Heather has complete peace of mind. \n\nYou can review some of my recent client work here: https://www.cchpca.org/\n\nAre there any specific recurring maintenance tasks or current plugin update bottlenecks you'd like me to look at first during the trial?",
+    "publishedDateTime": "2026-12-28T21:34:23+0000",
+    "addedAt": "2026-12-28T21:37:11.563Z",
+    "url": "https://www.upwork.com/jobs/~022137663425312585662",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022137663425312585662/apply/"
+  },
+  {
     "id": "2137645623312584398",
     "ciphertext": "~022137645623312584398",
     "title": "Course Landing Page Specialist Needed",
