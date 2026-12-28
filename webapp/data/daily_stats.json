@@ -1,10 +1,10 @@
 {
   "date": "2026-12-28",
   "lastDigestSentDate": "2026-12-27",
-  "totalScanned": 11,
-  "matchedFilters": 3,
+  "totalScanned": 12,
+  "matchedFilters": 4,
   "byKeyword": {
-    "wordpress developer": 3
+    "wordpress developer": 4
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 4100,
       "url": "https://www.upwork.com/jobs/~022137318256821766895",
       "addedAt": "2026-12-27T22:45:06.994Z"
+    },
+    {
+      "title": "WordPress Domain Renewal Assistance",
+      "budget": "$7-$30/hr",
+      "score": 3100,
+      "url": "https://www.upwork.com/jobs/~022137551108166188170",
+      "addedAt": "2026-12-28T14:11:06.630Z"
     },
     {
       "title": "Website Maintenance and Content Update Specialist for Management Consulting Firm",

@@ -1,5 +1,34 @@
 [
   {
+    "id": "2137551108166188170",
+    "ciphertext": "~022137551108166188170",
+    "title": "WordPress Domain Renewal Assistance",
+    "description": "I need help renewing my WordPress domain, which I forgot to renew this year. I have been using the account for about a year, and the only email on file is the one I use to log in. I am unable to complete the renewal process on my own and need someone to guide me through the steps or handle the renewal directly. Please let me know if you can help and what information or access I will need to provide.",
+    "isHourly": true,
+    "hourlyBudgetMin": 7,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$7 - $30/hr",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 2,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "web-hosting",
+      "cpanel"
+    ],
+    "score": 3100,
+    "coverLetter": "Hi! \n\nI can help you get your domain renewed quickly before it risks being picked up by a domain broker or expiring permanently. Having managed numerous domain migrations, DNS settings, and cPanel hosting environments, I am very familiar with the recovery and renewal process when access or emails are restricted.\n\nTo get started, we will just need to locate the actual registrar where the domain was originally purchased (such as GoDaddy, Namecheap, Bluehost, etc.) and verify ownership through your billing details or cPanel/hosting records if they are bundled together. I can guide you through each step or handle the renewal directly once we identify the registrar.\n\nWhenever you're ready, let me know what registrar or hosting panel your account is currently on, and we can jump in and secure your domain today.",
+    "publishedDateTime": "2026-12-28T14:07:57+0000",
+    "addedAt": "2026-12-28T14:11:10.262Z",
+    "url": "https://www.upwork.com/jobs/~022137551108166188170",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022137551108166188170/apply/"
+  },
+  {
     "id": "2137445931016648638",
     "ciphertext": "~022137445931016648638",
     "title": "EXPERT WANTED : Accounting Firm WP Elementor Edits",
