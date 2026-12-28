@@ -1,5 +1,34 @@
 [
   {
+    "id": "2137694871296800649",
+    "ciphertext": "~022137694871296800649",
+    "title": "Website Development and SEO Specialist",
+    "description": "- Website design and UI/UX improvements inspired by MyGolfSpy.\n- Homepage, single-article and product review layout improvements.\n- Gradual replacement of AI-generated images with original photography supplied by the client.\n- Technical SEO, keyword research and competitor analysis.\n- Existing article optimization and internal linking.\n- AI search optimization (GEO and AEO) for Google AI, ChatGPT, Bing and other search platforms.\n- Affiliate link verification, product matching and conversion optimization.\n- Research into direct golf brand partnerships and alternative affiliate programs.\n- Website maintenance, performance monitoring and technical troubleshooting.\n- Google Analytics, Google Search Console and Bing Webmaster Tools monitoring.\n- Weekly progress updates and monthly performance reporting.\nWork will be prioritized according to the agreed monthly plan. Significant design, content and product recommendation changes will require client approval before publication.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 9,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "seo",
+      "seo-keyword-research",
+      "web-programming",
+      "wordpress"
+    ],
+    "score": 100,
+    "coverLetter": "Hi!\n\nI can help elevate your golf review site by combining robust WordPress development, UX improvements, and technical SEO. \n\nWith extensive experience building and optimizing high-performing WordPress and WooCommerce websites—such as https://waapple.org/—I specialize in clean layouts, fast load times, and conversion optimization. Beyond UI/UX enhancements and affiliate link management, I handle technical SEO, performance monitoring, and search optimization to ensure your content ranks well on both traditional engines and emerging AI search platforms. \n\nI work systematically against agreed monthly plans and keep communication clear with weekly updates and structured reporting. \n\nWhat is your current biggest bottleneck for traffic or conversions right now? Let's discuss how we can prioritize the first month's plan.",
+    "publishedDateTime": "2026-12-28T23:39:11+0000",
+    "addedAt": "2026-12-28T23:43:08.601Z",
+    "url": "https://www.upwork.com/jobs/~022137694871296800649",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022137694871296800649/apply/"
+  },
+  {
     "id": "2137663425312585662",
     "ciphertext": "~022137663425312585662",
     "title": "WordPress Maintenance Specialist for WP Engine",
