@@ -1,5 +1,34 @@
 [
   {
+    "id": "2137637413130665098",
+    "ciphertext": "~022137637413130665098",
+    "title": "Fix Compromised Website",
+    "description": "Google has disapproved my ads due to a compromised website with malicious software detected. I need a freelancer to check the site, identify the issue, and fix the problem so the site is safe and ad approval can be restored. Please review the website, locate the source of the issue, remove or resolve the malicious content, and confirm the site is clean and functioning properly after the work is completed.",
+    "isHourly": true,
+    "hourlyBudgetMin": 20,
+    "hourlyBudgetMax": 45,
+    "budgetDisplay": "$20 - $45/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 9,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming",
+      "php",
+      "html"
+    ],
+    "score": 4600,
+    "coverLetter": "Hi! \n\nI can help you clean up your compromised website, remove the malicious code triggering Google's ad disapproval, and secure it against future attacks. \n\nAs a WordPress developer with extensive experience in malware removal and hacked site recovery, I regularly handle situations like this. My process includes a deep scan of your files and database, eliminating all injected scripts and backdoors, and applying security hardening so you can safely request a review and get your ads running again. \n\nCould you share your website URL so I can take a quick look and get started?",
+    "publishedDateTime": "2026-12-28T19:50:51+0000",
+    "addedAt": "2026-12-28T19:53:12.324Z",
+    "url": "https://www.upwork.com/jobs/~022137637413130665098",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022137637413130665098/apply/"
+  },
+  {
     "id": "2137617665567897874",
     "ciphertext": "~022137617665567897874",
     "title": "WordPress Website Maintenance Expert Needed – Long-Term Collaboration",
