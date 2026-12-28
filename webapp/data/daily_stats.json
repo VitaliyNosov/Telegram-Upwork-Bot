@@ -1,81 +1,8 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "lastDigestSentDate": "2026-12-28",
-  "totalScanned": 30,
-  "matchedFilters": 10,
-  "byKeyword": {
-    "wordpress developer": 10
-  },
-  "topJobs": [
-    {
-      "title": "Title: Web developer with strong GEO and SEO skills for a hand coded HTML site, ongoing",
-      "budget": "$30-$50/hr",
-      "score": 5100,
-      "url": "https://www.upwork.com/jobs/~022137643740257824543",
-      "addedAt": "2026-12-28T20:19:19.393Z"
-    },
-    {
-      "title": "Fix Compromised Website",
-      "budget": "$20-$45/hr",
-      "score": 4600,
-      "url": "https://www.upwork.com/jobs/~022137637413130665098",
-      "addedAt": "2026-12-28T19:53:07.312Z"
-    },
-    {
-      "title": "WordPress Website Redesign & SEO Optimization – Established Florida Service Company",
-      "budget": "$10-$40/hr",
-      "score": 4100,
-      "url": "https://www.upwork.com/jobs/~022137318256821766895",
-      "addedAt": "2026-12-27T22:45:06.994Z"
-    },
-    {
-      "title": "WordPress Domain Renewal Assistance",
-      "budget": "$7-$30/hr",
-      "score": 3100,
-      "url": "https://www.upwork.com/jobs/~022137551108166188170",
-      "addedAt": "2026-12-28T14:11:06.630Z"
-    },
-    {
-      "title": "Website Maintenance and Content Update Specialist for Management Consulting Firm",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022137321712012168910",
-      "addedAt": "2026-12-27T22:59:08.480Z"
-    },
-    {
-      "title": "WordPress Website Maintenance Expert Needed – Long-Term Collaboration",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022137617665567897874",
-      "addedAt": "2026-12-28T18:35:10.724Z"
-    },
-    {
-      "title": "Course Landing Page Specialist Needed",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022137645623312584398",
-      "addedAt": "2026-12-28T20:27:24.862Z"
-    },
-    {
-      "title": "WordPress Maintenance Specialist for WP Engine",
-      "budget": "Fixed-price",
-      "score": 98,
-      "url": "https://www.upwork.com/jobs/~022137663425312585662",
-      "addedAt": "2026-12-28T21:37:08.717Z"
-    },
-    {
-      "title": "EXPERT WANTED : Accounting Firm WP Elementor Edits",
-      "budget": "Fixed-price",
-      "score": 91,
-      "url": "https://www.upwork.com/jobs/~022137445931016648638",
-      "addedAt": "2026-12-28T07:11:10.584Z"
-    },
-    {
-      "title": "WordPress Website Development",
-      "budget": "Fixed-price",
-      "score": 0,
-      "url": "https://www.upwork.com/jobs/~022137599355347110780",
-      "addedAt": "2026-12-28T17:21:14.301Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
