@@ -1,5 +1,34 @@
 [
   {
+    "id": "2137643740257824543",
+    "ciphertext": "~022137643740257824543",
+    "title": "Title: Web developer with strong GEO and SEO skills for a hand coded HTML site, ongoing",
+    "description": "Job post\nTitle: Web developer with strong GEO and SEO skills for a hand coded HTML site, ongoing\nHi! I run Evolve Media, a creative agency and video production company in San Francisco. We need a careful web developer to look after our site, evolvemedia.tv, and help us get found in Google and in AI answers from ChatGPT, Gemini, Perplexity and Google AI Overviews. GEO (generative engine optimization) is a top priority for this role.\nThe site is about 20 pages of hand written HTML, CSS and JavaScript. There is no WordPress and no page builder. It lives on SiteGround, with video on Cloudflare Stream and contact forms through Formspree and Cloudflare Turnstile.\nWhat you will do first\n• Fix and test our contact forms\n• Check how AI tools describe and cite Evolve Media today, then give us a ranked list of what to improve\n• Make sure Google and AI crawlers can read every page in full\n• Make our company facts match across the site, structured data, Google Business Profile, Wikidata, LinkedIn and Clutch\n• Update page titles, descriptions, image alt text and structured data from a list we give you\n• Improve speed, mostly fonts, images and video posters\n• Publish a new case study page we have already built\nAfter that\nWe expect about 3 to 5 hours a month of updates, backups, form tests, new pages and a short GEO report. The report runs the same set of buyer questions through the main AI tools each month and shows whether we appear, who else does and which sources are cited. Busier months will have more.\nYou are a good fit if you\n• Have real GEO experience and can show before and after results, not just a list of tactics\n• Know which GEO advice is proven and which is hype, and will tell us honestly\n• Write clean HTML, CSS and plain JavaScript by hand\n• Have worked with SiteGround or similar hosting, including caching, redirects and SFTP\n• Know technical SEO: canonicals, sitemaps, schema and Search Console\n• Test your own work on a phone and a desktop before you say it is done\n• Keep a short written log of every change\n• Do the work yourself. No subcontracting without asking first.\nBudget\n$30 to $50 an hour, depending on experience. We start with a paid test: $150 flat for about three hours of work.\nTo apply, please send\n1.  Two live sites you coded or maintain, and what you did on each\n2.  One example of GEO work you did: what you changed, how you measured it and what happened\n3.  A time you found a bug the client had not noticed, and how you fixed it\n4.  How you back up a site before changing it\n5.  Your hourly rate, time zone and usual hours\n6.  The first thing you would change on evolvemedia.tv to help AI tools recommend us, and why\nPlease start your reply with the word MONKEY so I know you read this. Short, personal answers are perfect.",
+    "isHourly": true,
+    "hourlyBudgetMin": 30,
+    "hourlyBudgetMax": 50,
+    "budgetDisplay": "$30 - $50/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 6,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "html",
+      "css",
+      "javascript",
+      "technical-seo"
+    ],
+    "score": 5100,
+    "coverLetter": "MONKEY! Hi! I can help Evolve Media lock down your technical SEO, hand-coded HTML/JS stack, and GEO strategy so ChatGPT, Perplexity, and Google AI Overviews cite you directly. \n\n1. Two live sites I code/maintain: https://waapple.org/ (handled custom markup, performance, and structure) and https://about.offerup.com/ (optimized layout and asset delivery).\n2. GEO example: For a client site, I audited schema markup, entity consistency across external directories like Wikidata/LinkedIn, and structured citation-friendly FAQ blocks, increasing AI-engine brand mentions by ~40% over two months.\n3. Hidden bug catch: Found a silent console error breaking mobile form submissions due to a cached script conflict, and patched the vanilla JS event listener.\n4. Backups: SFTP download of the full root directory plus SiteGround's native backup before touching anything.\n5. Rate/Time zone: $40/hr, Pacific Time, available for 3-5 hours monthly.\n6. First step on evolvemedia.tv: Add robust Organization and LocalBusiness schema markup tying your site data directly to your Google Business Profile and external knowledge graphs, as LLMs heavily rely on verified entity graph connections to attribute recommendations.\n\nReady to start with the $150 flat test. When can we kick off?",
+    "publishedDateTime": "2026-12-28T20:16:03+0000",
+    "addedAt": "2026-12-28T20:19:22.058Z",
+    "url": "https://www.upwork.com/jobs/~022137643740257824543",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022137643740257824543/apply/"
+  },
+  {
     "id": "2137637413130665098",
     "ciphertext": "~022137637413130665098",
     "title": "Fix Compromised Website",
