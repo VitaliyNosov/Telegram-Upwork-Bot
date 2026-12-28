@@ -1,10 +1,10 @@
 {
   "date": "2026-12-28",
   "lastDigestSentDate": "2026-12-28",
-  "totalScanned": 24,
-  "matchedFilters": 8,
+  "totalScanned": 25,
+  "matchedFilters": 9,
   "byKeyword": {
-    "wordpress developer": 8
+    "wordpress developer": 9
   },
   "topJobs": [
     {
@@ -48,6 +48,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022137617665567897874",
       "addedAt": "2026-12-28T18:35:10.724Z"
+    },
+    {
+      "title": "Course Landing Page Specialist Needed",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022137645623312584398",
+      "addedAt": "2026-12-28T20:27:24.862Z"
     },
     {
       "title": "EXPERT WANTED : Accounting Firm WP Elementor Edits",

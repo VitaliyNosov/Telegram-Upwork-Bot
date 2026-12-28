@@ -1,5 +1,34 @@
 [
   {
+    "id": "2137645623312584398",
+    "ciphertext": "~022137645623312584398",
+    "title": "Course Landing Page Specialist Needed",
+    "description": "I need someone to build a course landing page using my existing mentorship landing page as a base, but with a new structure, updated design, and copy improvements. The page should stay aligned with my brand template while being optimized for course sales. This is not just a development task—I need someone who understands how to create a compelling sales-focused landing page. The work must be completed before next week, so I’m looking for someone who can move quickly and deliver a polished final result.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.98,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 25,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-programming",
+      "web-design",
+      "wordpress",
+      "html5"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! I can help you quickly build a high-converting, sales-focused course landing page using your existing mentorship page as a solid base. \n\nWith deep experience in WordPress development, custom layouts, and conversion-focused design (as seen in projects like https://www.thelifeyoucansave.org/), I understand how to structure a page that not only aligns with your brand template but drives course sales. I can seamlessly handle the design updates, new structure, and copy integration to ensure a polished final result.\n\nI have open availability and can move quickly to deliver this before next week. \n\nCould you share your existing mentorship page and the new copy/structure notes so I can review them right away?",
+    "publishedDateTime": "2026-12-28T20:23:31+0000",
+    "addedAt": "2026-12-28T20:27:28.355Z",
+    "url": "https://www.upwork.com/jobs/~022137645623312584398",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022137645623312584398/apply/"
+  },
+  {
     "id": "2137643740257824543",
     "ciphertext": "~022137643740257824543",
     "title": "Title: Web developer with strong GEO and SEO skills for a hand coded HTML site, ongoing",
