@@ -1,53 +1,8 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "lastDigestSentDate": "2026-12-29",
-  "totalScanned": 45,
-  "matchedFilters": 6,
-  "byKeyword": {
-    "wordpress developer": 6
-  },
-  "topJobs": [
-    {
-      "title": "Elementor website fixes",
-      "budget": "$15-$30/hr",
-      "score": 3100,
-      "url": "https://www.upwork.com/jobs/~022137705269328710383",
-      "addedAt": "2026-12-29T00:23:09.090Z"
-    },
-    {
-      "title": "WooCommerce Customization:Sanitized PDF Export, & WeChat AI Integration, Email Automation",
-      "budget": "Fixed-price",
-      "score": 150,
-      "url": "https://www.upwork.com/jobs/~022137752294123780370",
-      "addedAt": "2026-12-29T03:29:08.350Z"
-    },
-    {
-      "title": "Website Development and SEO Specialist",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022137694871296800649",
-      "addedAt": "2026-12-28T23:43:07.586Z"
-    },
-    {
-      "title": "Build website for Fine Art Photographer",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022137856267682679676",
-      "addedAt": "2026-12-29T10:23:09.678Z"
-    },
-    {
-      "title": "WordPress Site Speed Optimization",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022137953140862978940",
-      "addedAt": "2026-12-29T16:49:11.021Z"
-    },
-    {
-      "title": "Wordpress Website Developer",
-      "budget": "Fixed-price",
-      "score": 99,
-      "url": "https://www.upwork.com/jobs/~022137736443382402766",
-      "addedAt": "2026-12-29T02:27:10.952Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
