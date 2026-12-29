@@ -1,5 +1,40 @@
 [
   {
+    "id": "2137736443382402766",
+    "ciphertext": "~022137736443382402766",
+    "title": "Wordpress Website Developer",
+    "description": "We are a marketing agency in Cairns, Australia, looking for a WordPress designer to build professional, good-value websites for local pool shops. We will start with one site. If it goes well, we plan to use the same person for more.\n\nPlease quote a fixed price for each of these:\nA. First website, built so its structure can be reused\nB. Each additional website using that structure, with different branding, colours, layout variations, copy and photos\nC. Each extra page\n\nPAGES\n- Home\n- About\n- Services overview\n- 4 individual service pages sharing one layout (e.g. water testing, pool cleaning, equipment repairs, green pool recovery)\n- Equipment (brochure style, no online store)\n- Service areas\n- Contact, with form, map and click-to-call\n- Privacy policy, thank-you page and custom 404\nReviews, gallery and FAQs will be sections within these pages.\n\nDESIGN AND BUILD\n- WordPress with Elementor or Divi (tell us which you recommend and why)\n- Original, modern design. No AI-generated sites or code, and no demo templates with only the logo changed.\n- Mobile-first and tested on current phones and browsers\n- Easy for our team to edit without code\n- Minimal plugins, all properly licensed. No nulled themes or plugins.\n- Fast loading: target a Google PageSpeed mobile score of 80+\n\nON-PAGE SEO\n- Unique title tag and meta description for every page\n- Correct heading structure, clean URLs and internal links\n- Compressed images with descriptive file names and alt text\n- Local business schema and social sharing tags\n- XML sitemap and robots.txt\n- 301 redirects from the old website, where there is one\n- Google Analytics 4 and Search Console connected, with form and phone click tracking\n\nWE SUPPLY\n- Written copy, logo, brand colours and photos\n- Hosting, through our own web developer. You will build on a staging site and work with him or her on launch.\n\nPLEASE INCLUDE IN YOUR PRICE\n- Homepage design for approval before other pages are built\n- 2 rounds of revisions\n- Pre-launch testing and launch support\n- Short recorded video showing how to edit the site\n- 30 days of bug fixes after launch\n\nWe will own the finished website, design files and reusable template, with full admin access.\n\nTO APPLY, start your proposal with the word POOL and include:\n1. Fixed prices for A, B and C in USD\n2. Links to 3 live WordPress sites you personally built, and what you did on each\n3. Which builder you would use and why\n4. Timeframe for the first site and for each additional site\n5. Any costs not included, such as licences or stock images\n6. Whether you do the work yourself or use a team\n\nShortlisted applicants may be offered a small paid trial. Please do not send unpaid design work.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Australia",
+      "totalFeedback": 4.95,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 4,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "cms-development",
+      "plugin-installation",
+      "wordpress",
+      "web-programming",
+      "css",
+      "web-design",
+      "javascript",
+      "php",
+      "html",
+      "website"
+    ],
+    "score": 99,
+    "coverLetter": "POOL! Hi! \n\nI’d love to help your agency build a sleek, high-performing template for your local pool shop clients. Here are my fixed prices in USD:\nA. First template-ready website: $1,200\nB. Each additional site (using the established structure): $700\nC. Each extra page: $120\n\nI recommend **Elementor Pro** for this project. It provides a robust, pixel-perfect design framework while remaining exceptionally intuitive for your non-technical team to edit without touching code. \n\nFor the builder, I do all the work myself—no agencies or outsourced teams. You can review my WordPress development on these live sites from my portfolio:\n- https://waapple.org/ (Custom layout, performance optimization)\n- https://www.seeintl.org/ (Responsive builds, clean structure)\n- https://www.cchpca.org/ (SEO-friendly setup, mobile optimization)\n\n**Timeframe:** 2 weeks for the first site, and 5–7 days for each additional site. \n**Excluded costs:** Elementor Pro license (if you don't provide one). No hidden fees.\n\nLet’s chat about getting the first pool shop site underway!",
+    "publishedDateTime": "2026-12-29T02:24:22+0000",
+    "addedAt": "2026-12-29T02:27:13.690Z",
+    "url": "https://www.upwork.com/jobs/~022137736443382402766",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022137736443382402766/apply/"
+  },
+  {
     "id": "2137705269328710383",
     "ciphertext": "~022137705269328710383",
     "title": "Elementor website fixes",
