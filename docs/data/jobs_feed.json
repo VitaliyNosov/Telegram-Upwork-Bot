@@ -1,5 +1,37 @@
 [
   {
+    "id": "2137856267682679676",
+    "ciphertext": "~022137856267682679676",
+    "title": "Build website for Fine Art Photographer",
+    "description": "I need a stylish and beautiful website designed for my fine art pet photography business. I need to display my work for potential customers to view. Easy to navigate and simple website. Second most importantly, I need to be able to reach people via search engines. Right now I only use social media and it's not enough to bring in regular clients. I need a page for pricing and I need a page for contacting me. \n\nHere is an example:\nhttps://www.nanuqdogphotography.com/en/portfolio\n\nAnd here is my current website:\nhttps://photographybydarcyrae.mypixieset.com/",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 3,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "website",
+      "seo",
+      "ux",
+      "web-design",
+      "wordpress",
+      "web-programming",
+      "visual-design"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! I can help you transition from social media dependence to a professional WordPress website that actively brings in organic clients through search engines. \n\nYour reference site (Nanuq Dog Photography) is a great benchmark for a clean, visual-first layout. I specialize in building stylish, easy-to-navigate WordPress sites focused on strong UX, visual design, and foundational SEO setup—ensuring your fine art pet photography gets found on Google. I will design a seamless gallery experience, alongside essential pricing and contact pages, while optimizing the site structure so local clients can easily find and book you. \n\nFor a sense of my work, you can check out https://www.thelifeyoucansave.org/, which showcases my focus on clean design and user experience. \n\nDo you already have a preferred domain and hosting provider set up, or should we factor that into the project?",
+    "publishedDateTime": "2026-12-29T10:20:34+0000",
+    "addedAt": "2026-12-29T10:23:10.809Z",
+    "url": "https://www.upwork.com/jobs/~022137856267682679676",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022137856267682679676/apply/"
+  },
+  {
     "id": "2137752294123780370",
     "ciphertext": "~022137752294123780370",
     "title": "WooCommerce Customization:Sanitized PDF Export, & WeChat AI Integration, Email Automation",
