@@ -1,5 +1,36 @@
 [
   {
+    "id": "2137991134210815881",
+    "ciphertext": "~022137991134210815881",
+    "title": "Web Page Builder & Content Migration Specialist",
+    "description": "Overview\nWe are looking for a detail-oriented specialist with a hybrid developer and designer mindset to help us build new web pages, migrate content from our existing site, and enhance that content to fit the context of our updated pages.\nWhat You’ll Do:\n• Page Building: Construct clean, responsive, and visually appealing web pages that align with our brand and layout goals.\n• Content Migration: Accurately transfer existing text, media, and assets from our current website to the new build without losing SEO value or formatting integrity.\n• Content Retrofitting & Enhancement: Review migrated copy and adapt, restructure, or refine it so it fits seamlessly into the new page layouts and user journey.\n• System & Integration Context: Ensure pages and forms align logically with our backend workflows, particularly around CRM data capture and integrations.\nIdeal Candidate Profile:\n• Design + Dev Mindset: You don’t just copy-paste; you understand spacing, visual hierarchy, and UX, alongside the technical skills to build and troubleshoot pages cleanly.\n• Strong Content Sense: Ability to spot where old copy doesn't fit a new layout and proactively adjust or improve it for clarity and flow.\n• Bonus / Nice-to-Have: Experience with Microsoft Dynamics CRM and third-party integrations. Understanding how our CRM ecosystem works will give you great context for structuring lead-capture pages and user flows.",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$15 - $30/hr",
+    "client": {
+      "country": "Canada",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 2,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "seo",
+      "html",
+      "seo-keyword-research",
+      "web-programming",
+      "microsoft-dynamics-crm"
+    ],
+    "score": 3000,
+    "coverLetter": "Hi! \n\nYour need for a specialist with both a developer and designer mindset to handle page building, content migration, and SEO preservation is a great match for my background. \n\nI am a WordPress developer who frequently builds clean, responsive pages while migrating content and restructuring copy to fit modern UX and layouts—ensuring formatting integrity and no loss in SEO value. I also have strong experience working with form setups and third-party backend integrations to ensure lead capture flows smoothly into CRM workflows. \n\nYou can see an example of my recent WordPress work here: https://www.thelifeyoucansave.org/\n\nCould you share a bit more about the scale of the migration and the specific page builder you are using for the new site?\n\nBest,\n[Your Name]",
+    "publishedDateTime": "2026-12-29T22:16:30+0000",
+    "addedAt": "2026-12-29T22:19:28.063Z",
+    "url": "https://www.upwork.com/jobs/~022137991134210815881",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022137991134210815881/apply/"
+  },
+  {
     "id": "2137953140862978940",
     "ciphertext": "~022137953140862978940",
     "title": "WordPress Site Speed Optimization",

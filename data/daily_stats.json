@@ -1,8 +1,18 @@
 {
   "date": "2026-12-30",
   "lastDigestSentDate": "2026-12-29",
-  "totalScanned": 0,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 1,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Web Page Builder & Content Migration Specialist",
+      "budget": "$15-$30/hr",
+      "score": 3000,
+      "url": "https://www.upwork.com/jobs/~022137991134210815881",
+      "addedAt": "2026-12-29T22:19:26.889Z"
+    }
+  ]
 }
