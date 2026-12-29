@@ -1,5 +1,33 @@
 [
   {
+    "id": "2137752294123780370",
+    "ciphertext": "~022137752294123780370",
+    "title": "WooCommerce Customization:Sanitized PDF Export, & WeChat AI Integration, Email Automation",
+    "description": "We are looking for an experienced WeChat integration and WordPress / WooCommerce Developer & Automation Specialist to streamline our egg donor matching workflow on our existing website ([https://useggdonation.com/](https://useggdonation.com/)).\n\nCurrently, our donor profiles are stored in WooCommerce. We need a single-source-of-truth workflow so our team only enters donor data once, and can then filter, export, share on WeChat, and follow up via email effortlessly.\n\nScope of Work (Broken into 3 Milestones):\n\nMilestone 1:\nOne-Click PDF Export & Automated Email Check-ins\n\nBuild a one-click PDF export feature directly from WooCommerce donor profiles (with support for Chinese & English characters without font/layout issues).\n\nMust support two templates: a Sanitized/Client-safe PDF (hiding private contact info/IDs) for Intended Parents & partners, and an Internal Full PDF.\n\nSet up automated email follow-ups (e.g., via FluentCRM or similar WordPress-native tool + SMTP) to periodically ask donors if they are available for upcoming overseas donations.\n\nInclude simple one-click response buttons in the email (e.g., \"Available Soon\" / \"Not Available Right Now\") that automatically update the donor's status/tag in WooCommerce.\n\nMilestone 2:  WeChat-Friendly Sharing & AI Integration Feasibility\n\nGenerate clean, mobile-friendly share links / PDF cards optimized for easy saving to WeChat Favorites and forwarding to partners/clients.\n\nIntegrate (or architect a compliant API bridge for) our WeChat Service Account / Official Account with an AI chatbot to answer basic FAQs and perform preliminary donor filtering based on our WooCommerce attributes. (Note: Please specify your experience with WeChat APIs and compliant AI integration without using risky personal-account bots.)\n\nRequired Qualifications:\n\nProven experience with WooCommerce custom fields, advanced filtering, and custom PDF generation (mPDF/DOMPDF/FPDF with CJK/Chinese font support).\n\nExperience with WordPress CRM/Email automation (e.g., FluentCRM, webhooks, Make/Zapier, or custom REST API).\n\nExperience with AI/LLM API integration (OpenAI/Gemini) and ideally WeChat Official Account API.\n\nClean, documented code and staging-site testing before pushing to live.\n\nScreening Questions (Please answer in your proposal):\n\nHave you built a WooCommerce-to-PDF export that supports Chinese characters cleanly? Which library/plugin do you recommend?\n\nHow would you handle one-click email responses updating a WooCommerce donor status automatically?\n\nWhat is your experience with WeChat Official Account / Service Account APIs?\n\nPlease share your estimated timeline and fixed price breakdown for Milestones 1, 2, and 3.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 4,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "woocommerce",
+      "wp-ecommerce",
+      "wechat"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! To answer your screening questions directly:\n\n1. For WooCommerce-to-PDF generation with flawless CJK/Chinese character support, I typically use mPDF or DOMPDF configured with custom Unicode font subsets to prevent missing glyphs or layout breakage. \n2. For one-click email status updates, I implement custom secure tokenized URLs in the email template. When a donor clicks \"Available Soon,\" it triggers a lightweight endpoint that updates their WooCommerce custom fields/tags instantly without requiring a login.\n3. I have worked with WeChat Official Account APIs for content sharing and integration workflows, and I can architect a compliant API bridge for your AI chatbot.\n\nI specialize in advanced WooCommerce customization, custom PDF exports, and automation workflows. You can review my clean code approach on sites like https://www.thelifeyoucansave.org/. \n\nI’d be happy to break down a precise timeline and fixed-price estimate for the milestones once we connect. When is a good time for a quick chat?",
+    "publishedDateTime": "2026-12-29T03:27:47+0000",
+    "addedAt": "2026-12-29T03:29:12.171Z",
+    "url": "https://www.upwork.com/jobs/~022137752294123780370",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022137752294123780370/apply/"
+  },
+  {
     "id": "2137736443382402766",
     "ciphertext": "~022137736443382402766",
     "title": "Wordpress Website Developer",
