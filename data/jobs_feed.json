@@ -1,5 +1,34 @@
 [
   {
+    "id": "2137953140862978940",
+    "ciphertext": "~022137953140862978940",
+    "title": "WordPress Site Speed Optimization",
+    "description": "Our company site, thorsonrm.com, is slow to load, and we need a freelancer to diagnose the issue and recommend fixes. We use WordPress, and our domain is registered with Network Solutions. Please quote a fixed-price diagnosis and explain your approach with an example of similar work. We want you to review hosting response times, caching, plugins, and page assets, then provide a quote for the fixes and before-and-after performance measurements for our homepage and line card.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 2,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "css",
+      "web-programming"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nI can help diagnose the performance bottlenecks on thorsonrm.com and provide you with a clear, fixed-price optimization plan. \n\nFor the diagnosis, my approach covers a comprehensive review of your server response times (TTFB), hosting environment, caching configuration, heavy plugins, and page asset bloat. I will analyze these metrics and deliver a detailed breakdown along with a fixed-price quote for implementing the fixes, complete with guaranteed before-and-after Core Web Vitals measurements for your homepage and line card.\n\nAs an example of my speed optimization work, I recently optimized high-traffic WordPress sites like https://www.snopud.com/, significantly improving their loading times and performance scores. \n\nFor a fixed diagnosis price of $50, I can run this audit immediately. Would you like to share temporary staging or WP-admin access so I can get started?",
+    "publishedDateTime": "2026-12-29T16:45:29+0000",
+    "addedAt": "2026-12-29T16:49:13.054Z",
+    "url": "https://www.upwork.com/jobs/~022137953140862978940",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022137953140862978940/apply/"
+  },
+  {
     "id": "2137856267682679676",
     "ciphertext": "~022137856267682679676",
     "title": "Build website for Fine Art Photographer",
