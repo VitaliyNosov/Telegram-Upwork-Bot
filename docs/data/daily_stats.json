@@ -1,10 +1,10 @@
 {
   "date": "2026-12-30",
   "lastDigestSentDate": "2026-12-29",
-  "totalScanned": 31,
-  "matchedFilters": 4,
+  "totalScanned": 32,
+  "matchedFilters": 5,
   "byKeyword": {
-    "wordpress developer": 4
+    "wordpress developer": 5
   },
   "topJobs": [
     {
@@ -27,6 +27,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022138134854285522825",
       "addedAt": "2026-12-30T04:49:14.211Z"
+    },
+    {
+      "title": "WordPress Website Redesign – Established Wellness & Lifestyle Blog",
+      "budget": "Fixed-price",
+      "score": 95,
+      "url": "https://www.upwork.com/jobs/~022138316771294591250",
+      "addedAt": "2026-12-30T16:53:12.571Z"
     },
     {
       "title": "WordPress developer for a website (redirects and pages)",
