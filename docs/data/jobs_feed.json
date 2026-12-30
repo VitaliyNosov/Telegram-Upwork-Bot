@@ -1,5 +1,32 @@
 [
   {
+    "id": "2138236945351936892",
+    "ciphertext": "~022138236945351936892",
+    "title": "WordPress developer for a website (redirects and pages)",
+    "description": "I'm looking for a WordPress developer for a small book website. The first step is setting up about 12 QR-code redirects on an existing site. After that comes building about 6 simple pages from a Figma design. Please share a WordPress site you've worked on and your price for the first step.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 0,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 5,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "uiux-prototyping"
+    ],
+    "score": 50,
+    "coverLetter": "Hi! \n\nSetting up your 12 QR-code redirects and building your 6 simple pages from Figma is a straightforward task I can handle quickly and cleanly. \n\nFor the first step (setting up the 12 QR-code redirects on your existing site), my flat rate is $45, and I can have this completed within a few hours of getting access. Following that, I can seamlessly develop your 6 pages, ensuring they are fully responsive and match your Figma design pixel-for-pixel using clean, lightweight code.\n\nAs an example of my recent WordPress work, here is a site I built and support: https://www.thelifeyoucansave.org/\n\nLet me know your preferred timeline, and we can get started right away!",
+    "publishedDateTime": "2026-12-30T11:33:10+0000",
+    "addedAt": "2026-12-30T11:37:16.518Z",
+    "url": "https://www.upwork.com/jobs/~022138236945351936892",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022138236945351936892/apply/"
+  },
+  {
     "id": "2138222215699232702",
     "ciphertext": "~022138222215699232702",
     "title": "Finish and Launch WordPress Roofing Website",
