@@ -1,5 +1,35 @@
 [
   {
+    "id": "2138303105355347849",
+    "ciphertext": "~022138303105355347849",
+    "title": "WordPress/PHP Developer – Legacy Booking System Upgrade",
+    "description": "***** WordPress/PHP Developer – Legacy Booking System Upgrade *****\n\nWe're seeking an experienced WordPress developer to modernise an established training company website, safetycsm.ie, currently hosted on SiteGround.\n\nThe website is operational, but it relies on an ageing booking plugin and PHP 7.2. We need to upgrade the technical infrastructure while preserving the existing design, booking functionality and customer experience.\n\n**Current setup**\n\nThe website uses Team Booking, originally developed by VonStroheim, for scheduled group training courses and online payments.\n\nA key feature is its Google Calendar integration. We manage recurring course dates directly through Google Calendar, making administration very straightforward. Preserving this functionality, or providing an equally convenient alternative, is essential.\n\nThe website was recently migrated to SiteGround to resolve performance issues. A staging environment is available for development and testing.\n\n**What we need**\n\nInitially, we want a technical assessment to identify which components prevent upgrading from PHP 7.2 to a currently supported PHP 8.x version.\n\nWe also need an assessment of the feasibility of migrating from Team Booking to its successor, TheBooking 4 (thebookingplugin.com).\n\nWe're open to other actively maintained WordPress booking plugins, provided they support group course bookings, multiple attendees per session, capacity limits, online payments and efficient Google Calendar-based scheduling.\n\nWe want to retain the existing website's appearance and customer booking experience as closely as practical, with minimal additional administration or ongoing subscription costs.\n\n**Project stages**\n\n**Stage 1 – Assessment:** Review the WordPress installation, theme, PHP compatibility, booking plugin and payment integration. Recommend the safest technical solution and provide an implementation plan, fixed-price quotation and details of any recurring costs.\n\n**Stage 2 – Implementation:** Subject to approval, complete the upgrades in SiteGround's staging environment, test the booking and payment processes, preserve existing customer and booking data, and deploy safely to the live website with an appropriate backup and rollback plan.\n\n**Who we're looking for**\n\nAn experienced WordPress/PHP developer with a strong track record in legacy website upgrades, booking-system migrations, Google Calendar integration and payment processing.\n\nExperience with Team Booking or TheBooking 4 would be especially welcome.\n\nPlease describe your experience with similar projects, how you would approach the assessment, and your proposed fixed price for Stage 1.\n\nWe're looking for a reliable, maintainable solution rather than an unnecessary website rebuild.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Ireland",
+      "totalFeedback": 4.91,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 105,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "php",
+      "wordpress",
+      "web-programming",
+      "booking-management-system",
+      "mysql"
+    ],
+    "score": 148,
+    "coverLetter": "Hi! \n\nTo answer your request for Stage 1, my fixed price for the technical assessment and implementation plan is $150, which I can complete within 2–3 business days. \n\nUpgrading `safetycsm.ie` from PHP 7.2 to 8.x while modernizing the booking infrastructure is a straightforward challenge for my background in PHP, MySQL, and legacy WordPress migrations. I regularly handle PHP version compatibility audits, plugin migrations, and resolving fatal errors caused by deprecated code. \n\nFor the booking system, I will evaluate the exact upgrade path to TheBooking 4, verify data preservation (customers and active bookings), and ensure the Google Calendar recurring sync and payment flows remain completely uninterrupted on SiteGround. You can review some of my recent WordPress work at https://www.cchpca.org/.\n\nShall we set up temporary staging access so I can kick off the Stage 1 assessment?",
+    "publishedDateTime": "2026-12-30T18:56:05+0000",
+    "addedAt": "2026-12-30T18:59:14.371Z",
+    "url": "https://www.upwork.com/jobs/~022138303105355347849",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022138303105355347849/apply/"
+  },
+  {
     "id": "2138338121507880829",
     "ciphertext": "~022138338121507880829",
     "title": "WordPress Developer Needed: Members-Only Page with Google Sheets Integration",
