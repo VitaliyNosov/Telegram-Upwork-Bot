@@ -1,5 +1,35 @@
 [
   {
+    "id": "2138134854285522825",
+    "ciphertext": "~022138134854285522825",
+    "title": "Payment Page Optimization Expert Needed",
+    "description": "Looking for a go high level expert to review and improve my payment page to increase conversions. I had 200 visitors to the checkout page, but no purchases, and I need help identifying the issues and making the page more effective. The work includes fixing the payment page, connecting it properly with my website, and recommending changes that can improve the user experience and conversion rate. I want someone who can diagnose problems, implement fixes, and help turn more visitors into customers. This includes each purchase delivers the right product and adding testimonials and benefits to the landing page if recommended.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 10,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "css",
+      "web-programming",
+      "wordpress",
+      "javascript",
+      "woocommerce"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! \n\nGetting 200 checkout visitors with zero conversions is definitely a friction issue, and I can help you diagnose and fix it quickly. As a WooCommerce and WordPress optimization expert, I specialize in resolving checkout bottlenecks, streamlining user experience, and ensuring proper payment gateway integration so every transaction processes smoothly and delivers the correct product.\n\nBeyond fixing the technical setup, I can help optimize your layout—adding trust signals, benefits, and testimonials strategically to turn that traffic into paying customers. \n\nWhen is the best time to take a quick look at your current checkout page?",
+    "publishedDateTime": "2026-12-30T04:47:33+0000",
+    "addedAt": "2026-12-30T04:49:15.271Z",
+    "url": "https://www.upwork.com/jobs/~022138134854285522825",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022138134854285522825/apply/"
+  },
+  {
     "id": "2137991134210815881",
     "ciphertext": "~022137991134210815881",
     "title": "Web Page Builder & Content Migration Specialist",

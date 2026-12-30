@@ -1,10 +1,10 @@
 {
   "date": "2026-12-30",
   "lastDigestSentDate": "2026-12-29",
-  "totalScanned": 13,
-  "matchedFilters": 1,
+  "totalScanned": 14,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 3000,
       "url": "https://www.upwork.com/jobs/~022137991134210815881",
       "addedAt": "2026-12-29T22:19:26.889Z"
+    },
+    {
+      "title": "Payment Page Optimization Expert Needed",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022138134854285522825",
+      "addedAt": "2026-12-30T04:49:14.211Z"
     }
   ]
 }
