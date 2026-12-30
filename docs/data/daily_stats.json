@@ -1,8 +1,18 @@
 {
   "date": "2026-12-31",
   "lastDigestSentDate": "2026-12-30",
-  "totalScanned": 1,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 2,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "Website for Pin Resale Business",
+      "budget": "Fixed-price",
+      "score": 0,
+      "url": "https://www.upwork.com/jobs/~022138411353230867594",
+      "addedAt": "2026-12-30T23:11:15.198Z"
+    }
+  ]
 }
