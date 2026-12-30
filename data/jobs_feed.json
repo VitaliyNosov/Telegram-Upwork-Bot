@@ -1,5 +1,34 @@
 [
   {
+    "id": "2138222215699232702",
+    "ciphertext": "~022138222215699232702",
+    "title": "Finish and Launch WordPress Roofing Website",
+    "description": "We have a nearly finished WordPress site on staging for a London roofing company. Previous developer relationship ended. Need experienced WordPress developer to finish and launch properly, fast, no redesign.\nStaging: mk-roofing.pages.dev\nLive domain: mandkroofing.co.uk (old WordPress currently)\nTasks:\nAudit staging, theme, plugins, editable WordPress theme as briefed, no locked builder nonsense.\nInstall correct header videos desktop/mobile supplied, autoplay muted loop playsinline, poster, face in frame mobile.\nMigrate/launch to live domain safely, preserve email DNS records, SSL, redirects from old URLs, remove noindex, sitemap, Search Console basics.\nContact + photo upload form working, test into owner inbox, spam protection, file limits, success message.\nSpeed/mobile QC screenshots desktop+phone, broken links, forms, phone/WhatsApp/email links.\nBackups before/after, admin access handover, source/theme files, credentials list, short loom/doc how to edit pages/projects/testimonials.\nSecurity: remove old developer users, strong admin, updates, no leftover staging access.\nMust have: WordPress migration, DNS/email preservation, Cloudflare/GoDaddy experience, form uploads, launch checklist. Start today, fixed price, milestone 1 audit+launch plan, milestone 2 live+form test+handover. No payment for promises, live proof required.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United Kingdom",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 39,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming",
+      "web-design",
+      "php"
+    ],
+    "score": 150,
+    "coverLetter": "Hi! I can start on this today and guide your London roofing site smoothly across the finish line without a full rebuild. \n\nI specialize in clean WordPress development, safe server migrations, and meticulous launch checklists. I'll audit your staging build, configure the responsive header videos with the required attributes, set up your contact/photo upload form securely, and handle the live domain cutover on mandkroofing.co.uk. Crucially, I will preserve your email DNS records, handle URL redirects, configure SSL, and clean up security (removing old users and staging remnants) before doing a complete handover with a quick Loom walkthrough.\n\nYou can review my recent WordPress work here: https://www.snopud.com/\n\nAre you ready to set up milestone 1 so I can dive into the staging audit right away?",
+    "publishedDateTime": "2026-12-30T10:34:39+0000",
+    "addedAt": "2026-12-30T10:37:20.844Z",
+    "url": "https://www.upwork.com/jobs/~022138222215699232702",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022138222215699232702/apply/"
+  },
+  {
     "id": "2138134854285522825",
     "ciphertext": "~022138134854285522825",
     "title": "Payment Page Optimization Expert Needed",
