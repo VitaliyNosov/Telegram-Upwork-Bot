@@ -1,5 +1,33 @@
 [
   {
+    "id": "2138338121507880829",
+    "ciphertext": "~022138338121507880829",
+    "title": "WordPress Developer Needed: Members-Only Page with Google Sheets Integration",
+    "description": "We're looking for a WordPress developer to build a simple login page for a customer-only page for our website.\n\nProject Overview\n\nWe want to create a page where customers must enter their existing account number to gain access to a pre existing page. Account numbers will be maintained by our team in a Google Sheet, which should automatically sync with the website.\n\nHow We'd Like It to Work\n- A customer visits the payment portal page on our WordPress website.\n- They're prompted to enter their account number.\n- The website checks the number against a list of approved account numbers in a Google Sheet.\n- If the account number is valid and active, the customer is redirected to the next page \n- If the number is invalid or inactive, they receive an error message.\n\nRequired Functionality\n- Simple account number verification form that fits our existing website design.\n- Google Sheets integration that automatically checks for new account numbers.\n- Simple way for our team to add new account numbers without needing to access WordPress.\n\nTechnical Preferences\n- WordPress implementation, preferably through a lightweight custom plugin.\n- Google Sheets API or another secure integration method.\n\n\nAdditional Information\n- This portal will just redirect to our existing payment page. We are not looking to build custom customer accounts, display individual account balances, or process payments through WordPress.\n\nWhen Applying, Please Include:\n- The total cost of the project. \n- Examples of similar projects you've completed.\n- Your recommended approach for building this functionality.\n\nWe're looking for a simple solution that our team can easily maintain after launch.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 4.91,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 15,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "web-programming"
+    ],
+    "score": 148,
+    "coverLetter": "Hi! \n\nTo answer your project requirements: the total cost to build this account-verification portal will be $[Insert Cost], and I can have it fully tested and deployed within [Insert Timeline] days.\n\nBuilding a lightweight, secure custom plugin for this is the ideal approach. I will integrate the Google Sheets API via a clean PHP script so your team can manage active account numbers directly in the spreadsheet without touching WordPress. When a customer enters their number, the form will securely query the API in real-time, validate the status, and handle the redirection or error message seamlessly. \n\nI frequently build custom API integrations and form validation systems for WordPress, similar to the architecture used in my work on https://www.cchpca.org/. \n\nWould you like to discuss the Google Sheets API setup or a preferred timeline to get started?",
+    "publishedDateTime": "2026-12-30T18:15:16+0000",
+    "addedAt": "2026-12-30T18:17:13.788Z",
+    "url": "https://www.upwork.com/jobs/~022138338121507880829",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022138338121507880829/apply/"
+  },
+  {
     "id": "2138316771294591250",
     "ciphertext": "~022138316771294591250",
     "title": "WordPress Website Redesign – Established Wellness & Lifestyle Blog",
