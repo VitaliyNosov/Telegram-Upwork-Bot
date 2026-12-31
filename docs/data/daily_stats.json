@@ -1,12 +1,19 @@
 {
   "date": "2026-12-31",
   "lastDigestSentDate": "2026-12-30",
-  "totalScanned": 17,
-  "matchedFilters": 2,
+  "totalScanned": 18,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
+    {
+      "title": "WordPress Developer for Website Edits",
+      "budget": "$14-$28/hr",
+      "score": 2947,
+      "url": "https://www.upwork.com/jobs/~022138596192638794890",
+      "addedAt": "2026-12-31T11:23:07.238Z"
+    },
     {
       "title": "E-commerce Website Designer & Developer Needed (Only Candidates From US, UK, AU)",
       "budget": "$20-$25/hr",
