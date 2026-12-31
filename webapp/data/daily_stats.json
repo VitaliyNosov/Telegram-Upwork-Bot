@@ -1,12 +1,19 @@
 {
   "date": "2026-12-31",
   "lastDigestSentDate": "2026-12-30",
-  "totalScanned": 7,
-  "matchedFilters": 1,
+  "totalScanned": 8,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
+    {
+      "title": "E-commerce Website Designer & Developer Needed (Only Candidates From US, UK, AU)",
+      "budget": "$20-$25/hr",
+      "score": 2649,
+      "url": "https://www.upwork.com/jobs/~022138489736360523267",
+      "addedAt": "2026-12-31T04:21:24.649Z"
+    },
     {
       "title": "Website for Pin Resale Business",
       "budget": "Fixed-price",
