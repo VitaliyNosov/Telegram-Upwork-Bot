@@ -1,53 +1,8 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "lastDigestSentDate": "2026-12-31",
-  "totalScanned": 31,
-  "matchedFilters": 6,
-  "byKeyword": {
-    "wordpress developer": 6
-  },
-  "topJobs": [
-    {
-      "title": "WordPress Website Migration & Ongoing As-Needed Support",
-      "budget": "$30-$80/hr",
-      "score": 8150,
-      "url": "https://www.upwork.com/jobs/~022138724668114859966",
-      "addedAt": "2026-12-31T19:53:08.188Z"
-    },
-    {
-      "title": "Landing Page Creation",
-      "budget": "$15-$30/hr",
-      "score": 3100,
-      "url": "https://www.upwork.com/jobs/~022138661359829061326",
-      "addedAt": "2026-12-31T15:41:10.424Z"
-    },
-    {
-      "title": "WordPress Developer for Website Edits",
-      "budget": "$14-$28/hr",
-      "score": 2947,
-      "url": "https://www.upwork.com/jobs/~022138596192638794890",
-      "addedAt": "2026-12-31T11:23:07.238Z"
-    },
-    {
-      "title": "E-commerce Website Designer & Developer Needed (Only Candidates From US, UK, AU)",
-      "budget": "$20-$25/hr",
-      "score": 2649,
-      "url": "https://www.upwork.com/jobs/~022138489736360523267",
-      "addedAt": "2026-12-31T04:21:24.649Z"
-    },
-    {
-      "title": "Wordpress Website Design/Development",
-      "budget": "Fixed-price",
-      "score": 100,
-      "url": "https://www.upwork.com/jobs/~022138711845891356946",
-      "addedAt": "2026-12-31T19:03:13.960Z"
-    },
-    {
-      "title": "Website for Pin Resale Business",
-      "budget": "Fixed-price",
-      "score": 0,
-      "url": "https://www.upwork.com/jobs/~022138411353230867594",
-      "addedAt": "2026-12-30T23:11:15.198Z"
-    }
-  ]
+  "totalScanned": 0,
+  "matchedFilters": 0,
+  "byKeyword": {},
+  "topJobs": []
 }
