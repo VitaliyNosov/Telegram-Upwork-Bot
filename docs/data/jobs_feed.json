@@ -1,5 +1,34 @@
 [
   {
+    "id": "2138661359829061326",
+    "ciphertext": "~022138661359829061326",
+    "title": "Landing Page Creation",
+    "description": "I need a landing page created that closely matches an existing website in layout and behavior. The final page should reflect my branding, including my logo, and be updated with my own content and context. The goal is to recreate the look and feel of the original site while ensuring the new page functions the same way. Please share relevant examples of similar work and your approach to delivering a polished, responsive landing page.",
+    "isHourly": true,
+    "hourlyBudgetMin": 15,
+    "hourlyBudgetMax": 30,
+    "budgetDisplay": "$15 - $30/hr",
+    "client": {
+      "country": "United Kingdom",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 31,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-design",
+      "wordpress",
+      "web-programming",
+      "html"
+    ],
+    "score": 3100,
+    "coverLetter": "Hi! \n\nI can help you build a high-converting landing page that precisely matches the layout, responsiveness, and functionality of your reference site, fully customized with your branding, logo, and content. \n\nWith extensive experience in custom WordPress and front-end development, I focus on pixel-perfection and clean code to ensure your page looks and behaves exactly the way you want while loading blazingly fast. For instance, I recently developed the layout for https://about.offerup.com/, ensuring seamless responsiveness and brand alignment.\n\nMy approach is straightforward: I will map out the structure based on your reference site, integrate your brand assets using clean HTML/PHP and modern CSS, and thoroughly test it across all devices before handing it over.\n\nCould you share the URL of the reference site so I can review its layout and give you an accurate timeline?",
+    "publishedDateTime": "2026-12-31T15:39:41+0000",
+    "addedAt": "2026-12-31T15:41:13.316Z",
+    "url": "https://www.upwork.com/jobs/~022138661359829061326",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022138661359829061326/apply/"
+  },
+  {
     "id": "2138596192638794890",
     "ciphertext": "~022138596192638794890",
     "title": "WordPress Developer for Website Edits",
