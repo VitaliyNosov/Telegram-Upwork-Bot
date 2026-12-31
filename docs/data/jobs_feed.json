@@ -1,5 +1,32 @@
 [
   {
+    "id": "2138724668114859966",
+    "ciphertext": "~022138724668114859966",
+    "title": "WordPress Website Migration & Ongoing As-Needed Support",
+    "description": "We are an aesthetics practice located in Vero Beach, Florida, looking for an experienced independent WordPress developer.\n\nOur existing website is currently hosted and managed by MyAdvice. Our contract expires at the end of February 2027, and we are transitioning to independent website hosting and management.\n\n**Initial project:**\n\n- Migrate our existing WordPress website to a new hosting provider.\n- Preserve the existing design, functionality, content and SEO structure.\n- Ensure minimal to no website downtime during the transition.\n- Configure SSL, automated backups, security and performance optimization.\n- Verify all booking links, contact forms, tracking pixels and third-party integrations.\n- Ensure all accounts and website assets are owned and controlled by our business.\n\n**Ongoing responsibilities:**\n\n- Occasional website content and design updates.\n- WordPress and plugin maintenance.\n- Creation or modification of service pages and landing pages.\n- Troubleshooting technical issues as needed.\n\nWe are not looking for a monthly retainer, marketing package or ongoing agency contract. We prefer an independent developer available on an hourly or project-based basis for a long-term professional relationship.\n\nExperience with medical aesthetics, healthcare websites, SEO preservation, GoHighLevel and third-party booking platforms is preferred.\n\nPlease provide examples of previous website migrations, your hourly rate, estimated migration cost and typical turnaround time for support requests.",
+    "isHourly": true,
+    "hourlyBudgetMin": 30,
+    "hourlyBudgetMax": 80,
+    "budgetDisplay": "$30 - $80/hr",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 4,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-hosting"
+    ],
+    "score": 8150,
+    "coverLetter": "Hi! I can help you seamlessly transition your aesthetics practice website away from MyAdvice to independent hosting by the end of February 2027 while strictly preserving your SEO rankings, design, and forms. \n\nFor your migration, I handle complete site transfers with zero downtime, SSL configuration, security hardening, and rigorous testing of all booking links, tracking pixels, and integrations—ensuring your business retains 100% ownership of all assets. Moving forward, I am available on an as-needed, hourly basis for updates and maintenance without any mandatory retainers or agency overhead. You can review a similar complex migration project I handled here: https://www.seeintl.org/.\n\nMy hourly rate is $[Insert Rate], and I estimate the migration project will cost approximately $[Insert Cost] with a turnaround time of 24–48 hours for standard support requests. \n\nWhen is a good time this week to discuss your new hosting setup?",
+    "publishedDateTime": "2026-12-31T19:51:17+0000",
+    "addedAt": "2026-12-31T19:53:09.319Z",
+    "url": "https://www.upwork.com/jobs/~022138724668114859966",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022138724668114859966/apply/"
+  },
+  {
     "id": "2138711845891356946",
     "ciphertext": "~022138711845891356946",
     "title": "Wordpress Website Design/Development",

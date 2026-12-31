@@ -1,12 +1,19 @@
 {
   "date": "2026-12-31",
   "lastDigestSentDate": "2026-12-30",
-  "totalScanned": 30,
-  "matchedFilters": 5,
+  "totalScanned": 31,
+  "matchedFilters": 6,
   "byKeyword": {
-    "wordpress developer": 5
+    "wordpress developer": 6
   },
   "topJobs": [
+    {
+      "title": "WordPress Website Migration & Ongoing As-Needed Support",
+      "budget": "$30-$80/hr",
+      "score": 8150,
+      "url": "https://www.upwork.com/jobs/~022138724668114859966",
+      "addedAt": "2026-12-31T19:53:08.188Z"
+    },
     {
       "title": "Landing Page Creation",
       "budget": "$15-$30/hr",
