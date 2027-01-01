@@ -1,10 +1,10 @@
 {
   "date": "2027-01-01",
   "lastDigestSentDate": "2027-01-01",
-  "totalScanned": 18,
-  "matchedFilters": 2,
+  "totalScanned": 19,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 150,
       "url": "https://www.upwork.com/jobs/~022139094541156120067",
       "addedAt": "2027-01-01T20:23:14.604Z"
+    },
+    {
+      "title": "Custom Website Design & Development",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022139112259225488252",
+      "addedAt": "2027-01-01T21:35:12.121Z"
     },
     {
       "title": "WordPress & WooCommerce Expert for Appliance Repair Website Redesign, Booking & SEO",

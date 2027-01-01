@@ -1,5 +1,35 @@
 [
   {
+    "id": "2139112259225488252",
+    "ciphertext": "~022139112259225488252",
+    "title": "Custom Website Design & Development",
+    "description": "We are looking for an experienced web designer/developer to design and build a fully custom-coded website from scratch.\n\nRequirements:\n- Modern, professional UI/UX design.\n- Fully custom-coded website\n- Transfer all existing website content and text.\n- Easy-to-use CMS for independent content updates.\n- Fully responsive (desktop and mobile).\n- Integrate existing third-party tools and systems, including GoHighLevel.\n- Technical SEO optimization \n- Fast loading speed and optimized performance.\n\n**Important – Migration Experience:**\nProven experience migrating active business websites while preserving existing marketing integrations, tracking systems, conversion events, pixels, tags, call tracking, and advertising campaign functionality.\n\nThe migration must be carefully planned and tested to avoid disrupting existing paid advertising campaigns, tracking, and lead generation.\n\nPlease provide:\n- Examples of websites you have designed and developed.\n- Proven experience with website migrations and marketing integrations.\n- Estimated timeline and project cost.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 4,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-programming",
+      "website-migration",
+      "api-integration",
+      "cms-development",
+      "javascript"
+    ],
+    "score": 100,
+    "coverLetter": "Hi!\n\nI would love to help you build your fully custom-coded website and handle the complex migration from your existing platform. \n\nWith extensive experience in custom CMS development, I specialize in building responsive, high-performance websites with intuitive backends for easy content updates. Crucially, I have a proven track record of executing seamless website migrations for active businesses. I carefully preserve all marketing integrations—including GoHighLevel, pixels, tags, conversion events, and tracking systems—ensuring your paid ad campaigns and lead generation suffer zero downtime or disruption. \n\nYou can review a sample of my work here: https://about.offerup.com/\n\nTo provide an accurate timeline and cost estimate, could you share how many pages and what specific third-party tools need to be migrated alongside GoHighLevel? \n\nBest regards,\nWordPress & CMS Expert",
+    "publishedDateTime": "2027-01-01T21:31:28+0000",
+    "addedAt": "2027-01-01T21:35:13.322Z",
+    "url": "https://www.upwork.com/jobs/~022139112259225488252",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022139112259225488252/apply/"
+  },
+  {
     "id": "2139094541156120067",
     "ciphertext": "~022139094541156120067",
     "title": "GoHighLevel + WordPress Developer — Calculator Build, Settings Wiring & Funnel Fixes (Fixed Price)",
