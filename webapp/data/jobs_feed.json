@@ -1,5 +1,32 @@
 [
   {
+    "id": "2139136665879722258",
+    "ciphertext": "~022139136665879722258",
+    "title": "Convert B2C to B2B WordPress Site",
+    "description": "I need a developer to update an existing WordPress site to shift it from a B2C focus to a B2B focus with only a few changes. The work should be small in scope and completed quickly. Please share relevant examples of similar projects and your availability for a short-term engagement.\n\nMore information: \n\nThis is a small WordPress development project. \n\nMy current website bipolardisorderatwork.com was created to sell a book. I am changing the approach from B2C to B2B to sell business training not books. \n\nThe purpose of the revised site is to establish credibility and generate leads. This will involve\n\n- making a clean, small, professional wordpress site\n\n- using some content that already exists on the current site\n \n- creating some simple interaction with visitor (free book download, free newsletter signup, calendly link, backend access for creating new posts, etc)\n\n- I will provide the wireframes, content and images when the project starts\n\nThis will be\n\n- seven-day project\n\n- three revisions\n\n- fixed price\n\n- $300",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 8,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "web-programming"
+    ],
+    "score": 100,
+    "coverLetter": "Hi! I can certainly handle this transition for you and have your B2B-focused site live within your seven-day timeline.\n\nI specialize in converting existing WordPress sites into professional, lead-generating platforms. I have extensive experience setting up CRM integrations, newsletter signups, and Calendly scheduling—all essential for a B2B model. I’ve managed similar site restructures where we pivot content to establish authority, such as my work on https://www.cchpca.org/, which required a clean, professional layout and optimized user flow to drive engagement.\n\nSince you already have the wireframes and content ready, I can focus entirely on the technical implementation and backend setup to ensure your lead capture forms and post management systems are fully functional.\n\nAre you available for a quick chat today to go over the wireframes so I can get started?",
+    "publishedDateTime": "2027-01-01T23:08:24+0000",
+    "addedAt": "2027-01-01T23:09:17.080Z",
+    "url": "https://www.upwork.com/jobs/~022139136665879722258",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022139136665879722258/apply/"
+  },
+  {
     "id": "2139112259225488252",
     "ciphertext": "~022139112259225488252",
     "title": "Custom Website Design & Development",
