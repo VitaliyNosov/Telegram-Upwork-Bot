@@ -1,12 +1,19 @@
 {
   "date": "2027-01-01",
   "lastDigestSentDate": "2027-01-01",
-  "totalScanned": 16,
-  "matchedFilters": 1,
+  "totalScanned": 17,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
+    {
+      "title": "GoHighLevel + WordPress Developer — Calculator Build, Settings Wiring & Funnel Fixes (Fixed Price)",
+      "budget": "Fixed-price",
+      "score": 150,
+      "url": "https://www.upwork.com/jobs/~022139094541156120067",
+      "addedAt": "2027-01-01T20:23:14.604Z"
+    },
     {
       "title": "WordPress & WooCommerce Expert for Appliance Repair Website Redesign, Booking & SEO",
       "budget": "Fixed-price",

@@ -1,5 +1,34 @@
 [
   {
+    "id": "2139094541156120067",
+    "ciphertext": "~022139094541156120067",
+    "title": "GoHighLevel + WordPress Developer — Calculator Build, Settings Wiring & Funnel Fixes (Fixed Price)",
+    "description": "We are looking for an experienced GoHighLevel (GHL) developer with strong vanilla JavaScript, HTML/CSS, and WordPress skills for one fixed-price job on our existing B2B white-label system. This is Phase 2 of a project whose Phase 1 is complete and verified. It is not a redesign and not open-ended consulting: you will receive an exact, itemized written specification at shortlist, and the work is to build precisely what it says.\n\nThe system: a 10-step custom-coded white-label funnel in GoHighLevel (each step a single Custom Code widget), and a WordPress main site whose capital page runs the same calculator. Brand, design, and copy are final and do not change except where an item explicitly says so.\n\nFixed-Price Scope (summary — full spec at shortlist):\n• Calculator settings wiring: make every calculator threshold, credit-tier rate, and experience adjustment read from our existing GHL Custom Values — nothing hard-coded — and extend our plain-English update guide.\n• Calculator build: add a fourth strategy branch (Bridge) with confirmed formulas and hard-stop gates across all branches, on both the WordPress page and the funnel version; re-test all four strategies end to end.\n• One routing build inside an existing published workflow (tag-based attribution check), built and verified without disturbing the live workflow.\n• Two small funnel fixes (a section reorder and a badge spacing fix) and three report/verify items (checkout-mode report, a shortcode wording check, a one-character plugin check).\n• Acceptance tests and a short handover, including a clone test.\n\nTerms: fixed price for the full scope, agreed before work begins — please quote your fixed price and timeline for the whole package in your proposal. One mid-way check-in in this thread. All work on a cloned draft with full backups first; live surfaces are not touched until we verify. No access to our Conversations area. Payment is released after our item-by-item verification. Timing: we are collecting proposals now and will make the hire next week — please only apply if that timing works for you.\n\nRequired Experience & Screening Question:\nStart your proposal with the word \"BLUEPRINT\" and answer:\n1. Describe a calculator, pricing tool, or branched-logic widget you have built in vanilla JavaScript inside GoHighLevel Custom Code widgets or WordPress — how did you keep its settings editable without editing code?\n2. Confirm you can work to a fixed written spec at a fixed price, on a cloned draft with backups, without altering designs or copy.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "USA",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 3,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "css",
+      "javascript",
+      "html"
+    ],
+    "score": 150,
+    "coverLetter": "BLUEPRINT\n\nHi! \n\n1. I recently built a multi-step pricing estimator using vanilla JavaScript embedded inside a WordPress environment, connecting its inputs dynamically to backend metadata fields so rates and thresholds could be updated without touching the codebase. I am equally comfortable implementing this inside GoHighLevel Custom Code widgets reading from Custom Values.\n2. I can fully confirm that I work strictly to a fixed written specification at a fixed price, always utilizing cloned drafts and full backups before touching any production environment, and strictly preserving finalized designs and copy.\n\nWith my strong background in vanilla JavaScript, HTML/CSS, and WordPress development, I can seamlessly wire your calculator thresholds to GHL Custom Values, implement the 4th strategy branch (Bridge) with hard-stop gates across both WordPress and the GHL funnel, and handle the routing workflows precisely as specified. \n\nFor relevant WordPress development context, you can review my work on complex builds like https://www.snopud.com/. \n\nReady to review the itemized spec at shortlist and get started next week. When are you looking to kick off?",
+    "publishedDateTime": "2027-01-01T20:21:25+0000",
+    "addedAt": "2027-01-01T20:23:16.553Z",
+    "url": "https://www.upwork.com/jobs/~022139094541156120067",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022139094541156120067/apply/"
+  },
+  {
     "id": "2139070021232295050",
     "ciphertext": "~022139070021232295050",
     "title": "WordPress & WooCommerce Expert for Appliance Repair Website Redesign, Booking & SEO",
