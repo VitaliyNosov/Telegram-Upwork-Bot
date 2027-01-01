@@ -1,8 +1,18 @@
 {
   "date": "2027-01-01",
   "lastDigestSentDate": "2026-12-31",
-  "totalScanned": 12,
-  "matchedFilters": 0,
-  "byKeyword": {},
-  "topJobs": []
+  "totalScanned": 13,
+  "matchedFilters": 1,
+  "byKeyword": {
+    "wordpress developer": 1
+  },
+  "topJobs": [
+    {
+      "title": "WordPress & WooCommerce Expert for Appliance Repair Website Redesign, Booking & SEO",
+      "budget": "Fixed-price",
+      "score": 50,
+      "url": "https://www.upwork.com/jobs/~022139070021232295050",
+      "addedAt": "2027-01-01T18:49:12.358Z"
+    }
+  ]
 }
