@@ -1,12 +1,19 @@
 {
   "date": "2027-01-02",
   "lastDigestSentDate": "2027-01-01",
-  "totalScanned": 10,
-  "matchedFilters": 2,
+  "totalScanned": 11,
+  "matchedFilters": 3,
   "byKeyword": {
-    "wordpress developer": 2
+    "wordpress developer": 3
   },
   "topJobs": [
+    {
+      "title": "Cloudflare Expert for Website Optimization",
+      "budget": "$20-$65/hr",
+      "score": 6600,
+      "url": "https://www.upwork.com/jobs/~022139253653477199566",
+      "addedAt": "2027-01-02T06:55:11.090Z"
+    },
     {
       "title": "Convert B2C to B2B WordPress Site",
       "budget": "Fixed-price",

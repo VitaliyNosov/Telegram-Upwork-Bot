@@ -1,5 +1,32 @@
 [
   {
+    "id": "2139253653477199566",
+    "ciphertext": "~022139253653477199566",
+    "title": "Cloudflare Expert for Website Optimization",
+    "description": "We are seeking a highly skilled Cloudflare Expert for a re-setup. The ideal candidate will have extensive experience in optimizing websites for speed, enhancing security, and managing CDN configurations using Cloudflare, specifically for a WordPress blog.\n\nPreferred Qualifications: Experience with CDN and security services, Familiarity with web development and server management, Up-to-date knowledge of the latest trends and updates in web security.",
+    "isHourly": true,
+    "hourlyBudgetMin": 20,
+    "hourlyBudgetMax": 65,
+    "budgetDisplay": "$20 - $65/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.98,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 61,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "cloudflare",
+      "wordpress"
+    ],
+    "score": 6600,
+    "coverLetter": "Hi!\n\nI can help you properly re-setup and configure Cloudflare for your WordPress blog to maximize both speed and security. \n\nAs a WordPress developer with extensive experience in performance optimization, I frequently configure Cloudflare CDN settings, Page Rules, SSL/TLS, caching, and Web Application Firewall (WAF) rules to ensure fast loading times and robust protection against threats. I know how to fine-tune Cloudflare alongside WordPress caching plugins so they work seamlessly together without breaking site functionality.\n\nYou can review my recent WordPress performance and development work here: https://www.seeintl.org/\n\nWhen would you like to get started? Let's discuss your current setup in chat.",
+    "publishedDateTime": "2027-01-02T06:53:12+0000",
+    "addedAt": "2027-01-02T06:55:12.788Z",
+    "url": "https://www.upwork.com/jobs/~022139253653477199566",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022139253653477199566/apply/"
+  },
+  {
     "id": "2139165095510510460",
     "ciphertext": "~022139165095510510460",
     "title": "Website for Boxing Club",
