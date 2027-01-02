@@ -1,5 +1,34 @@
 [
   {
+    "id": "2139165095510510460",
+    "ciphertext": "~022139165095510510460",
+    "title": "Website for Boxing Club",
+    "description": "We need a professional website for a boxing club to showcase services, classes, and team information. The site should be clean, modern, and easy to navigate, with clear sections for memberships, events, and contact details. We’re looking for someone who can create a polished online presence that reflects the club’s brand and helps attract new members. Please share relevant examples of similar websites and your approach to building a user-friendly site.",
+    "isHourly": false,
+    "hourlyBudgetMin": 0,
+    "hourlyBudgetMax": 0,
+    "budgetDisplay": "Fixed-price",
+    "client": {
+      "country": "Canada",
+      "totalFeedback": 5,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 24,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "web-design",
+      "web-programming",
+      "wordpress",
+      "graphic-design"
+    ],
+    "score": 100,
+    "coverLetter": "Hi!\n\nI can help you build a clean, modern, and high-converting WordPress website for your boxing club that effectively showcases your classes, trainers, memberships, and events to attract new members. \n\nWith extensive experience in custom WordPress development, I focus on creating fast, user-friendly layouts that reflect a strong brand identity. I’ve built a variety of polished community and organization websites, such as [waapple.org](https://waapple.org/). \n\nMy approach starts with mapping out a seamless user journey so visitors can easily find class schedules and sign up for memberships. I build with clean, maintainable code using modern tools (like Gutenberg or ACF depending on your preference) to ensure the site is easy for your team to update down the road.\n\nDo you already have a brand guide or Figma designs ready, or would you need help with the layout and design phase as well?",
+    "publishedDateTime": "2027-01-02T01:01:22+0000",
+    "addedAt": "2027-01-02T01:03:29.400Z",
+    "url": "https://www.upwork.com/jobs/~022139165095510510460",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022139165095510510460/apply/"
+  },
+  {
     "id": "2139136665879722258",
     "ciphertext": "~022139136665879722258",
     "title": "Convert B2C to B2B WordPress Site",

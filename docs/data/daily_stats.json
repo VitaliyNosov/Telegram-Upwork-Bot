@@ -1,10 +1,10 @@
 {
   "date": "2027-01-02",
   "lastDigestSentDate": "2027-01-01",
-  "totalScanned": 2,
-  "matchedFilters": 1,
+  "totalScanned": 3,
+  "matchedFilters": 2,
   "byKeyword": {
-    "wordpress developer": 1
+    "wordpress developer": 2
   },
   "topJobs": [
     {
@@ -13,6 +13,13 @@
       "score": 100,
       "url": "https://www.upwork.com/jobs/~022139136665879722258",
       "addedAt": "2027-01-01T23:09:15.390Z"
+    },
+    {
+      "title": "Website for Boxing Club",
+      "budget": "Fixed-price",
+      "score": 100,
+      "url": "https://www.upwork.com/jobs/~022139165095510510460",
+      "addedAt": "2027-01-02T01:03:28.262Z"
     }
   ]
 }
