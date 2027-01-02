@@ -1,5 +1,34 @@
 [
   {
+    "id": "2139377134187154300",
+    "ciphertext": "~022139377134187154300",
+    "title": "WordPress Server & Plugin Expert",
+    "description": "We need a freelancer to help with WordPress server setup, plugin development, and ongoing support for a growing website. The work includes configuring hosting environments, improving site performance, troubleshooting issues, and building custom functionality as needed. You should be comfortable working independently, communicating clearly, and helping keep the site stable and scalable over time. This is a long-term opportunity for someone who can manage both technical implementation and day-to-day support.",
+    "isHourly": true,
+    "hourlyBudgetMin": 11,
+    "hourlyBudgetMax": 25,
+    "budgetDisplay": "$11 - $25/hr",
+    "client": {
+      "country": "United States",
+      "totalFeedback": 4.94,
+      "verificationStatus": "VERIFIED",
+      "totalPostedJobs": 147,
+      "avgHourlyRatePaid": 0
+    },
+    "skills": [
+      "wordpress",
+      "php",
+      "wordpress-plugin",
+      "buddypress"
+    ],
+    "score": 2599,
+    "coverLetter": "Hi! \n\nI read your requirements for server setup, custom plugin development, and ongoing support, and I can certainly help keep your growing WordPress site stable and scalable. \n\nWith deep expertise in PHP, MySQL, WP-CLI, and custom plugin development, I frequently handle complex server environments, performance bottlenecks, and custom functionality. Whether it's optimizing server configurations, resolving plugin conflicts, or building bespoke features, I focus on clean code and long-term reliability. For instance, I recently optimized and supported complex builds like [https://www.snopud.com/](https://www.snopud.com/), ensuring high-traffic stability and seamless performance.\n\nI work independently, communicate proactively, and am looking for a long-term collaboration. \n\nCould you share a bit more about your current hosting setup and the specific custom functionality you need built first?",
+    "publishedDateTime": "2027-01-02T15:04:00+0000",
+    "addedAt": "2027-01-02T15:07:21.904Z",
+    "url": "https://www.upwork.com/jobs/~022139377134187154300",
+    "applyUrl": "https://www.upwork.com/ab/proposals/job/~022139377134187154300/apply/"
+  },
+  {
     "id": "2139253653477199566",
     "ciphertext": "~022139253653477199566",
     "title": "Cloudflare Expert for Website Optimization",
